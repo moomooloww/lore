@@ -57,6 +57,7 @@ h2{font-size:2.375rem}
 @media(prefers-reduced-motion:reduce){.blink{animation:none}}
 /* lọc */
 .count{font:1.125rem var(--mono);color:var(--dim);margin:0 0 0.875rem;letter-spacing:.08em}.card h3 small{font-size:.6em;color:var(--orange)}
+.filters.brand button{font-size:1.375rem;padding-left:1.25rem;padding-right:1.25rem}
 .filters{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.125rem}
 .filters button{font:1.1875rem var(--mono);min-height:2.75rem;padding:0 0.875rem;background:transparent;color:var(--orange);border:0.0625rem solid #e8742c88;border-radius:0.25rem;cursor:pointer}
 .filters button[aria-pressed=true]{background:#e8742c2e;color:var(--amber);border:0.125rem solid var(--orange)}
@@ -158,7 +159,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v43</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v44</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -172,7 +173,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
 const T={
   nav:{trangchu:"Trang chủ",phim:"Phim",nhanvat:"Nhân vật",dongthoigian:"Dòng thời gian",davutru:"Đa vũ trụ"},
   trangchu:{title:"Thư viện L.O.R.E.",sub:"Thư viện của người hâm mộ về Vũ trụ Điện ảnh Marvel: mọi phim, series, nhân vật và những sợi chỉ nối chúng với nhau."},
-  phim:{title:"Hồ sơ phim",sub:"Toàn bộ phim, series, phim ngắn và tập đặc biệt MCU tới Avengers: Doomsday. Chọn một hồ sơ để mở."},
+  phim:{title:"Hồ sơ phim",sub:"Toàn bộ phim, series, phim ngắn và tập đặc biệt MCU tới Avengers: Doomsday, cùng các phim Marvel ngoài MCU có liên quan. Chọn một hồ sơ để mở."},
   nhanvat:{title:"Hồ sơ nhân vật",sub:"Mục này sẽ làm ở bước sau."},
   dongthoigian:{title:"Dòng thời gian",sub:"Xếp theo năm diễn ra trong truyện (chỉ những hồ sơ đã có năm)."},
   davutru:{title:"Đa vũ trụ",pick:"Bấm mũi tên (hoặc phím ← →, hoặc vuốt) để chọn Earth muốn theo dõi.",films:"Phim xác nhận",check:"ĐANG KIỂM TRA"},
@@ -184,7 +185,7 @@ const look={E616:{c:"var(--amber)",rot:-20,tilt:18},E838:{c:"var(--olive)",rot:2
 function useDB(d){
  DB=d;
  const who=id=>d.characters.filter(c=>c.appears_in.includes(id)).map(c=>c.alias||c.name);
- films=d.films.map(f=>({id:f.id,phase:f.phase,type:f.type,season:f.season,rel:f.release,studio:f.studio,net:f.network,tl:f.timeline_note,t:f.title,y:f.release_year,s:f.story_year||"",tags:who(f.id),sum:f.summary,
+ films=d.films.map(f=>({id:f.id,mcu:f.in_mcu!==false,fr:f.franchise,phase:f.phase,type:f.type,season:f.season,rel:f.release,studio:f.studio,net:f.network,tl:f.timeline_note,t:f.title,y:f.release_year,s:f.story_year||"",tags:who(f.id),sum:f.summary,
   hooks:d.links.filter(m=>m.from===f.id).map(m=>m.kind+": "+m.text)}));
  verses=d.earths.map(e=>({id:e.number,desc:e.description,films:e.other_films,check:!!e.unverified,...(look[e.id]||{c:"var(--teal)",rot:0,tilt:12})}));
  ang=verses.map(v=>v.rot);
@@ -312,21 +313,21 @@ setInterval(()=>{
 },1000/12);
 addEventListener("keydown",e=>{if(!$("stage")||$("dlg").open)return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
 
-let phaseF=0;
+let phaseF=0,brandF="mcu",frF="all";
 const TY={film:"PHIM",series:"SERIES",short:"PHIM NGẮN",special:"ĐẶC BIỆT"};
-const phL=f=>f.phase?"PHASE "+f.phase:"NGOÀI PHASE";
+const phL=f=>!f.mcu?"NGOÀI MCU":f.phase?"PHASE "+f.phase:"NGOÀI PHASE";
 const relF=r=>r.split("/").map(x=>x.slice(5)+"/"+x.slice(0,4)).join(" – ");
 const ttl=f=>esc(f.t)+(f.season?` <small>· Mùa ${f.season}</small>`:"");
 let typeF="all";
-const card=f=>`<button class="card" data-id="${f.id}"><div class="no"><span>${phL(f)} · ${TY[f.type]}</span><span>${esc(f.id)}</span></div>
+const card=f=>`<button class="card" data-id="${f.id}"><div class="no"><span>${f.mcu?phL(f)+" · "+TY[f.type]:esc(f.fr.toUpperCase())}</span><span>${esc(f.id)}</span></div>
  <h3>${ttl(f)}</h3><div class="yrs"><span>${T.release}</span><b>${relF(f.rel)}</b><span>${T.story}</span><b>${esc(f.s||"—")}</b></div>
  <div class="tags">${f.tags.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join("")}</div></button>`;
 
 
 const ROUTES=[
- {n:"Theo ngày ra mắt",d:"Xem đúng như khán giả từng xem",list:()=>DB.films.slice().sort((a,b)=>a.release_order-b.release_order)},
+ {n:"Theo ngày ra mắt",d:"Xem đúng như khán giả từng xem",list:()=>DB.films.filter(f=>f.in_mcu!==false).sort((a,b)=>a.release_order-b.release_order)},
  {n:"Theo dòng thời gian trong truyện",d:"Từ thời cổ đại tới tương lai",list:()=>DB.films.filter(f=>f.chrono_order).sort((a,b)=>a.chrono_order-b.chrono_order)},
- {n:"Chỉ phim điện ảnh",d:"Bản gọn, bỏ series và phim ngắn",list:()=>DB.films.filter(f=>f.type==="film").sort((a,b)=>a.release_order-b.release_order)}];
+ {n:"Chỉ phim điện ảnh",d:"Bản gọn, bỏ series và phim ngắn",list:()=>DB.films.filter(f=>f.type==="film"&&f.in_mcu!==false).sort((a,b)=>a.release_order-b.release_order)}];
 const KIND={characters:"NHÂN VẬT",items:"VẬT PHẨM",organizations:"TỔ CHỨC",locations:"ĐỊA DANH"};
 function rnd(){
  const pool=[...DB.films.map(f=>["films",f]),...Object.keys(KIND).flatMap(k=>DB[k].map(x=>[k,x]))];
@@ -337,13 +338,13 @@ function rnd(){
 }
 const render={
  trangchu(){
-  const n=k=>DB[k].length, latest=[...films].sort((a,b)=>(DB.films.find(x=>x.id===b.id).release_order)-(DB.films.find(x=>x.id===a.id).release_order))[0];
+  const n=k=>DB[k].length, latest=films.filter(f=>f.mcu).sort((a,b)=>(DB.films.find(x=>x.id===b.id).release_order)-(DB.films.find(x=>x.id===a.id).release_order))[0];
   const up=(DB.upcoming||[]), today=new Date(), next=up.find(u=>u.date.length===10&&new Date(u.date)>today);
   const days=next?Math.ceil((new Date(next.date)-today)/864e5):0;
   const dF=x=>x.length===10?x.slice(8)+"/"+x.slice(5,7)+"/"+x.slice(0,4):x.slice(5)+"/"+x.slice(0,4);
   const stat=(v,l)=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`;
   return `<h1>${T.trangchu.title}</h1><p class="sub">${T.trangchu.sub}</p>
-  <div class="stats">${stat(n("films"),"HỒ SƠ PHIM")}${stat(n("characters"),"NHÂN VẬT")}${stat(n("links"),"MÓC NỐI")}${stat(n("earths"),"VŨ TRỤ")}</div>
+  <div class="stats">${stat(n("films"),"HỒ SƠ PHIM & SERIES")}${stat(n("characters"),"NHÂN VẬT")}${stat(n("links"),"MÓC NỐI")}${stat(n("earths"),"VŨ TRỤ")}</div>
   <div class="hgrid">
    <section class="panel"><h2 class="ph">MỚI NHẤT</h2>${card(latest)}<p class="lsum">${esc(latest.sum||"")}</p></section>
    <section class="panel"><h2 class="ph">SẮP TỚI</h2>
@@ -356,17 +357,22 @@ const render={
   </div>`;
  },
  phim(){
-  const list=films.filter(f=>(!phaseF||(phaseF<0?!f.phase:f.phase===phaseF))&&(typeF==="all"||(typeF==="other"?(f.type==="short"||f.type==="special"):f.type===typeF)));
+  const FR=[...new Set(films.filter(f=>!f.mcu).map(f=>f.fr))];
+  const list=brandF==="mcu"?films.filter(f=>f.mcu&&(!phaseF||f.phase===phaseF)&&(typeF==="all"||(typeF==="other"?(f.type==="short"||f.type==="special"):f.type===typeF)))
+   :films.filter(f=>!f.mcu&&(frF==="all"||f.fr===frF)).sort((a,b)=>a.rel<b.rel?-1:1);
   return `<h1>${T.phim.title}</h1><p class="sub">${T.phim.sub}</p>
-  <div class="filters">${[0,1,2,3,4,5,6].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p>0?"Phase "+p:p<0?"Ngoài Phase":T.all}</button>`).join("")}</div>
-  <div class="filters">${[["all","Mọi loại"],["film","Phim"],["series","Series"],["other","Phim ngắn & đặc biệt"]].map(([k,n])=>`<button data-ty="${k}" aria-pressed="${k===typeF}">${n}</button>`).join("")}</div>
+  <div class="filters brand">${[["mcu","MCU"],["other","Ngoài MCU"]].map(([k,n])=>`<button data-br="${k}" aria-pressed="${k===brandF}">${n}</button>`).join("")}</div>
+  ${brandF==="mcu"?`<div class="filters">${[0,1,2,3,4,5,6].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p>0?"Phase "+p:T.all}</button>`).join("")}</div>
+  <div class="filters">${[["all","Mọi loại"],["film","Phim"],["series","Series"],["other","Phim ngắn & đặc biệt"]].map(([k,n])=>`<button data-ty="${k}" aria-pressed="${k===typeF}">${n}</button>`).join("")}</div>`
+  :`<div class="filters">${[["all",T.all],...FR.map(x=>[x,x])].map(([k,n])=>`<button data-fr="${esc(k)}" aria-pressed="${k===frF}">${esc(n)}</button>`).join("")}</div>
+  <p class="note" style="margin-top:0">Phim Marvel do hãng khác làm (Fox, Sony, New Line), không thuộc MCU nhưng có nhân vật xuất hiện lại trong đa vũ trụ MCU.</p>`}
   <p class="count">${list.length} HỒ SƠ · XẾP THEO NGÀY RA MẮT</p>
   ${list.length?`<div class="files">${list.map(card).join("")}</div>`:`<p class="empty">Không có hồ sơ nào khớp bộ lọc này.</p>`}`;
  },
  nhanvat(){return `<h1>${T.nhanvat.title}</h1><p class="sub">${T.nhanvat.sub}</p><p class="empty">ĐANG TẢI HỒ SƠ NHÂN SỰ… Mục này sẽ có lưới chân dung tự vẽ, trạng thái từng nhân vật và các phim họ xuất hiện.</p>`},
  dongthoigian(){
   const order=s=>parseInt(s);
-  const list=films.filter(f=>f.s).sort((a,b)=>order(a.s)-order(b.s));
+  const list=films.filter(f=>f.s&&f.mcu).sort((a,b)=>order(a.s)-order(b.s));
   const min=1940,max=2025;
   return `<h1>${T.dongthoigian.title}</h1><p class="sub">${T.dongthoigian.sub}</p><div class="tl">${list.map(f=>{
    const p=((order(f.s)-min)/(max-min))*70;
@@ -398,6 +404,8 @@ addEventListener("hashchange",show);
 $("view").addEventListener("click",e=>{
  const rr=e.target.closest("[data-reroll]");if(rr){$("rnd").innerHTML=rnd();return}
  const ro=e.target.closest("[data-route]");if(ro){const r=ROUTES[+ro.dataset.route];$("dlgBody").innerHTML=`<p class="no" style="font:1.125rem var(--mono);color:#7a5a3a">LỘ TRÌNH XEM</p><h2>${esc(r.n)}</h2><p>${esc(r.d)}.</p><ol class="rlist">${r.list().map(f=>`<li>${esc(f.title)}${f.season?" · Mùa "+f.season:""} <small>${f.release.slice(0,4)}</small></li>`).join("")}</ol>`;$("dlg").showModal();return}
+ const br=e.target.closest("[data-br]");if(br){brandF=br.dataset.br;show();return}
+ const fr=e.target.closest("[data-fr]");if(fr){frF=fr.dataset.fr;show();return}
  const b=e.target.closest("[data-p]");if(b){phaseF=+b.dataset.p;show();return}
  const ty=e.target.closest("[data-ty]");if(ty){typeF=ty.dataset.ty;show();return}
  const c=e.target.closest(".card");if(c){const f=films.find(x=>x.id===c.dataset.id);
@@ -456,7 +464,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
  else setTimeout(()=>$("login").focus(),50);
  $("cells").innerHTML="<i></i>".repeat(20);
  const msgs=["KẾT NỐI DÒNG THỜI GIAN…","XÁC MINH NHÂN VIÊN…","MỞ TỦ HỒ SƠ…","SẴN SÀNG"];
- const home=()=>{phaseF=0;typeF="all";cur=0;$("view").scrollTop=0;if(location.hash&&location.hash!=="#trangchu")location.hash="trangchu";else show()};
+ const home=()=>{phaseF=0;typeF="all";brandF="mcu";frF="all";cur=0;$("view").scrollTop=0;if(location.hash&&location.hash!=="#trangchu")location.hash="trangchu";else show()};
  $("logout").addEventListener("click",()=>{
   home();
   try{sessionStorage.removeItem("tempad-on")}catch{}

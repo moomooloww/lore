@@ -1,6 +1,6 @@
 {
  "version": "2026-12-20",
- "note": "MCU database. ID prefixes: F film, S series (one record per season), N short (One-Shot / mockumentary), P special presentation, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese. Key 'films' holds all screen titles (F/S/N/P). release = YYYY-MM or start/end; release_order and chrono_order follow Digital Spy (updated 2026-12-16). Marvel Television shows have phase_by_release=true (phase assigned by release date; not official). Sources: Digital Spy list; phases cross-checked with Nerdist.",
+ "note": "MCU database. ID prefixes: F film, S series (one record per season), N short (One-Shot / mockumentary), P special presentation, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese. Key 'films' holds all screen titles (F/S/N/P). release = YYYY-MM or start/end; release_order and chrono_order follow Digital Spy (updated 2026-12-16). Marvel Television shows have phase_by_release=true (phase assigned by release date; not official). Sources: Digital Spy list; phases cross-checked with Nerdist. Non-MCU Marvel films (Fox, Sony, New Line) have in_mcu=false, phase null, release_order null and a 'franchise'; every record has 'franchise' (MCU for MCU titles).",
  "films": [
   {
    "id": "F001",
@@ -14,7 +14,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2008",
-   "summary": "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân, rồi quyết định dùng nó để sửa sai. Cuối phim anh công khai: “Tôi là Iron Man.”"
+   "summary": "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân, rồi quyết định dùng nó để sửa sai. Cuối phim anh công khai: “Tôi là Iron Man.”",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F002",
@@ -28,7 +30,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2010",
-   "summary": "Bruce Banner trốn chạy quân đội và tìm cách chữa khỏi thứ biến anh thành Hulk, trong khi một lính đặc nhiệm tự biến mình thành quái vật Abomination."
+   "summary": "Bruce Banner trốn chạy quân đội và tìm cách chữa khỏi thứ biến anh thành Hulk, trong khi một lính đặc nhiệm tự biến mình thành quái vật Abomination.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F003",
@@ -42,7 +46,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2010",
-   "summary": "Lò phản ứng trong ngực đang đầu độc Tony. Anh phải đối đầu Ivan Vanko và đối thủ Justin Hammer, đồng thời tìm ra nguyên tố mới từ bản vẽ của cha."
+   "summary": "Lò phản ứng trong ngực đang đầu độc Tony. Anh phải đối đầu Ivan Vanko và đối thủ Justin Hammer, đồng thời tìm ra nguyên tố mới từ bản vẽ của cha.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F004",
@@ -56,7 +62,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2010",
-   "summary": "Thor kiêu ngạo bị Odin tước sức mạnh, đày xuống Trái Đất. Ở Asgard, Loki biết mình là con nuôi và âm mưu cướp ngôi."
+   "summary": "Thor kiêu ngạo bị Odin tước sức mạnh, đày xuống Trái Đất. Ở Asgard, Loki biết mình là con nuôi và âm mưu cướp ngôi.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F005",
@@ -70,7 +78,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "1942–1945",
-   "summary": "Chàng trai gầy yếu Steve Rogers được tiêm huyết thanh siêu chiến binh, chiến đấu với HYDRA của Red Skull, rồi đóng băng dưới băng Bắc Cực gần 70 năm."
+   "summary": "Chàng trai gầy yếu Steve Rogers được tiêm huyết thanh siêu chiến binh, chiến đấu với HYDRA của Red Skull, rồi đóng băng dưới băng Bắc Cực gần 70 năm.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N001",
@@ -84,7 +94,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2011",
-   "summary": "Hai đặc vụ S.H.I.E.L.D. Coulson và Sitwell được lệnh đưa Abomination (Emil Blonsky) vào Sáng kiến Avengers. Không muốn, họ cử một “người tư vấn” cố tình phá vụ việc: đó là Tony Stark, người đã gặp Tướng Ross ở quán bar cuối phim Hulk."
+   "summary": "Hai đặc vụ S.H.I.E.L.D. Coulson và Sitwell được lệnh đưa Abomination (Emil Blonsky) vào Sáng kiến Avengers. Không muốn, họ cử một “người tư vấn” cố tình phá vụ việc: đó là Tony Stark, người đã gặp Tướng Ross ở quán bar cuối phim Hulk.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N002",
@@ -98,7 +110,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2011",
-   "summary": "Trên đường tới New Mexico, đặc vụ Coulson ghé một trạm xăng và một mình hạ gọn hai tên cướp chỉ trong vài giây, rồi bình thản đi tiếp tới chỗ cây búa của Thor."
+   "summary": "Trên đường tới New Mexico, đặc vụ Coulson ghé một trạm xăng và một mình hạ gọn hai tên cướp chỉ trong vài giây, rồi bình thản đi tiếp tới chỗ cây búa của Thor.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F006",
@@ -112,7 +126,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2012",
-   "summary": "Loki dẫn đội quân Chitauri tấn công New York. Nick Fury tập hợp Iron Man, Captain America, Thor, Hulk, Black Widow và Hawkeye lần đầu chiến đấu cùng nhau."
+   "summary": "Loki dẫn đội quân Chitauri tấn công New York. Nick Fury tập hợp Iron Man, Captain America, Thor, Hulk, Black Widow và Hawkeye lần đầu chiến đấu cùng nhau.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N003",
@@ -126,7 +142,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2012",
-   "summary": "Sau trận New York, một cặp đôi nhặt được khẩu súng Chitauri và dùng nó đi cướp ngân hàng. Đặc vụ Sitwell và Blake truy tìm khẩu súng (vật chứng số 47), rồi chiêu mộ luôn hai người vào S.H.I.E.L.D."
+   "summary": "Sau trận New York, một cặp đôi nhặt được khẩu súng Chitauri và dùng nó đi cướp ngân hàng. Đặc vụ Sitwell và Blake truy tìm khẩu súng (vật chứng số 47), rồi chiêu mộ luôn hai người vào S.H.I.E.L.D.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F007",
@@ -140,7 +158,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2012",
-   "summary": "Sau trận New York, Tony Stark mất ngủ, hoảng loạn và chế hàng chục bộ giáp. Kẻ khủng bố “Mandarin” tấn công nhà Tony; hóa ra Mandarin chỉ là diễn viên Trevor Slattery do Aldrich Killian (AIM) thuê, còn Killian mới là kẻ đứng sau với thuốc biến đổi Extremis. Cuối phim Tony mổ lấy mảnh đạn khỏi tim và ném lò phản ứng xuống biển."
+   "summary": "Sau trận New York, Tony Stark mất ngủ, hoảng loạn và chế hàng chục bộ giáp. Kẻ khủng bố “Mandarin” tấn công nhà Tony; hóa ra Mandarin chỉ là diễn viên Trevor Slattery do Aldrich Killian (AIM) thuê, còn Killian mới là kẻ đứng sau với thuốc biến đổi Extremis. Cuối phim Tony mổ lấy mảnh đạn khỏi tim và ném lò phản ứng xuống biển.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N004",
@@ -154,7 +174,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "1946",
-   "summary": "Một năm sau khi Steve Rogers mất tích, Peggy Carter làm việc ở SSR nhưng bị đồng nghiệp nam coi thường. Cô một mình đi lấy lại huyết thanh bí ẩn Zodiac, rồi được Howard Stark mời cùng điều hành tổ chức mới: S.H.I.E.L.D."
+   "summary": "Một năm sau khi Steve Rogers mất tích, Peggy Carter làm việc ở SSR nhưng bị đồng nghiệp nam coi thường. Cô một mình đi lấy lại huyết thanh bí ẩn Zodiac, rồi được Howard Stark mời cùng điều hành tổ chức mới: S.H.I.E.L.D.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S001",
@@ -172,7 +194,9 @@
    "earth": null,
    "story_year": "2013–2014",
    "summary": "Phil Coulson sống lại sau trận New York (nhờ chương trình bí mật TAHITI) và lập một đội đặc nhiệm nhỏ gồm May, Ward, Fitz, Simmons và hacker Skye. Họ điều tra dự án siêu chiến binh Centipede và kẻ chủ mưu “Clairvoyant”. Cuối mùa, HYDRA lộ diện trong S.H.I.E.L.D., Ward hóa ra là người của HYDRA.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F008",
@@ -186,7 +210,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2013",
-   "summary": "Kẻ thù cổ xưa Malekith cùng tộc Tiên Hắc Ám thức dậy để đoạt Aether, một chất lỏng hủy diệt đang nằm trong cơ thể Jane Foster. Thor phải nhờ Loki giúp; mẹ họ Frigga bị giết. Trận chiến cuối diễn ra ở London trong lúc chín cõi thẳng hàng. Cuối phim Loki giả chết và giả làm Odin."
+   "summary": "Kẻ thù cổ xưa Malekith cùng tộc Tiên Hắc Ám thức dậy để đoạt Aether, một chất lỏng hủy diệt đang nằm trong cơ thể Jane Foster. Thor phải nhờ Loki giúp; mẹ họ Frigga bị giết. Trận chiến cuối diễn ra ở London trong lúc chín cõi thẳng hàng. Cuối phim Loki giả chết và giả làm Odin.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N005",
@@ -200,7 +226,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2013",
-   "summary": "Trevor Slattery, kẻ đóng vai Mandarin, ngồi tù và được một nhà làm phim tài liệu phỏng vấn. Cuối phim gã nhà báo lộ diện là người của Thập Nhẫn: Mandarin thật có tồn tại và đang rất bực."
+   "summary": "Trevor Slattery, kẻ đóng vai Mandarin, ngồi tù và được một nhà làm phim tài liệu phỏng vấn. Cuối phim gã nhà báo lộ diện là người của Thập Nhẫn: Mandarin thật có tồn tại và đang rất bực.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F009",
@@ -214,7 +242,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2014",
-   "summary": "Steve Rogers làm việc cho S.H.I.E.L.D. thì phát hiện HYDRA đã cài người bên trong tổ chức từ lâu, đứng đầu là Alexander Pierce. Cùng Black Widow và người bạn mới Sam Wilson (Falcon), anh chặn dự án Insight và đối mặt Winter Soldier: chính là Bucky Barnes bị tẩy não. S.H.I.E.L.D. sụp đổ."
+   "summary": "Steve Rogers làm việc cho S.H.I.E.L.D. thì phát hiện HYDRA đã cài người bên trong tổ chức từ lâu, đứng đầu là Alexander Pierce. Cùng Black Widow và người bạn mới Sam Wilson (Falcon), anh chặn dự án Insight và đối mặt Winter Soldier: chính là Bucky Barnes bị tẩy não. S.H.I.E.L.D. sụp đổ.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F010",
@@ -228,7 +258,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2014",
-   "summary": "Peter Quill, kẻ trộm bị bắt cóc khỏi Trái Đất từ nhỏ, đánh cắp một quả cầu bí ẩn mà Ronan muốn dâng cho Thanos. Anh cùng Gamora, Drax, Rocket và Groot thành một nhóm bất đắc dĩ. Quả cầu chứa Viên Đá Sức Mạnh; cả nhóm cầm viên đá cùng lúc để đánh bại Ronan và cứu hành tinh Xandar."
+   "summary": "Peter Quill, kẻ trộm bị bắt cóc khỏi Trái Đất từ nhỏ, đánh cắp một quả cầu bí ẩn mà Ronan muốn dâng cho Thanos. Anh cùng Gamora, Drax, Rocket và Groot thành một nhóm bất đắc dĩ. Quả cầu chứa Viên Đá Sức Mạnh; cả nhóm cầm viên đá cùng lúc để đánh bại Ronan và cứu hành tinh Xandar.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S002",
@@ -246,7 +278,9 @@
    "earth": null,
    "story_year": "2014–2015",
    "summary": "Sau khi S.H.I.E.L.D. sụp đổ, Coulson làm Giám đốc và xây lại tổ chức trong bóng tối. Skye phát hiện mình là Inhuman, biến thành Quake sau khi tiếp xúc sương Terrigen. Đội vừa chống HYDRA, vừa đụng độ cộng đồng Inhuman bí mật của mẹ cô, Jiaying.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S003",
@@ -264,7 +298,9 @@
    "earth": null,
    "story_year": "1946",
    "summary": "Năm 1946 ở New York, Peggy Carter bí mật giúp Howard Stark minh oan khi phát minh nguy hiểm của ông bị bán ra chợ đen. Cùng quản gia Edwin Jarvis, cô đối đầu tổ chức Leviathan của Liên Xô trong khi đồng nghiệp SSR vẫn coi thường cô.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S004",
@@ -282,7 +318,9 @@
    "earth": null,
    "story_year": "2015",
    "summary": "Luật sư khiếm thị Matt Murdock ban ngày cãi án, ban đêm đeo mặt nạ bảo vệ khu Hell's Kitchen. Đối thủ của anh là ông trùm Wilson Fisk, kẻ muốn “xây lại” thành phố sau trận New York bằng tội ác.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F011",
@@ -296,7 +334,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2015",
-   "summary": "Tony Stark và Bruce Banner dùng viên đá trong quyền trượng của Loki để tạo trí tuệ nhân tạo Ultron, nhưng Ultron quyết định diệt loài người. Avengers đối đầu Ultron cùng cặp song sinh Maximoff; Vision ra đời từ Viên Đá Tâm Trí. Thành phố Sokovia bị nhấc lên trời; Pietro hy sinh, Hulk bỏ đi."
+   "summary": "Tony Stark và Bruce Banner dùng viên đá trong quyền trượng của Loki để tạo trí tuệ nhân tạo Ultron, nhưng Ultron quyết định diệt loài người. Avengers đối đầu Ultron cùng cặp song sinh Maximoff; Vision ra đời từ Viên Đá Tâm Trí. Thành phố Sokovia bị nhấc lên trời; Pietro hy sinh, Hulk bỏ đi.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F012",
@@ -310,7 +350,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2015",
-   "summary": "Tên trộm vừa ra tù Scott Lang được nhà khoa học Hank Pym chọn để mặc bộ đồ thu nhỏ Ant-Man, ngăn học trò cũ Darren Cross bán công nghệ Yellowjacket. Scott lọt vào Lượng Tử Giới rồi thoát ra được, điều chưa ai làm được."
+   "summary": "Tên trộm vừa ra tù Scott Lang được nhà khoa học Hank Pym chọn để mặc bộ đồ thu nhỏ Ant-Man, ngăn học trò cũ Darren Cross bán công nghệ Yellowjacket. Scott lọt vào Lượng Tử Giới rồi thoát ra được, điều chưa ai làm được.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S005",
@@ -328,7 +370,9 @@
    "earth": null,
    "story_year": "2015–2016",
    "summary": "Sương Terrigen lan ra khiến nhiều người hóa Inhuman. Coulson lập đội Secret Warriors, còn HYDRA hồi sinh một Inhuman cổ đại tên Hive, kẻ chiếm xác Grant Ward. Lincoln hy sinh để chặn Hive.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S006",
@@ -346,7 +390,9 @@
    "earth": null,
    "story_year": "2015",
    "summary": "Thám tử tư Jessica Jones có sức mạnh phi thường nhưng đầy sang chấn vì từng bị Kilgrave, kẻ ra lệnh ai cũng phải nghe, điều khiển. Khi hắn quay lại, cô phải đối mặt quá khứ để chặn hắn.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S007",
@@ -364,7 +410,9 @@
    "earth": null,
    "story_year": "1947",
    "summary": "Peggy Carter sang Los Angeles điều tra một vụ án liên quan tới “Vật Chất Không”, thứ năng lượng đen bí ẩn. Kẻ thù là nữ diễn viên Whitney Frost, người hấp thụ chính thứ vật chất ấy và khao khát quyền lực.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S008",
@@ -382,7 +430,9 @@
    "earth": null,
    "story_year": "2016",
    "summary": "Daredevil chạm trán Frank Castle, cựu lính thủy đánh bộ đi trả thù các băng đảng bằng súng (The Punisher), và gặp lại người tình cũ Elektra. Tổ chức The Hand lộ rõ âm mưu dưới lòng Hell's Kitchen.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F013",
@@ -396,7 +446,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "Sau thảm họa Sokovia, Liên Hợp Quốc đưa ra Hiệp ước Sokovia buộc Avengers chịu sự quản lý. Tony ký, Steve không. Khi Bucky bị gài tội đánh bom, hai phe đánh nhau ở sân bay Leipzig. Kẻ chủ mưu Zemo tiết lộ Bucky từng giết bố mẹ Tony, khiến Avengers tan rã."
+   "summary": "Sau thảm họa Sokovia, Liên Hợp Quốc đưa ra Hiệp ước Sokovia buộc Avengers chịu sự quản lý. Tony ký, Steve không. Khi Bucky bị gài tội đánh bom, hai phe đánh nhau ở sân bay Leipzig. Kẻ chủ mưu Zemo tiết lộ Bucky từng giết bố mẹ Tony, khiến Avengers tan rã.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N006",
@@ -410,7 +462,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "Phim tài liệu giả hài hước: Thor nghỉ ở Úc trong lúc các bạn đánh nhau ở Civil War, sống chung phòng với Darryl, một nhân viên văn phòng bình thường."
+   "summary": "Phim tài liệu giả hài hước: Thor nghỉ ở Úc trong lúc các bạn đánh nhau ở Civil War, sống chung phòng với Darryl, một nhân viên văn phòng bình thường.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S009",
@@ -428,7 +482,9 @@
    "earth": null,
    "story_year": "2016–2017",
    "summary": "S.H.I.E.L.D. trở lại hợp pháp với Giám đốc mới. Đội đối mặt Ghost Rider (Robbie Reyes), cuốn sách cấm Darkhold, người máy Aida và thế giới ảo Framework nơi HYDRA thống trị.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S010",
@@ -446,7 +502,9 @@
    "earth": null,
    "story_year": "2016",
    "summary": "Luke Cage, người có da đạn bắn không thủng, sống lặng lẽ ở Harlem cho tới khi xung đột với trùm Cottonmouth và Mariah Dillard buộc anh đứng ra bảo vệ khu phố.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F014",
@@ -460,7 +518,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016–2017",
-   "summary": "Bác sĩ phẫu thuật Stephen Strange hỏng đôi tay sau tai nạn, tìm tới Kamar-Taj và học phép thuật từ Ancient One. Anh dùng Mắt Agamotto (Viên Đá Thời Gian) để nhốt thực thể hắc ám Dormammu trong vòng lặp thời gian, buộc hắn rút lui."
+   "summary": "Bác sĩ phẫu thuật Stephen Strange hỏng đôi tay sau tai nạn, tìm tới Kamar-Taj và học phép thuật từ Ancient One. Anh dùng Mắt Agamotto (Viên Đá Thời Gian) để nhốt thực thể hắc ám Dormammu trong vòng lặp thời gian, buộc hắn rút lui.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N007",
@@ -474,7 +534,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "Phần tiếp phim tài liệu giả: Thor vẫn ở cùng Darryl và cố gắng hòa nhập cuộc sống bình thường, kể cả đi làm và chơi với bạn mới."
+   "summary": "Phần tiếp phim tài liệu giả: Thor vẫn ở cùng Darryl và cố gắng hòa nhập cuộc sống bình thường, kể cả đi làm và chơi với bạn mới.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S011",
@@ -492,7 +554,9 @@
    "earth": null,
    "story_year": "2016",
    "summary": "Danny Rand, người được coi là đã chết sau tai nạn máy bay, trở về New York sau 15 năm luyện võ ở K'un-Lun với sức mạnh Nắm Đấm Sắt. Anh đòi lại công ty gia đình và chống lại The Hand.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F015",
@@ -506,7 +570,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2014",
-   "summary": "Vài tháng sau phần 1, nhóm Vệ Binh gặp Ego, cha ruột của Peter Quill: một Celestial sống dưới dạng hành tinh. Ego muốn dùng Peter để nuốt chửng vũ trụ. Yondu hy sinh cứu Peter; Gamora và Nebula làm lành."
+   "summary": "Vài tháng sau phần 1, nhóm Vệ Binh gặp Ego, cha ruột của Peter Quill: một Celestial sống dưới dạng hành tinh. Ego muốn dùng Peter để nuốt chửng vũ trụ. Yondu hy sinh cứu Peter; Gamora và Nebula làm lành.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F016",
@@ -520,7 +586,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "Peter Parker, 15 tuổi, muốn chứng tỏ mình với Tony Stark để được vào Avengers. Cậu đối đầu Vulture, kẻ buôn vũ khí chế từ đồ phế liệu Chitauri, và nhận ra Vulture là bố của bạn gái mình."
+   "summary": "Peter Parker, 15 tuổi, muốn chứng tỏ mình với Tony Stark để được vào Avengers. Cậu đối đầu Vulture, kẻ buôn vũ khí chế từ đồ phế liệu Chitauri, và nhận ra Vulture là bố của bạn gái mình.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S012",
@@ -538,7 +606,9 @@
    "earth": null,
    "story_year": "2016",
    "summary": "Daredevil, Jessica Jones, Luke Cage và Iron Fist lần đầu hợp sức để ngăn The Hand phá hủy New York. Cuối series, Matt Murdock bị cho là đã chết dưới đống đổ nát.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S013",
@@ -556,7 +626,9 @@
    "earth": null,
    "story_year": "2017",
    "summary": "Hoàng gia Inhuman sống bí mật trên Mặt Trăng ở thành phố Attilan. Sau cuộc đảo chính của Maximus, vua Black Bolt và gia đình phải trốn xuống Hawaii.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F017",
@@ -570,7 +642,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2017",
-   "summary": "Thor phát hiện Odin bị Loki bỏ ở Trái Đất. Odin qua đời, giải phóng Hela, chị cả của Thor, kẻ chiếm Asgard. Thor bị ném tới hành tinh rác Sakaar, phải đấu với Hulk, rồi cùng Valkyrie và Loki quay về. Họ phải để Surtur thiêu rụi Asgard để diệt Hela."
+   "summary": "Thor phát hiện Odin bị Loki bỏ ở Trái Đất. Odin qua đời, giải phóng Hela, chị cả của Thor, kẻ chiếm Asgard. Thor bị ném tới hành tinh rác Sakaar, phải đấu với Hulk, rồi cùng Valkyrie và Loki quay về. Họ phải để Surtur thiêu rụi Asgard để diệt Hela.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S014",
@@ -588,7 +662,9 @@
    "earth": null,
    "story_year": "2016",
    "summary": "Frank Castle tưởng đã trả thù xong cho vợ con, nhưng phát hiện vụ thảm sát liên quan tới một chiến dịch quân sự bẩn ở Afghanistan và người bạn thân Billy Russo.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S015",
@@ -606,7 +682,9 @@
    "earth": null,
    "story_year": "2017",
    "summary": "Sáu thiếu niên ở Los Angeles phát hiện bố mẹ mình thuộc tổ chức Pride làm việc ác. Mỗi đứa có năng lực riêng, cả nhóm bỏ trốn để vạch trần bố mẹ.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S016",
@@ -624,7 +702,9 @@
    "earth": null,
    "story_year": "2018 / tương lai 2091",
    "summary": "Đội của Coulson bị đưa tới tương lai năm 2091, nơi Trái Đất đã vỡ và loài người bị Kree bắt làm nô lệ. Trở về hiện tại, họ phải ngăn thảm họa đó. Coulson biết mình sắp chết vì cái giá của việc hồi sinh.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F018",
@@ -638,7 +718,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "T'Challa lên ngôi vua Wakanda, vương quốc bí mật giàu vibranium. Người anh họ Erik Killmonger trở về đòi ngai vàng và muốn dùng vũ khí Wakanda giải phóng người da màu khắp thế giới. Sau khi thắng, T'Challa quyết định mở cửa Wakanda ra thế giới."
+   "summary": "T'Challa lên ngôi vua Wakanda, vương quốc bí mật giàu vibranium. Người anh họ Erik Killmonger trở về đòi ngai vàng và muốn dùng vũ khí Wakanda giải phóng người da màu khắp thế giới. Sau khi thắng, T'Challa quyết định mở cửa Wakanda ra thế giới.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "N008",
@@ -652,7 +734,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2017",
-   "summary": "Darryl có bạn cùng phòng mới là Grandmaster, kẻ vừa mất ngai vàng ở Sakaar và đang tập sống như người Trái Đất."
+   "summary": "Darryl có bạn cùng phòng mới là Grandmaster, kẻ vừa mất ngai vàng ở Sakaar và đang tập sống như người Trái Đất.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S017",
@@ -670,7 +754,9 @@
    "earth": null,
    "story_year": "2017",
    "summary": "Jessica điều tra tổ chức IGH, nơi đã thí nghiệm trên cô, và phát hiện mẹ ruột còn sống, cũng có siêu năng lực nhưng không kiểm soát được cơn giận.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F019",
@@ -684,7 +770,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2018",
-   "summary": "Thanos đi gom sáu Viên Đá Vô Cực để xóa sổ một nửa sự sống. Avengers chia nhiều mặt trận: ở Titan, New York, Wakanda và trên tàu không gian. Thanos đánh đổi Gamora lấy Viên Đá Linh Hồn, giết Loki và Vision, rồi búng tay. Một nửa sự sống tan thành bụi."
+   "summary": "Thanos đi gom sáu Viên Đá Vô Cực để xóa sổ một nửa sự sống. Avengers chia nhiều mặt trận: ở Titan, New York, Wakanda và trên tàu không gian. Thanos đánh đổi Gamora lấy Viên Đá Linh Hồn, giết Loki và Vision, rồi búng tay. Một nửa sự sống tan thành bụi.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S018",
@@ -702,7 +790,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Hai thiếu niên ở New Orleans, Tandy và Tyrone, có năng lực trái ngược (ánh sáng và bóng tối) sau một tai nạn ở giàn khoan Roxxon, và phải học cách dựa vào nhau.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S019",
@@ -720,7 +810,9 @@
    "earth": null,
    "story_year": "2017",
    "summary": "Luke Cage nổi tiếng ở Harlem nhưng đối mặt Bushmaster, kẻ muốn trả thù gia đình Mariah Dillard. Cuối mùa, Luke tiếp quản câu lạc bộ Harlem's Paradise.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F020",
@@ -734,7 +826,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2018",
-   "summary": "Đang bị giam lỏng sau Civil War, Scott Lang giúp Hank Pym và Hope cứu Janet van Dyne khỏi Lượng Tử Giới, trong lúc né cô gái Ghost, người có cơ thể lúc ẩn lúc hiện."
+   "summary": "Đang bị giam lỏng sau Civil War, Scott Lang giúp Hank Pym và Hope cứu Janet van Dyne khỏi Lượng Tử Giới, trong lúc né cô gái Ghost, người có cơ thể lúc ẩn lúc hiện.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S020",
@@ -752,7 +846,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Danny Rand bảo vệ Chinatown thay Daredevil, nhưng bạn cũ Davos muốn đoạt sức mạnh Nắm Đấm Sắt. Cuối mùa, Colleen Wing nhận sức mạnh này.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S021",
@@ -770,7 +866,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Matt Murdock sống sót và mất niềm tin. Wilson Fisk ra tù bằng thỏa thuận với FBI và dựng ra Bullseye giả Daredevil để bôi nhọ anh. Matt, Karen và Foggy hợp sức đưa Fisk vào tù lại.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S022",
@@ -788,7 +886,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Nhóm Runaways sống trốn trong một ngôi nhà bỏ hoang, vừa tránh bố mẹ vừa đối mặt Jonah, sinh vật ngoài hành tinh đứng sau tổ chức Pride.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S023",
@@ -806,7 +906,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Frank Castle đang sống ẩn dật thì phải bảo vệ một cô gái bị truy sát, trong lúc Billy Russo (Jigsaw) tỉnh lại và quay về.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F021",
@@ -820,7 +922,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "1995",
-   "summary": "Năm 1995, Carol Danvers là chiến binh Kree mất trí nhớ. Rơi xuống Trái Đất, cô gặp Nick Fury trẻ, phát hiện mình là phi công người Mỹ và người Skrull mới là nạn nhân chiến tranh. Cô giải phóng toàn bộ sức mạnh từ năng lượng Tesseract."
+   "summary": "Năm 1995, Carol Danvers là chiến binh Kree mất trí nhớ. Rơi xuống Trái Đất, cô gặp Nick Fury trẻ, phát hiện mình là phi công người Mỹ và người Skrull mới là nạn nhân chiến tranh. Cô giải phóng toàn bộ sức mạnh từ năng lượng Tesseract.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S024",
@@ -838,7 +942,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Cloak và Dagger tìm cách cứu những cô gái bị bắt cóc ở New Orleans, đối đầu kẻ buôn người dùng ma túy nguy hiểm, và kẻ thù có hai nhân cách Mayhem.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F022",
@@ -852,7 +958,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2023",
-   "summary": "Năm năm sau cú búng tay, Scott Lang thoát khỏi Lượng Tử Giới với ý tưởng du hành thời gian. Avengers quay về quá khứ (2012, 2013, 2014, 1970) để gom các Viên Đá, đưa mọi người trở lại. Trận chiến cuối với Thanos kết thúc khi Tony Stark búng tay và hy sinh. Steve ở lại quá khứ sống với Peggy."
+   "summary": "Năm năm sau cú búng tay, Scott Lang thoát khỏi Lượng Tử Giới với ý tưởng du hành thời gian. Avengers quay về quá khứ (2012, 2013, 2014, 1970) để gom các Viên Đá, đưa mọi người trở lại. Trận chiến cuối với Thanos kết thúc khi Tony Stark búng tay và hy sinh. Steve ở lại quá khứ sống với Peggy.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S025",
@@ -870,7 +978,9 @@
    "earth": null,
    "story_year": "2019",
    "summary": "Sau cái chết của Coulson, một người giống hệt ông tên Sarge xuất hiện cùng nhóm thợ săn ngoài hành tinh. Fitz và Simmons lạc ngoài vũ trụ trước khi đoàn tụ.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S026",
@@ -888,7 +998,9 @@
    "earth": null,
    "story_year": "2018",
    "summary": "Jessica và Trish ngày càng đối đầu khi Trish có siêu năng lực và trở thành kẻ trừng phạt quá tay, cùng lúc Jessica truy một sát nhân thông minh tên Gregory Salinger.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F023",
@@ -902,7 +1014,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024",
-   "summary": "Tám tháng sau Endgame, Peter Parker đi du lịch châu Âu cùng lớp thì bị Nick Fury kéo vào cuộc chiến với “Nguyên Tố”. Mysterio, người tự xưng đến từ vũ trụ khác, hóa ra là kẻ lừa đảo dùng ảo ảnh để chiếm công nghệ của Tony. Cuối phim, hắn công khai danh tính thật của Peter."
+   "summary": "Tám tháng sau Endgame, Peter Parker đi du lịch châu Âu cùng lớp thì bị Nick Fury kéo vào cuộc chiến với “Nguyên Tố”. Mysterio, người tự xưng đến từ vũ trụ khác, hóa ra là kẻ lừa đảo dùng ảo ảnh để chiếm công nghệ của Tony. Cuối phim, hắn công khai danh tính thật của Peter.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S027",
@@ -920,7 +1034,9 @@
    "earth": null,
    "story_year": "2019",
    "summary": "Mùa cuối: nhóm Runaways đối đầu phù thủy Morgan le Fay, có cả cuộc gặp với Cloak và Dagger.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S028",
@@ -938,7 +1054,9 @@
    "earth": null,
    "story_year": "1931–1983, 2019",
    "summary": "Mùa cuối: đội S.H.I.E.L.D. du hành ngược thời gian, từ năm 1931 tới những năm 1980, để chặn người Chronicom xóa sổ tổ chức. Cuối cùng họ chia tay, mỗi người một con đường.",
-   "phase_by_release": true
+   "phase_by_release": true,
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S029",
@@ -952,7 +1070,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2023",
-   "summary": "Wanda và Vision sống trong một thị trấn như phim sitcom, đổi phong cách theo từng thập niên. Thật ra Vision đã chết; Wanda vì đau buồn đã biến thị trấn Westview thành thế giới ảo và giam người dân trong đó. Phù thủy Agatha Harkness lộ diện, gọi Wanda là Scarlet Witch."
+   "summary": "Wanda và Vision sống trong một thị trấn như phim sitcom, đổi phong cách theo từng thập niên. Thật ra Vision đã chết; Wanda vì đau buồn đã biến thị trấn Westview thành thế giới ảo và giam người dân trong đó. Phù thủy Agatha Harkness lộ diện, gọi Wanda là Scarlet Witch.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S030",
@@ -966,7 +1086,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024",
-   "summary": "Sam Wilson từ chối chiếc khiên Steve trao, chính phủ đưa nó cho John Walker. Sam và Bucky truy nhóm Flag Smashers chống biên giới, cùng Zemo vượt ngục giúp sức. Sam nhận ra ý nghĩa của khiên và trở thành Captain America mới."
+   "summary": "Sam Wilson từ chối chiếc khiên Steve trao, chính phủ đưa nó cho John Walker. Sam và Bucky truy nhóm Flag Smashers chống biên giới, cùng Zemo vượt ngục giúp sức. Sam nhận ra ý nghĩa của khiên và trở thành Captain America mới.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S031",
@@ -981,7 +1103,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "Ngoài thời gian (Loki từ năm 2012)",
-   "summary": "Loki năm 2012 vừa trốn đi với Tesseract thì bị Cục Quản lý Biến đổi Thời gian (TVA) bắt vì “phá” dòng thời gian. Anh hợp tác với Mobius để săn Sylvie, một biến thể nữ của chính mình. Cuối mùa, họ gặp Kẻ Ở Lại (He Who Remains), người tạo TVA. Sylvie giết hắn, khiến đa vũ trụ bùng nổ."
+   "summary": "Loki năm 2012 vừa trốn đi với Tesseract thì bị Cục Quản lý Biến đổi Thời gian (TVA) bắt vì “phá” dòng thời gian. Anh hợp tác với Mobius để săn Sylvie, một biến thể nữ của chính mình. Cuối mùa, họ gặp Kẻ Ở Lại (He Who Remains), người tạo TVA. Sylvie giết hắn, khiến đa vũ trụ bùng nổ.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F024",
@@ -995,7 +1119,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2016",
-   "summary": "Giữa Civil War và Infinity War, Natasha Romanoff trốn chạy và đoàn tụ với “gia đình giả” thời điệp viên: em gái Yelena, Melina và Red Guardian. Họ cùng phá Phòng Đỏ của Dreykov, nơi tẩy não các nữ sát thủ Góa Phụ Đen."
+   "summary": "Giữa Civil War và Infinity War, Natasha Romanoff trốn chạy và đoàn tụ với “gia đình giả” thời điệp viên: em gái Yelena, Melina và Red Guardian. Họ cùng phá Phòng Đỏ của Dreykov, nơi tẩy não các nữ sát thủ Góa Phụ Đen.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S032",
@@ -1011,7 +1137,9 @@
    "earth": null,
    "animated": true,
    "story_year": "Đa vũ trụ",
-   "summary": "Uatu, Người Quan Sát, kể lại những vũ trụ khác nơi một quyết định thay đổi tất cả: Peggy Carter thành siêu chiến binh, T'Challa làm Star-Lord, zombie lan khắp Trái Đất. Cuối mùa, Ultron ở một vũ trụ đoạt đủ Viên Đá và Uatu lập nhóm Vệ Binh Đa Vũ Trụ chống hắn."
+   "summary": "Uatu, Người Quan Sát, kể lại những vũ trụ khác nơi một quyết định thay đổi tất cả: Peggy Carter thành siêu chiến binh, T'Challa làm Star-Lord, zombie lan khắp Trái Đất. Cuối mùa, Ultron ở một vũ trụ đoạt đủ Viên Đá và Uatu lập nhóm Vệ Binh Đa Vũ Trụ chống hắn.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F025",
@@ -1025,7 +1153,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024",
-   "summary": "Shang-Chi sống bình thường ở San Francisco cho tới khi cha anh, Xu Wenwu, thủ lĩnh Thập Nhẫn, tìm anh và em gái Xialing. Wenwu muốn phá cánh cổng ở làng Ta Lo vì tin vợ đã chết còn sống. Thật ra cổng giam một con quỷ. Shang-Chi làm chủ mười chiếc nhẫn."
+   "summary": "Shang-Chi sống bình thường ở San Francisco cho tới khi cha anh, Xu Wenwu, thủ lĩnh Thập Nhẫn, tìm anh và em gái Xialing. Wenwu muốn phá cánh cổng ở làng Ta Lo vì tin vợ đã chết còn sống. Thật ra cổng giam một con quỷ. Shang-Chi làm chủ mười chiếc nhẫn.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F026",
@@ -1039,7 +1169,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "5000 TCN – 2024",
-   "summary": "Mười Eternals được các Celestial gửi tới Trái Đất khoảng 7000 năm trước (năm 5000 TCN) để bảo vệ loài người khỏi Deviants. Sau cú búng tay, họ phát hiện sự thật: Trái Đất là “quả trứng” nuôi một Celestial mới, và việc trỗi dậy sẽ hủy diệt hành tinh. Nhóm chia rẽ; Sersi ngăn được cuộc trỗi dậy."
+   "summary": "Mười Eternals được các Celestial gửi tới Trái Đất khoảng 7000 năm trước (năm 5000 TCN) để bảo vệ loài người khỏi Deviants. Sau cú búng tay, họ phát hiện sự thật: Trái Đất là “quả trứng” nuôi một Celestial mới, và việc trỗi dậy sẽ hủy diệt hành tinh. Nhóm chia rẽ; Sersi ngăn được cuộc trỗi dậy.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S033",
@@ -1053,7 +1185,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024 (Giáng sinh)",
-   "summary": "Clint Barton muốn về nhà đón Giáng sinh, nhưng cô gái trẻ Kate Bishop vô tình mặc bộ đồ Ronin cũ của anh, kéo cả hai vào rắc rối với băng Tracksuit Mafia, Maya Lopez (Echo), Yelena Belova và trùm Kingpin."
+   "summary": "Clint Barton muốn về nhà đón Giáng sinh, nhưng cô gái trẻ Kate Bishop vô tình mặc bộ đồ Ronin cũ của anh, kéo cả hai vào rắc rối với băng Tracksuit Mafia, Maya Lopez (Echo), Yelena Belova và trùm Kingpin.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F027",
@@ -1067,7 +1201,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024",
-   "summary": "Bị lộ danh tính, Peter nhờ Doctor Strange làm phép cho cả thế giới quên. Phép hỏng, kéo các ác nhân từ những vũ trụ Spider-Man khác tới, kèm hai Peter Parker khác. Ba Spider-Man cùng “chữa” các ác nhân; dì May qua đời. Cuối cùng Strange xóa Peter khỏi ký ức mọi người."
+   "summary": "Bị lộ danh tính, Peter nhờ Doctor Strange làm phép cho cả thế giới quên. Phép hỏng, kéo các ác nhân từ những vũ trụ Spider-Man khác tới, kèm hai Peter Parker khác. Ba Spider-Man cùng “chữa” các ác nhân; dì May qua đời. Cuối cùng Strange xóa Peter khỏi ký ức mọi người.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S034",
@@ -1081,7 +1217,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Steven Grant, nhân viên cửa hàng lưu niệm ở London, phát hiện mình có nhân cách khác là lính đánh thuê Marc Spector, kẻ phụng sự thần Mặt Trăng Khonshu. Họ phải ngăn Arthur Harrow giải phóng nữ thần Ammit."
+   "summary": "Steven Grant, nhân viên cửa hàng lưu niệm ở London, phát hiện mình có nhân cách khác là lính đánh thuê Marc Spector, kẻ phụng sự thần Mặt Trăng Khonshu. Họ phải ngăn Arthur Harrow giải phóng nữ thần Ammit.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F028",
@@ -1095,7 +1233,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2024",
-   "summary": "Doctor Strange bảo vệ America Chavez, cô gái có thể nhảy giữa các vũ trụ, khỏi Wanda: cô đã bị Darkhold tha hóa và muốn cướp năng lực của America để tới vũ trụ có con mình. Strange gặp Illuminati ở vũ trụ 838 và nhiều biến thể của chính mình."
+   "summary": "Doctor Strange bảo vệ America Chavez, cô gái có thể nhảy giữa các vũ trụ, khỏi Wanda: cô đã bị Darkhold tha hóa và muốn cướp năng lực của America để tới vũ trụ có con mình. Strange gặp Illuminati ở vũ trụ 838 và nhiều biến thể của chính mình.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S035",
@@ -1109,7 +1249,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Kamala Khan, nữ sinh ở New Jersey mê Captain Marvel, nhận được năng lực ánh sáng từ chiếc vòng của bà cố. Cô khám phá nguồn gốc gia đình liên quan tới chiều không gian Noor và cuộc Chia cắt Ấn Độ năm 1947."
+   "summary": "Kamala Khan, nữ sinh ở New Jersey mê Captain Marvel, nhận được năng lực ánh sáng từ chiếc vòng của bà cố. Cô khám phá nguồn gốc gia đình liên quan tới chiều không gian Noor và cuộc Chia cắt Ấn Độ năm 1947.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F029",
@@ -1123,7 +1265,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Thor đang tìm lại chính mình thì phải chặn Gorr, kẻ thề giết hết các vị thần. Jane Foster, đang bị ung thư, cầm lại búa Mjolnir và trở thành Mighty Thor. Cuối phim Jane hy sinh và Thor nhận nuôi con gái của Gorr."
+   "summary": "Thor đang tìm lại chính mình thì phải chặn Gorr, kẻ thề giết hết các vị thần. Jane Foster, đang bị ung thư, cầm lại búa Mjolnir và trở thành Mighty Thor. Cuối phim Jane hy sinh và Thor nhận nuôi con gái của Gorr.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S036",
@@ -1139,7 +1283,9 @@
    "earth": "E616",
    "animated": true,
    "story_year": "2014–2017",
-   "summary": "Loạt phim hoạt hình ngắn về Groot con lúc còn bé, nghịch ngợm khám phá phi thuyền của Vệ Binh."
+   "summary": "Loạt phim hoạt hình ngắn về Groot con lúc còn bé, nghịch ngợm khám phá phi thuyền của Vệ Binh.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S037",
@@ -1153,7 +1299,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Luật sư Jennifer Walters bị nhiễm máu của anh họ Bruce Banner và có thể hóa She-Hulk. Cô vừa làm luật sư cho giới siêu năng lực, vừa đối mặt nhóm đàn ông ghét cô trên mạng. Series hay phá vỡ “bức tường thứ tư”."
+   "summary": "Luật sư Jennifer Walters bị nhiễm máu của anh họ Bruce Banner và có thể hóa She-Hulk. Cô vừa làm luật sư cho giới siêu năng lực, vừa đối mặt nhóm đàn ông ghét cô trên mạng. Series hay phá vỡ “bức tường thứ tư”.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "P001",
@@ -1167,7 +1315,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Phim đen trắng phong cách kinh dị cổ: những thợ săn quái vật tụ họp tranh một báu vật. Jack Russell bí mật là người sói, và Elsa Bloodstone giúp anh thoát."
+   "summary": "Phim đen trắng phong cách kinh dị cổ: những thợ săn quái vật tụ họp tranh một báu vật. Jack Russell bí mật là người sói, và Elsa Bloodstone giúp anh thoát.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F030",
@@ -1181,7 +1331,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Sau khi vua T'Challa mất, Wakanda bị thế giới nhòm ngó vibranium. Namor, vua của vương quốc dưới biển Talokan, đe dọa chiến tranh. Shuri dựng lại thảo dược hình tim và trở thành Black Panther mới."
+   "summary": "Sau khi vua T'Challa mất, Wakanda bị thế giới nhòm ngó vibranium. Namor, vua của vương quốc dưới biển Talokan, đe dọa chiến tranh. Shuri dựng lại thảo dược hình tim và trở thành Black Panther mới.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "P002",
@@ -1195,7 +1347,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "2025",
-   "summary": "Mantis và Drax bay xuống Trái Đất để “bắt cóc” diễn viên Kevin Bacon làm quà Giáng sinh cho Peter Quill. Mantis tiết lộ cô là em gái cùng cha của Peter."
+   "summary": "Mantis và Drax bay xuống Trái Đất để “bắt cóc” diễn viên Kevin Bacon làm quà Giáng sinh cho Peter Quill. Mantis tiết lộ cô là em gái cùng cha của Peter.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F031",
@@ -1209,7 +1363,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Scott Lang, Hope, Cassie, Hank và Janet bị hút vào Lượng Tử Giới. Ở đó Janet tiết lộ kẻ cô từng giúp rồi giam lại: Kang Kẻ Chinh Phục, một biến thể bị đày của Kẻ Ở Lại. Darren Cross trở lại thành M.O.D.O.K. Cả nhà hợp sức đánh bại Kang."
+   "summary": "Scott Lang, Hope, Cassie, Hank và Janet bị hút vào Lượng Tử Giới. Ở đó Janet tiết lộ kẻ cô từng giúp rồi giam lại: Kang Kẻ Chinh Phục, một biến thể bị đày của Kẻ Ở Lại. Darren Cross trở lại thành M.O.D.O.K. Cả nhà hợp sức đánh bại Kang.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F032",
@@ -1223,7 +1379,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Rocket bị thương nặng, cả nhóm Vệ Binh phải tìm cách cứu cậu, lần ra quá khứ đau đớn: Rocket là sản phẩm thí nghiệm của High Evolutionary, kẻ muốn tạo ra xã hội “hoàn hảo”. Sau khi thắng, nhóm chia tay; Rocket làm thủ lĩnh mới, Peter Quill về Trái Đất thăm ông."
+   "summary": "Rocket bị thương nặng, cả nhóm Vệ Binh phải tìm cách cứu cậu, lần ra quá khứ đau đớn: Rocket là sản phẩm thí nghiệm của High Evolutionary, kẻ muốn tạo ra xã hội “hoàn hảo”. Sau khi thắng, nhóm chia tay; Rocket làm thủ lĩnh mới, Peter Quill về Trái Đất thăm ông.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S038",
@@ -1237,7 +1395,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Nick Fury trở về Trái Đất khi một nhóm Skrull nổi loạn do Gravik cầm đầu cài người vào các vị trí quyền lực, muốn chiếm Trái Đất. Maria Hill hy sinh; hóa ra James Rhodes đã bị Skrull thay thế từ lâu."
+   "summary": "Nick Fury trở về Trái Đất khi một nhóm Skrull nổi loạn do Gravik cầm đầu cài người vào các vị trí quyền lực, muốn chiếm Trái Đất. Maria Hill hy sinh; hóa ra James Rhodes đã bị Skrull thay thế từ lâu.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S039",
@@ -1253,7 +1413,9 @@
    "earth": "E616",
    "animated": true,
    "story_year": "",
-   "summary": "Mùa 2 của loạt phim ngắn về Groot con với những cuộc phiêu lưu nhỏ ngoài không gian."
+   "summary": "Mùa 2 của loạt phim ngắn về Groot con với những cuộc phiêu lưu nhỏ ngoài không gian.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S040",
@@ -1268,7 +1430,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "Ngoài thời gian",
-   "summary": "Loki bị trượt qua lại giữa các thời điểm. Cùng Mobius, Sylvie, kỹ sư Ouroboros và Victor Timely, anh cố cứu Cỗ Máy Dệt Thời Gian. Cuối cùng Loki tự ngồi lên ngai ở cuối thời gian, giữ các nhánh thời gian lại thành hình cây Yggdrasil, trở thành Thần Câu Chuyện."
+   "summary": "Loki bị trượt qua lại giữa các thời điểm. Cùng Mobius, Sylvie, kỹ sư Ouroboros và Victor Timely, anh cố cứu Cỗ Máy Dệt Thời Gian. Cuối cùng Loki tự ngồi lên ngai ở cuối thời gian, giữ các nhánh thời gian lại thành hình cây Yggdrasil, trở thành Thần Câu Chuyện.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F033",
@@ -1282,7 +1446,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Năng lực của Carol Danvers, Kamala Khan và Monica Rambeau bị rối vào nhau, cứ dùng là đổi chỗ. Họ phải hợp sức chặn Dar-Benn, thủ lĩnh Kree muốn hồi sinh quê nhà bằng cách hút tài nguyên các hành tinh khác. Cuối phim Monica bị kẹt ở vũ trụ khác."
+   "summary": "Năng lực của Carol Danvers, Kamala Khan và Monica Rambeau bị rối vào nhau, cứ dùng là đổi chỗ. Họ phải hợp sức chặn Dar-Benn, thủ lĩnh Kree muốn hồi sinh quê nhà bằng cách hút tài nguyên các hành tinh khác. Cuối phim Monica bị kẹt ở vũ trụ khác.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S041",
@@ -1298,7 +1464,9 @@
    "earth": null,
    "animated": true,
    "story_year": "Đa vũ trụ",
-   "summary": "Uatu tiếp tục kể chuyện các vũ trụ khác, như Nebula làm thám tử ở Xandar, Peggy Carter và Kahhori, cô gái Mohawk có sức mạnh Tesseract."
+   "summary": "Uatu tiếp tục kể chuyện các vũ trụ khác, như Nebula làm thám tử ở Xandar, Peggy Carter và Kahhori, cô gái Mohawk có sức mạnh Tesseract.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S042",
@@ -1312,7 +1480,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Sau Hawkeye, Maya Lopez về quê ở Oklahoma để trốn Kingpin. Cô kết nối lại với gia đình, gốc gác người Choctaw và năng lực được truyền từ tổ tiên."
+   "summary": "Sau Hawkeye, Maya Lopez về quê ở Oklahoma để trốn Kingpin. Cô kết nối lại với gia đình, gốc gác người Choctaw và năng lực được truyền từ tổ tiên.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F034",
@@ -1326,7 +1496,9 @@
    "studio": "Marvel Studios",
    "earth": "E10005",
    "story_year": "2024",
-   "summary": "Deadpool (Wade Wilson) ở vũ trụ 10005 bị TVA thông báo vũ trụ của anh sắp chết vì “người neo giữ” Wolverine đã mất. Anh đi tìm một Wolverine biến thể tệ nhất, cùng bị đày xuống Hư Không do Cassandra Nova cai trị, và gặp nhiều nhân vật bị lãng quên."
+   "summary": "Deadpool (Wade Wilson) ở vũ trụ 10005 bị TVA thông báo vũ trụ của anh sắp chết vì “người neo giữ” Wolverine đã mất. Anh đi tìm một Wolverine biến thể tệ nhất, cùng bị đày xuống Hư Không do Cassandra Nova cai trị, và gặp nhiều nhân vật bị lãng quên.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S043",
@@ -1340,7 +1512,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Agatha Harkness thoát khỏi phép của Wanda, mất hết sức mạnh, rồi cùng một cậu bé bí ẩn và nhóm phù thủy đi Con Đường Phù Thủy để lấy lại quyền năng. Cậu bé hóa ra là Billy Maximoff tái sinh, còn Rio Vidal chính là Thần Chết."
+   "summary": "Agatha Harkness thoát khỏi phép của Wanda, mất hết sức mạnh, rồi cùng một cậu bé bí ẩn và nhóm phù thủy đi Con Đường Phù Thủy để lấy lại quyền năng. Cậu bé hóa ra là Billy Maximoff tái sinh, còn Rio Vidal chính là Thần Chết.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S044",
@@ -1356,7 +1530,9 @@
    "earth": null,
    "animated": true,
    "story_year": "Đa vũ trụ",
-   "summary": "Mùa cuối: Uatu và các biến thể anh hùng đối đầu một mối đe dọa lớn có thể xóa sổ toàn bộ đa vũ trụ."
+   "summary": "Mùa cuối: Uatu và các biến thể anh hùng đối đầu một mối đe dọa lớn có thể xóa sổ toàn bộ đa vũ trụ.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F035",
@@ -1370,7 +1546,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Sam Wilson, nay là Captain America, bị cuốn vào âm mưu ám sát sau khi Thaddeus Ross làm Tổng thống Mỹ. Kẻ đứng sau là Samuel Sterns, nhà khoa học bị Ross lợi dụng. Ross biến thành Hulk Đỏ; cuộc tranh chấp xoay quanh kim loại adamantium từ Đảo Celestial."
+   "summary": "Sam Wilson, nay là Captain America, bị cuốn vào âm mưu ám sát sau khi Thaddeus Ross làm Tổng thống Mỹ. Kẻ đứng sau là Samuel Sterns, nhà khoa học bị Ross lợi dụng. Ross biến thành Hulk Đỏ; cuộc tranh chấp xoay quanh kim loại adamantium từ Đảo Celestial.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S045",
@@ -1385,7 +1563,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Một năm sau biến cố đau thương, Matt Murdock treo mặt nạ. Wilson Fisk trở thành Thị trưởng New York và lập đội cảnh sát chống người đeo mặt nạ. Matt phải trở lại làm Daredevil, gặp lại Frank Castle."
+   "summary": "Một năm sau biến cố đau thương, Matt Murdock treo mặt nạ. Wilson Fisk trở thành Thị trưởng New York và lập đội cảnh sát chống người đeo mặt nạ. Matt phải trở lại làm Daredevil, gặp lại Frank Castle.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F036",
@@ -1399,7 +1579,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Yelena Belova, Ghost, John Walker và Taskmaster bị Valentina gài để giết nhau (Taskmaster chết ngay). Những người còn lại, cùng Bucky và Red Guardian, thành một đội bất đắc dĩ, đối mặt Bob, người được tiêm siêu huyết thanh trở thành Sentry và mặt tối Void. Cuối phim Valentina công bố họ là “Tân Avengers”."
+   "summary": "Yelena Belova, Ghost, John Walker và Taskmaster bị Valentina gài để giết nhau (Taskmaster chết ngay). Những người còn lại, cùng Bucky và Red Guardian, thành một đội bất đắc dĩ, đối mặt Bob, người được tiêm siêu huyết thanh trở thành Sentry và mặt tối Void. Cuối phim Valentina công bố họ là “Tân Avengers”.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S046",
@@ -1413,7 +1595,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Riri Williams, sinh viên thiên tài bị đuổi khỏi MIT, tự chế bộ giáp, quay về Chicago và bắt tay băng trộm của Parker Robbins (The Hood) để có tiền nghiên cứu. Sức mạnh của The Hood hóa ra đến từ một thỏa thuận ma quỷ với Mephisto."
+   "summary": "Riri Williams, sinh viên thiên tài bị đuổi khỏi MIT, tự chế bộ giáp, quay về Chicago và bắt tay băng trộm của Parker Robbins (The Hood) để có tiền nghiên cứu. Sức mạnh của The Hood hóa ra đến từ một thỏa thuận ma quỷ với Mephisto.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F037",
@@ -1427,7 +1611,9 @@
    "studio": "Marvel Studios",
    "earth": "E828",
    "story_year": "",
-   "summary": "Ở Trái Đất-828 mang phong cách tương lai thập niên 1960, Reed Richards, Sue Storm, Johnny Storm và Ben Grimm là Bộ Tứ Siêu Đẳng được cả thế giới yêu mến. Khi Sue mang thai, sứ giả Silver Surfer đến báo tin Galactus sẽ nuốt chửng Trái Đất. Galactus đòi đứa bé Franklin; cả nhóm và người dân cùng chống lại, Sue hy sinh sức mình để đẩy Galactus đi."
+   "summary": "Ở Trái Đất-828 mang phong cách tương lai thập niên 1960, Reed Richards, Sue Storm, Johnny Storm và Ben Grimm là Bộ Tứ Siêu Đẳng được cả thế giới yêu mến. Khi Sue mang thai, sứ giả Silver Surfer đến báo tin Galactus sẽ nuốt chửng Trái Đất. Galactus đòi đứa bé Franklin; cả nhóm và người dân cùng chống lại, Sue hy sinh sức mình để đẩy Galactus đi.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S047",
@@ -1442,7 +1628,9 @@
    "earth": "E616",
    "animated": true,
    "story_year": "",
-   "summary": "Phim hoạt hình theo chân các chiến binh Hatut Zeraze của Wakanda qua nhiều thời đại lịch sử, đi khắp thế giới để thu hồi những cổ vật vibranium bị đánh cắp, giữ bí mật cho vương quốc."
+   "summary": "Phim hoạt hình theo chân các chiến binh Hatut Zeraze của Wakanda qua nhiều thời đại lịch sử, đi khắp thế giới để thu hồi những cổ vật vibranium bị đánh cắp, giữ bí mật cho vương quốc.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S048",
@@ -1457,7 +1645,9 @@
    "earth": null,
    "animated": true,
    "story_year": "",
-   "summary": "Phim hoạt hình mở rộng từ tập phim xác sống của What If...?. Ở một vũ trụ khác, đại dịch xác sống đã tràn khắp Trái Đất; một nhóm sống sót gồm Kamala Khan, Kate Bishop, Yelena Belova, Red Guardian và Riri Williams tìm cách chống lại đội quân xác sống của các siêu anh hùng cũ."
+   "summary": "Phim hoạt hình mở rộng từ tập phim xác sống của What If...?. Ở một vũ trụ khác, đại dịch xác sống đã tràn khắp Trái Đất; một nhóm sống sót gồm Kamala Khan, Kate Bishop, Yelena Belova, Red Guardian và Riri Williams tìm cách chống lại đội quân xác sống của các siêu anh hùng cũ.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S049",
@@ -1471,7 +1661,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Simon Williams, một diễn viên đầy tham vọng nhưng giấu siêu năng lực, đi thử vai trong bản làm lại bộ phim siêu anh hùng “Wonder Man” của đạo diễn Von Kovak. Cậu kết thân với Trevor Slattery, người bị Cục Kiểm soát Thiệt hại (DODC) ép theo dõi Simon, trong khi Hollywood cấm người có siêu năng lực đóng phim."
+   "summary": "Simon Williams, một diễn viên đầy tham vọng nhưng giấu siêu năng lực, đi thử vai trong bản làm lại bộ phim siêu anh hùng “Wonder Man” của đạo diễn Von Kovak. Cậu kết thân với Trevor Slattery, người bị Cục Kiểm soát Thiệt hại (DODC) ép theo dõi Simon, trong khi Hollywood cấm người có siêu năng lực đóng phim.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S050",
@@ -1486,7 +1678,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Wilson Fisk siết chặt quyền lực ở New York với tư cách Thị trưởng, dùng lực lượng chống siêu anh hùng nổi dậy truy lùng những người tự phát. Matt Murdock (Daredevil) cùng Karen Page và những đồng minh mới dẫn đầu phong trào chống lại Fisk."
+   "summary": "Wilson Fisk siết chặt quyền lực ở New York với tư cách Thị trưởng, dùng lực lượng chống siêu anh hùng nổi dậy truy lùng những người tự phát. Matt Murdock (Daredevil) cùng Karen Page và những đồng minh mới dẫn đầu phong trào chống lại Fisk.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "P003",
@@ -1500,7 +1694,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Phim đặc biệt dài khoảng 48 phút. Frank Castle đã giết hết những kẻ gây ra cái chết của vợ con; không còn mục đích sống, anh chìm trong đau buồn. Vụ thanh toán băng mafia ở khu Little Sicily khiến tội phạm bùng lên khắp khu phố, và một cuộc gặp bất ngờ kéo Frank trở lại."
+   "summary": "Phim đặc biệt dài khoảng 48 phút. Frank Castle đã giết hết những kẻ gây ra cái chết của vợ con; không còn mục đích sống, anh chìm trong đau buồn. Vụ thanh toán băng mafia ở khu Little Sicily khiến tội phạm bùng lên khắp khu phố, và một cuộc gặp bất ngờ kéo Frank trở lại.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F038",
@@ -1514,7 +1710,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Khoảng bốn năm sau phép của Doctor Strange khiến cả thế giới quên Peter Parker là ai, Peter vẫn làm Người Nhện một mình, nhớ MJ, Ned và dì May. Một kẻ trùm mũ có thể nhảy từ tâm trí người này sang người khác gây ra những vụ án không tưởng và nhắm vào Cục Kiểm soát Thiệt hại; Peter đụng độ cả The Hand, Punisher và Hulk."
+   "summary": "Khoảng bốn năm sau phép của Doctor Strange khiến cả thế giới quên Peter Parker là ai, Peter vẫn làm Người Nhện một mình, nhớ MJ, Ned và dì May. Một kẻ trùm mũ có thể nhảy từ tâm trí người này sang người khác gây ra những vụ án không tưởng và nhắm vào Cục Kiểm soát Thiệt hại; Peter đụng độ cả The Hand, Punisher và Hulk.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "S051",
@@ -1528,7 +1726,9 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "White Vision, bản dựng lại từ thân xác Vision, làm phục vụ quán rượu ở Edinburgh và mỗi đêm lui vào một thế giới trong tâm trí mang phong cách thập niên 1960. Cùng các AI cũ của Stark (FRIDAY, JARVIS, EDITH...), anh học lại cách làm người, đối mặt Ultron bị nhốt trên gác xép và nhận ra mình làm cha."
+   "summary": "White Vision, bản dựng lại từ thân xác Vision, làm phục vụ quán rượu ở Edinburgh và mỗi đêm lui vào một thế giới trong tâm trí mang phong cách thập niên 1960. Cùng các AI cũ của Stark (FRIDAY, JARVIS, EDITH...), anh học lại cách làm người, đối mặt Ultron bị nhốt trên gác xép và nhận ra mình làm cha.",
+   "in_mcu": true,
+   "franchise": "MCU"
   },
   {
    "id": "F039",
@@ -1542,7 +1742,489 @@
    "studio": "Marvel Studios",
    "earth": "E616",
    "story_year": "",
-   "summary": "Đa vũ trụ đang sụp đổ vì các “va chạm” (incursion) khi những Trái Đất đâm vào nhau. Doctor Doom muốn trừng phạt nhóm Avengers. Avengers, Bộ Tứ Siêu Đẳng và X-Men phải gác lại nghi ngờ để cứu thế giới của mình; Steve Rogers, Peggy Carter và con trai James cũng bị kéo vào cuộc."
+   "summary": "Đa vũ trụ đang sụp đổ vì các “va chạm” (incursion) khi những Trái Đất đâm vào nhau. Doctor Doom muốn trừng phạt nhóm Avengers. Avengers, Bộ Tứ Siêu Đẳng và X-Men phải gác lại nghi ngờ để cứu thế giới của mình; Steve Rogers, Peggy Carter và con trai James cũng bị kéo vào cuộc.",
+   "in_mcu": true,
+   "franchise": "MCU"
+  },
+  {
+   "id": "F040",
+   "type": "film",
+   "title": "Blade",
+   "phase": null,
+   "release": "1998-08",
+   "release_year": 1998,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "New Line Cinema",
+   "earth": null,
+   "story_year": "",
+   "summary": "Blade, nửa người nửa ma cà rồng, săn lũ ma cà rồng ở Mỹ cùng người thầy Whistler. Kẻ thù là Deacon Frost, ma cà rồng trẻ muốn hồi sinh thần máu La Magra để biến cả nhân loại thành mồi.",
+   "in_mcu": false,
+   "franchise": "Blade (New Line)"
+  },
+  {
+   "id": "F041",
+   "type": "film",
+   "title": "X-Men",
+   "phase": null,
+   "release": "2000-07",
+   "release_year": 2000,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": "Thế giới sợ hãi người đột biến. Giáo sư Charles Xavier và nhóm X-Men bảo vệ Rogue và Logan (Wolverine) khỏi Magneto, kẻ muốn dùng cỗ máy biến các lãnh đạo thế giới thành người đột biến.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F042",
+   "type": "film",
+   "title": "Blade II",
+   "phase": null,
+   "release": "2002-03",
+   "release_year": 2002,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "New Line Cinema",
+   "earth": null,
+   "story_year": "",
+   "summary": "Blade buộc phải hợp tác với chính lũ ma cà rồng để diệt Reapers, một chủng ma cà rồng đột biến săn cả người lẫn ma cà rồng.",
+   "in_mcu": false,
+   "franchise": "Blade (New Line)"
+  },
+  {
+   "id": "F043",
+   "type": "film",
+   "title": "Spider-Man",
+   "phase": null,
+   "release": "2002-05",
+   "release_year": 2002,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Cậu học sinh Peter Parker bị nhện biến đổi gen cắn, có siêu năng lực. Sau khi chú Ben bị giết, Peter thành Người Nhện, đối đầu Green Goblin, chính là Norman Osborn, bố của bạn thân Harry.",
+   "in_mcu": false,
+   "franchise": "Spider-Man (Sam Raimi)"
+  },
+  {
+   "id": "F044",
+   "type": "film",
+   "title": "Daredevil",
+   "phase": null,
+   "release": "2003-02",
+   "release_year": 2003,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": null,
+   "story_year": "",
+   "summary": "Luật sư mù Matt Murdock ban đêm làm Daredevil ở Hell's Kitchen. Anh yêu Elektra Natchios và đối đầu ông trùm Kingpin cùng sát thủ Bullseye.",
+   "in_mcu": false,
+   "franchise": "Daredevil (Fox)"
+  },
+  {
+   "id": "F045",
+   "type": "film",
+   "title": "X2",
+   "phase": null,
+   "release": "2003-05",
+   "release_year": 2003,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": "Sau vụ tấn công Nhà Trắng của Nightcrawler bị điều khiển, đại tá William Stryker mở chiến dịch diệt dị nhân. X-Men buộc phải bắt tay Magneto. Jean Grey hy sinh để cứu cả nhóm.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F046",
+   "type": "film",
+   "title": "Spider-Man 2",
+   "phase": null,
+   "release": "2004-06",
+   "release_year": 2004,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Peter Parker kiệt sức vì vừa làm Người Nhện vừa sống đời thường, có lúc mất cả năng lực. Nhà khoa học Otto Octavius bị bốn cánh tay máy chi phối, thành Doctor Octopus. Cuối phim Mary Jane biết bí mật của Peter.",
+   "in_mcu": false,
+   "franchise": "Spider-Man (Sam Raimi)"
+  },
+  {
+   "id": "F047",
+   "type": "film",
+   "title": "Blade: Trinity",
+   "phase": null,
+   "release": "2004-12",
+   "release_year": 2004,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "New Line Cinema",
+   "earth": null,
+   "story_year": "",
+   "summary": "Blade bị FBI truy nã, hợp tác với nhóm Nightstalkers để chống lại Drake (Dracula), ma cà rồng đầu tiên mà lũ ma cà rồng hồi sinh.",
+   "in_mcu": false,
+   "franchise": "Blade (New Line)"
+  },
+  {
+   "id": "F048",
+   "type": "film",
+   "title": "Elektra",
+   "phase": null,
+   "release": "2005-01",
+   "release_year": 2005,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": null,
+   "story_year": "",
+   "summary": "Elektra hồi sinh sau cái chết trong Daredevil và trở thành sát thủ thuê. Cô từ chối giết hai cha con mục tiêu và phải bảo vệ họ khỏi tổ chức The Hand.",
+   "in_mcu": false,
+   "franchise": "Daredevil (Fox)"
+  },
+  {
+   "id": "F049",
+   "type": "film",
+   "title": "Fantastic Four",
+   "phase": null,
+   "release": "2005-07",
+   "release_year": 2005,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": null,
+   "story_year": "",
+   "summary": "Bốn phi hành gia nhiễm tia vũ trụ trong một chuyến bay, có siêu năng lực và thành Bộ Tứ Siêu Đẳng. Nhà tài trợ Victor von Doom cũng bị biến đổi và trở thành kẻ thù của họ.",
+   "in_mcu": false,
+   "franchise": "Fantastic Four (Fox)"
+  },
+  {
+   "id": "F050",
+   "type": "film",
+   "title": "X-Men: The Last Stand",
+   "phase": null,
+   "release": "2006-05",
+   "release_year": 2006,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": "Một loại thuốc “chữa” đột biến ra đời, chia rẽ cộng đồng dị nhân. Jean Grey trở lại với nhân cách Phoenix, giết Cyclops và Giáo sư X. Magneto tấn công đảo Alcatraz; Logan buộc phải giết Jean.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F051",
+   "type": "film",
+   "title": "Spider-Man 3",
+   "phase": null,
+   "release": "2007-05",
+   "release_year": 2007,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Một chất cộng sinh ngoài hành tinh bám vào bộ đồ của Peter, khiến cậu trở nên hung hăng. Peter đối mặt Sandman (kẻ thực sự liên quan cái chết chú Ben), Harry Osborn (New Goblin) và Venom (Eddie Brock). Harry hy sinh cứu Peter.",
+   "in_mcu": false,
+   "franchise": "Spider-Man (Sam Raimi)"
+  },
+  {
+   "id": "F052",
+   "type": "film",
+   "title": "Fantastic Four: Rise of the Silver Surfer",
+   "phase": null,
+   "release": "2007-06",
+   "release_year": 2007,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": null,
+   "story_year": "",
+   "summary": "Sứ giả Silver Surfer đến Trái Đất, báo trước Galactus sẽ nuốt chửng hành tinh. Bộ Tứ Siêu Đẳng phải ngăn chặn, trong khi Doctor Doom tìm cách cướp sức mạnh của Surfer.",
+   "in_mcu": false,
+   "franchise": "Fantastic Four (Fox)"
+  },
+  {
+   "id": "F053",
+   "type": "film",
+   "title": "X-Men Origins: Wolverine",
+   "phase": null,
+   "release": "2009-05",
+   "release_year": 2009,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1845–1979",
+   "summary": "Logan và người anh cùng mẹ Victor Creed sống qua nhiều cuộc chiến của nước Mỹ, rồi gia nhập đội đặc nhiệm của William Stryker. Sau khi rời đội, Logan được gắn bộ xương adamantium và mất trí nhớ.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F054",
+   "type": "film",
+   "title": "X-Men: First Class",
+   "phase": null,
+   "release": "2011-06",
+   "release_year": 2011,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1944–1962",
+   "summary": "Năm 1962, Charles Xavier và Erik Lehnsherr còn là bạn, cùng tập hợp các dị nhân trẻ để ngăn Sebastian Shaw gây chiến tranh hạt nhân trong Khủng hoảng tên lửa Cuba. Cuối phim hai người chia rẽ, Erik thành Magneto.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F055",
+   "type": "film",
+   "title": "The Amazing Spider-Man",
+   "phase": null,
+   "release": "2012-07",
+   "release_year": 2012,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Peter Parker đi tìm sự thật về cha mẹ, bị nhện ở công ty Oscorp cắn. Cậu đối đầu Lizard, tức nhà khoa học Curt Connors, đồng nghiệp cũ của cha mình. Bố của bạn gái Gwen Stacy hy sinh.",
+   "in_mcu": false,
+   "franchise": "The Amazing Spider-Man (Sony)"
+  },
+  {
+   "id": "F056",
+   "type": "film",
+   "title": "The Wolverine",
+   "phase": null,
+   "release": "2013-07",
+   "release_year": 2013,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1945 / sau The Last Stand",
+   "summary": "Sau cái chết của Jean Grey, Logan sống ẩn dật thì được mời sang Nhật gặp Yashida, người lính anh từng cứu năm 1945. Yashida muốn lấy năng lực tự lành của Logan; Logan bảo vệ cháu gái ông là Mariko.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F057",
+   "type": "film",
+   "title": "X-Men: Days of Future Past",
+   "phase": null,
+   "release": "2014-05",
+   "release_year": 2014,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1973 / tương lai 2023",
+   "summary": "Năm 2023, người máy Sentinel săn lùng dị nhân tới gần tuyệt chủng. Kitty Pryde gửi ý thức của Logan về năm 1973 để thuyết phục Charles và Erik trẻ ngăn Mystique ám sát Bolivar Trask. Lịch sử được viết lại.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F058",
+   "type": "film",
+   "title": "The Amazing Spider-Man 2",
+   "phase": null,
+   "release": "2014-05",
+   "release_year": 2014,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Peter Parker đối đầu Electro (Max Dillon) và Green Goblin (Harry Osborn). Gwen Stacy tử nạn trong trận cuối, Peter suy sụp.",
+   "in_mcu": false,
+   "franchise": "The Amazing Spider-Man (Sony)"
+  },
+  {
+   "id": "F059",
+   "type": "film",
+   "title": "Fantastic Four (Fant4stic)",
+   "phase": null,
+   "release": "2015-08",
+   "release_year": 2015,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": null,
+   "story_year": "",
+   "summary": "Bản làm lại: Reed Richards trẻ cùng Sue, Johnny, Ben và Victor đi sang một chiều không gian khác, trở về với năng lực biến dị. Victor trở thành Doom và muốn hủy diệt Trái Đất.",
+   "in_mcu": false,
+   "franchise": "Fantastic Four (Fox)"
+  },
+  {
+   "id": "F060",
+   "type": "film",
+   "title": "Deadpool",
+   "phase": null,
+   "release": "2016-02",
+   "release_year": 2016,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": "Lính đánh thuê Wade Wilson bị ung thư, tham gia một chương trình bí mật và trở thành Deadpool bất tử nhưng mặt mũi biến dạng. Anh truy lùng Ajax để chữa mặt và cứu người yêu Vanessa, với sự giúp đỡ miễn cưỡng của Colossus.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F061",
+   "type": "film",
+   "title": "X-Men: Apocalypse",
+   "phase": null,
+   "release": "2016-05",
+   "release_year": 2016,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1983",
+   "summary": "Năm 1983, dị nhân cổ đại En Sabah Nur (Apocalypse) thức dậy sau hàng nghìn năm và chiêu mộ Magneto, Storm cùng nhiều dị nhân khác để thanh lọc thế giới. Jean Grey giải phóng sức mạnh Phoenix để đánh bại hắn.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F062",
+   "type": "film",
+   "title": "Logan",
+   "phase": null,
+   "release": "2017-03",
+   "release_year": 2017,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "2029",
+   "summary": "Năm 2029, dị nhân gần như tuyệt chủng. Logan già yếu chăm sóc Charles Xavier bị bệnh, rồi phải hộ tống cô bé Laura, một dị nhân được tạo ra từ ADN của anh. Logan hy sinh để cứu Laura và các đứa trẻ.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F063",
+   "type": "film",
+   "title": "Deadpool 2",
+   "phase": null,
+   "release": "2018-05",
+   "release_year": 2018,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": "Deadpool mất người yêu Vanessa, rồi cố bảo vệ cậu bé dị nhân Russell khỏi Cable, chiến binh từ tương lai. Anh lập đội X-Force và dùng thiết bị du hành thời gian để sửa sai.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F064",
+   "type": "film",
+   "title": "Venom",
+   "phase": null,
+   "release": "2018-10",
+   "release_year": 2018,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Phóng viên Eddie Brock bị một sinh vật cộng sinh ngoài hành tinh bám vào, trở thành Venom. Cả hai phải ngăn Carlton Drake và chất cộng sinh Riot của tập đoàn Life Foundation.",
+   "in_mcu": false,
+   "franchise": "Spider-Man Universe của Sony"
+  },
+  {
+   "id": "F065",
+   "type": "film",
+   "title": "Dark Phoenix",
+   "phase": null,
+   "release": "2019-06",
+   "release_year": 2019,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Fox",
+   "earth": "E10005",
+   "story_year": "1992",
+   "summary": "Năm 1992, trong một nhiệm vụ ngoài không gian, Jean Grey hấp thụ một thực thể vũ trụ và mất kiểm soát sức mạnh. Mystique chết; người ngoài hành tinh D'Bari muốn chiếm sức mạnh của Jean.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F066",
+   "type": "film",
+   "title": "The New Mutants",
+   "phase": null,
+   "release": "2020-08",
+   "release_year": 2020,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "20th Century Studios",
+   "earth": null,
+   "story_year": "",
+   "summary": "Năm thiếu niên dị nhân bị giam trong một bệnh viện bí mật để “theo dõi”. Họ phát hiện nơi này thuộc tập đoàn Essex và phải đối mặt những nỗi sợ hãi thành hình của chính mình.",
+   "in_mcu": false,
+   "franchise": "X-Men (Fox)"
+  },
+  {
+   "id": "F067",
+   "type": "film",
+   "title": "Venom: Let There Be Carnage",
+   "phase": null,
+   "release": "2021-10",
+   "release_year": 2021,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Sát nhân Cletus Kasady bị nhiễm một phần chất cộng sinh của Venom, trở thành Carnage. Eddie và Venom phải bỏ qua mâu thuẫn để ngăn Carnage. Cảnh sau danh đề, cả hai bị kéo sang vũ trụ MCU.",
+   "in_mcu": false,
+   "franchise": "Spider-Man Universe của Sony"
+  },
+  {
+   "id": "F068",
+   "type": "film",
+   "title": "Morbius",
+   "phase": null,
+   "release": "2022-04",
+   "release_year": 2022,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Nhà khoa học Michael Morbius tự chữa căn bệnh máu hiếm bằng ADN dơi và biến thành một sinh vật hút máu. Người bạn thân Milo cũng dùng thuốc và trở thành kẻ thù.",
+   "in_mcu": false,
+   "franchise": "Spider-Man Universe của Sony"
+  },
+  {
+   "id": "F069",
+   "type": "film",
+   "title": "Venom: The Last Dance",
+   "phase": null,
+   "release": "2024-10",
+   "release_year": 2024,
+   "release_order": null,
+   "chrono_order": null,
+   "studio": "Columbia Pictures (Sony)",
+   "earth": null,
+   "story_year": "",
+   "summary": "Eddie và Venom bị truy lùng ở cả hai thế giới, trong khi Knull, chúa tể của loài cộng sinh, cử quái vật đi tìm họ. Venom hy sinh để bảo vệ Eddie và Trái Đất.",
+   "in_mcu": false,
+   "franchise": "Spider-Man Universe của Sony"
   }
  ],
  "characters": [
@@ -3203,7 +3885,8 @@
    "alias": "Vulture",
    "earth": "E616",
    "appears_in": [
-    "F016"
+    "F016",
+    "F068"
    ]
   },
   {
@@ -4474,8 +5157,9 @@
    "id": "C277",
    "name": "Norman Osborn",
    "alias": "Green Goblin",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F043",
     "F027"
    ]
   },
@@ -4483,8 +5167,9 @@
    "id": "C278",
    "name": "Otto Octavius",
    "alias": "Doctor Octopus",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F046",
     "F027"
    ]
   },
@@ -4492,8 +5177,9 @@
    "id": "C279",
    "name": "Max Dillon",
    "alias": "Electro",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F058",
     "F027"
    ]
   },
@@ -4501,8 +5187,9 @@
    "id": "C280",
    "name": "Flint Marko",
    "alias": "Sandman",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F051",
     "F027"
    ]
   },
@@ -4510,8 +5197,9 @@
    "id": "C281",
    "name": "Curt Connors",
    "alias": "Lizard",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F055",
     "F027"
    ]
   },
@@ -4519,8 +5207,11 @@
    "id": "C282",
    "name": "Peter Parker (Tobey)",
    "alias": "Spider-Man",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F043",
+    "F046",
+    "F051",
     "F027"
    ]
   },
@@ -4528,8 +5219,10 @@
    "id": "C283",
    "name": "Peter Parker (Andrew)",
    "alias": "Spider-Man",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
+    "F055",
+    "F058",
     "F027"
    ]
   },
@@ -4537,9 +5230,12 @@
    "id": "C284",
    "name": "Eddie Brock",
    "alias": "Venom",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
-    "F027"
+    "F064",
+    "F067",
+    "F027",
+    "F069"
    ]
   },
   {
@@ -4609,7 +5305,7 @@
    "id": "C292",
    "name": "Charles Xavier",
    "alias": "",
-   "earth": "E616",
+   "earth": "E838",
    "appears_in": [
     "F028"
    ]
@@ -4951,7 +5647,7 @@
    "id": "C330",
    "name": "Hank McCoy",
    "alias": "Beast",
-   "earth": "E616",
+   "earth": null,
    "appears_in": [
     "F033"
    ]
@@ -5008,6 +5704,9 @@
    "alias": "Deadpool",
    "earth": "E10005",
    "appears_in": [
+    "F053",
+    "F060",
+    "F063",
     "F034"
    ]
   },
@@ -5053,15 +5752,19 @@
    "alias": "",
    "earth": "E10005",
    "appears_in": [
+    "F060",
+    "F063",
     "F034"
    ]
   },
   {
    "id": "C342",
    "name": "Johnny Storm (Chris Evans)",
-   "alias": "",
+   "alias": "Human Torch",
    "earth": "E10005",
    "appears_in": [
+    "F049",
+    "F052",
     "F034"
    ]
   },
@@ -5071,6 +5774,9 @@
    "alias": "",
    "earth": "E10005",
    "appears_in": [
+    "F040",
+    "F042",
+    "F047",
     "F034",
     "S048"
    ]
@@ -5081,6 +5787,7 @@
    "alias": "X-23",
    "earth": "E10005",
    "appears_in": [
+    "F062",
     "F034"
    ]
   },
@@ -5263,6 +5970,8 @@
    "alias": "Elektra",
    "earth": null,
    "appears_in": [
+    "F044",
+    "F048",
     "F034"
    ]
   },
@@ -5493,8 +6202,13 @@
    "id": "C389",
    "name": "Cyclops",
    "alias": "",
-   "earth": "E616",
+   "earth": "E10005",
    "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F061",
+    "F065",
     "F039"
    ]
   },
@@ -5502,9 +6216,885 @@
    "id": "C390",
    "name": "Mystique",
    "alias": "",
-   "earth": "E616",
+   "earth": "E10005",
    "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F054",
+    "F057",
+    "F061",
+    "F065",
     "F039"
+   ]
+  },
+  {
+   "id": "C391",
+   "name": "Abraham Whistler",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F040",
+    "F042",
+    "F047"
+   ]
+  },
+  {
+   "id": "C392",
+   "name": "Deacon Frost",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F040"
+   ]
+  },
+  {
+   "id": "C393",
+   "name": "Karen Jenson",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F040"
+   ]
+  },
+  {
+   "id": "C394",
+   "name": "Charles Xavier (Fox X-Men)",
+   "alias": "Giáo sư X",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F054",
+    "F057",
+    "F061",
+    "F062",
+    "F065"
+   ]
+  },
+  {
+   "id": "C395",
+   "name": "Logan (Fox X-Men)",
+   "alias": "Wolverine",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F053",
+    "F056",
+    "F057",
+    "F062"
+   ]
+  },
+  {
+   "id": "C396",
+   "name": "Erik Lehnsherr",
+   "alias": "Magneto",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F054",
+    "F057",
+    "F061",
+    "F065"
+   ]
+  },
+  {
+   "id": "C397",
+   "name": "Rogue",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050"
+   ]
+  },
+  {
+   "id": "C398",
+   "name": "Jean Grey",
+   "alias": "Phoenix",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F061",
+    "F065"
+   ]
+  },
+  {
+   "id": "C399",
+   "name": "Storm",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F057",
+    "F061",
+    "F065"
+   ]
+  },
+  {
+   "id": "C400",
+   "name": "Sabretooth",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F041"
+   ]
+  },
+  {
+   "id": "C401",
+   "name": "Toad",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F041"
+   ]
+  },
+  {
+   "id": "C402",
+   "name": "Nyssa",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F042"
+   ]
+  },
+  {
+   "id": "C403",
+   "name": "Jared Nomak",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F042"
+   ]
+  },
+  {
+   "id": "C404",
+   "name": "Mary Jane Watson",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F043",
+    "F046",
+    "F051"
+   ]
+  },
+  {
+   "id": "C405",
+   "name": "Harry Osborn",
+   "alias": "New Goblin",
+   "earth": null,
+   "appears_in": [
+    "F043",
+    "F046",
+    "F051"
+   ]
+  },
+  {
+   "id": "C406",
+   "name": "May Parker (Raimi)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F043",
+    "F046",
+    "F051"
+   ]
+  },
+  {
+   "id": "C407",
+   "name": "Ben Parker (Raimi)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F043"
+   ]
+  },
+  {
+   "id": "C408",
+   "name": "J. Jonah Jameson (Raimi)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F043",
+    "F046"
+   ]
+  },
+  {
+   "id": "C409",
+   "name": "Matt Murdock (Ben Affleck)",
+   "alias": "Daredevil",
+   "earth": null,
+   "appears_in": [
+    "F044"
+   ]
+  },
+  {
+   "id": "C410",
+   "name": "Wilson Fisk (Michael Clarke Duncan)",
+   "alias": "Kingpin",
+   "earth": null,
+   "appears_in": [
+    "F044"
+   ]
+  },
+  {
+   "id": "C411",
+   "name": "Bullseye (Colin Farrell)",
+   "alias": "Bullseye",
+   "earth": null,
+   "appears_in": [
+    "F044"
+   ]
+  },
+  {
+   "id": "C412",
+   "name": "Foggy Nelson (Jon Favreau)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F044"
+   ]
+  },
+  {
+   "id": "C413",
+   "name": "Nightcrawler",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F045",
+    "F061"
+   ]
+  },
+  {
+   "id": "C414",
+   "name": "William Stryker",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F045",
+    "F053"
+   ]
+  },
+  {
+   "id": "C415",
+   "name": "Pyro",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F045"
+   ]
+  },
+  {
+   "id": "C416",
+   "name": "Abigail Whistler",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F047"
+   ]
+  },
+  {
+   "id": "C417",
+   "name": "Hannibal King",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F047"
+   ]
+  },
+  {
+   "id": "C418",
+   "name": "Drake",
+   "alias": "Dracula",
+   "earth": null,
+   "appears_in": [
+    "F047"
+   ]
+  },
+  {
+   "id": "C419",
+   "name": "Stick (Terence Stamp)",
+   "alias": "Stick",
+   "earth": null,
+   "appears_in": [
+    "F048"
+   ]
+  },
+  {
+   "id": "C420",
+   "name": "Abby Miller",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F048"
+   ]
+  },
+  {
+   "id": "C421",
+   "name": "Mark Miller",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F048"
+   ]
+  },
+  {
+   "id": "C422",
+   "name": "Reed Richards (Ioan Gruffudd)",
+   "alias": "Mister Fantastic",
+   "earth": null,
+   "appears_in": [
+    "F049",
+    "F052"
+   ]
+  },
+  {
+   "id": "C423",
+   "name": "Sue Storm (Jessica Alba)",
+   "alias": "Invisible Woman",
+   "earth": null,
+   "appears_in": [
+    "F049",
+    "F052"
+   ]
+  },
+  {
+   "id": "C424",
+   "name": "Ben Grimm (Michael Chiklis)",
+   "alias": "The Thing",
+   "earth": null,
+   "appears_in": [
+    "F049",
+    "F052"
+   ]
+  },
+  {
+   "id": "C425",
+   "name": "Victor von Doom (Julian McMahon)",
+   "alias": "Doctor Doom",
+   "earth": null,
+   "appears_in": [
+    "F049",
+    "F052"
+   ]
+  },
+  {
+   "id": "C426",
+   "name": "Hank McCoy (Fox X-Men)",
+   "alias": "Beast",
+   "earth": "E10005",
+   "appears_in": [
+    "F050",
+    "F054",
+    "F057",
+    "F061",
+    "F065"
+   ]
+  },
+  {
+   "id": "C427",
+   "name": "Juggernaut",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F050",
+    "F063"
+   ]
+  },
+  {
+   "id": "C428",
+   "name": "Kitty Pryde",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F050",
+    "F057"
+   ]
+  },
+  {
+   "id": "C429",
+   "name": "Colossus",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F050",
+    "F060",
+    "F063"
+   ]
+  },
+  {
+   "id": "C430",
+   "name": "Eddie Brock (Topher Grace)",
+   "alias": "Venom",
+   "earth": null,
+   "appears_in": [
+    "F051"
+   ]
+  },
+  {
+   "id": "C431",
+   "name": "Norrin Radd",
+   "alias": "Silver Surfer",
+   "earth": null,
+   "appears_in": [
+    "F052"
+   ]
+  },
+  {
+   "id": "C432",
+   "name": "Victor Creed",
+   "alias": "Sabretooth",
+   "earth": "E10005",
+   "appears_in": [
+    "F053"
+   ]
+  },
+  {
+   "id": "C433",
+   "name": "Remy LeBeau (Taylor Kitsch)",
+   "alias": "Gambit",
+   "earth": "E10005",
+   "appears_in": [
+    "F053"
+   ]
+  },
+  {
+   "id": "C434",
+   "name": "Moira MacTaggert",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F054"
+   ]
+  },
+  {
+   "id": "C435",
+   "name": "Sebastian Shaw",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F054"
+   ]
+  },
+  {
+   "id": "C436",
+   "name": "Emma Frost",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F054"
+   ]
+  },
+  {
+   "id": "C437",
+   "name": "Havok",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F054"
+   ]
+  },
+  {
+   "id": "C438",
+   "name": "Gwen Stacy",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F055",
+    "F058"
+   ]
+  },
+  {
+   "id": "C439",
+   "name": "George Stacy",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F055"
+   ]
+  },
+  {
+   "id": "C440",
+   "name": "May Parker (Webb)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F055",
+    "F058"
+   ]
+  },
+  {
+   "id": "C441",
+   "name": "Ben Parker (Webb)",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F055"
+   ]
+  },
+  {
+   "id": "C442",
+   "name": "Mariko Yashida",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F056"
+   ]
+  },
+  {
+   "id": "C443",
+   "name": "Yukio",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F056"
+   ]
+  },
+  {
+   "id": "C444",
+   "name": "Ichirō Yashida",
+   "alias": "Silver Samurai",
+   "earth": "E10005",
+   "appears_in": [
+    "F056"
+   ]
+  },
+  {
+   "id": "C445",
+   "name": "Viper",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F056"
+   ]
+  },
+  {
+   "id": "C446",
+   "name": "Quicksilver (Fox)",
+   "alias": "Quicksilver",
+   "earth": "E10005",
+   "appears_in": [
+    "F057",
+    "F061"
+   ]
+  },
+  {
+   "id": "C447",
+   "name": "Bolivar Trask",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F057"
+   ]
+  },
+  {
+   "id": "C448",
+   "name": "Harry Osborn (Dane DeHaan)",
+   "alias": "Green Goblin",
+   "earth": null,
+   "appears_in": [
+    "F058"
+   ]
+  },
+  {
+   "id": "C449",
+   "name": "Reed Richards (Miles Teller)",
+   "alias": "Mister Fantastic",
+   "earth": null,
+   "appears_in": [
+    "F059"
+   ]
+  },
+  {
+   "id": "C450",
+   "name": "Sue Storm (Kate Mara)",
+   "alias": "Invisible Woman",
+   "earth": null,
+   "appears_in": [
+    "F059"
+   ]
+  },
+  {
+   "id": "C451",
+   "name": "Johnny Storm (Michael B. Jordan)",
+   "alias": "Human Torch",
+   "earth": null,
+   "appears_in": [
+    "F059"
+   ]
+  },
+  {
+   "id": "C452",
+   "name": "Ben Grimm (Jamie Bell)",
+   "alias": "The Thing",
+   "earth": null,
+   "appears_in": [
+    "F059"
+   ]
+  },
+  {
+   "id": "C453",
+   "name": "Victor von Doom (Toby Kebbell)",
+   "alias": "Doctor Doom",
+   "earth": null,
+   "appears_in": [
+    "F059"
+   ]
+  },
+  {
+   "id": "C454",
+   "name": "Ajax",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F060"
+   ]
+  },
+  {
+   "id": "C455",
+   "name": "Negasonic Teenage Warhead",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F060",
+    "F063"
+   ]
+  },
+  {
+   "id": "C456",
+   "name": "Weasel",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F060"
+   ]
+  },
+  {
+   "id": "C457",
+   "name": "En Sabah Nur",
+   "alias": "Apocalypse",
+   "earth": "E10005",
+   "appears_in": [
+    "F061"
+   ]
+  },
+  {
+   "id": "C458",
+   "name": "Caliban",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F062"
+   ]
+  },
+  {
+   "id": "C459",
+   "name": "Donald Pierce",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F062"
+   ]
+  },
+  {
+   "id": "C460",
+   "name": "X-24",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F062"
+   ]
+  },
+  {
+   "id": "C461",
+   "name": "Cable",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F063"
+   ]
+  },
+  {
+   "id": "C462",
+   "name": "Domino",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F063"
+   ]
+  },
+  {
+   "id": "C463",
+   "name": "Russell Collins",
+   "alias": "Firefist",
+   "earth": "E10005",
+   "appears_in": [
+    "F063"
+   ]
+  },
+  {
+   "id": "C464",
+   "name": "Anne Weying",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F064",
+    "F067"
+   ]
+  },
+  {
+   "id": "C465",
+   "name": "Carlton Drake",
+   "alias": "Riot",
+   "earth": null,
+   "appears_in": [
+    "F064"
+   ]
+  },
+  {
+   "id": "C466",
+   "name": "Cletus Kasady",
+   "alias": "Carnage",
+   "earth": null,
+   "appears_in": [
+    "F064",
+    "F067"
+   ]
+  },
+  {
+   "id": "C467",
+   "name": "Vuk",
+   "alias": "",
+   "earth": "E10005",
+   "appears_in": [
+    "F065"
+   ]
+  },
+  {
+   "id": "C468",
+   "name": "Danielle Moonstar",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C469",
+   "name": "Illyana Rasputin",
+   "alias": "Magik",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C470",
+   "name": "Rahne Sinclair",
+   "alias": "Wolfsbane",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C471",
+   "name": "Sam Guthrie",
+   "alias": "Cannonball",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C472",
+   "name": "Roberto da Costa",
+   "alias": "Sunspot",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C473",
+   "name": "Cecilia Reyes",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F066"
+   ]
+  },
+  {
+   "id": "C474",
+   "name": "Frances Barrison",
+   "alias": "Shriek",
+   "earth": null,
+   "appears_in": [
+    "F067"
+   ]
+  },
+  {
+   "id": "C475",
+   "name": "Michael Morbius",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F068"
+   ]
+  },
+  {
+   "id": "C476",
+   "name": "Milo",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F068"
+   ]
+  },
+  {
+   "id": "C477",
+   "name": "Martine Bancroft",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F068"
+   ]
+  },
+  {
+   "id": "C478",
+   "name": "Knull",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F069"
+   ]
+  },
+  {
+   "id": "C479",
+   "name": "Rex Strickland",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F069"
+   ]
+  },
+  {
+   "id": "C480",
+   "name": "Teddy Paine",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "F069"
    ]
   }
  ],
@@ -5791,7 +7381,16 @@
    "name": "Adamantium",
    "description": "Kim loại siêu cứng tìm thấy trên xác Celestial Tiamut.",
    "appears_in": [
+    "F053",
     "F035"
+   ]
+  },
+  {
+   "id": "I032",
+   "name": "Sentinel",
+   "description": "Người máy săn dị nhân.",
+   "appears_in": [
+    "F057"
    ]
   }
  ],
@@ -5944,6 +7543,7 @@
    "name": "The Hand",
    "description": "Tổ chức ninja cổ xưa, kẻ thù của Daredevil và nhóm Defenders.",
    "appears_in": [
+    "F048",
     "S004",
     "S008",
     "S011",
@@ -6145,6 +7745,9 @@
    "name": "Bộ Tứ Siêu Đẳng",
    "description": "Fantastic Four: nhóm siêu anh hùng của Reed Richards.",
    "appears_in": [
+    "F049",
+    "F052",
+    "F059",
     "F037",
     "F039"
    ]
@@ -6162,7 +7765,64 @@
    "name": "X-Men",
    "description": "Nhóm dị nhân từ vũ trụ phim X-Men cũ của Fox.",
    "appears_in": [
+    "F041",
+    "F045",
+    "F050",
+    "F054",
+    "F057",
+    "F061",
+    "F065",
     "F039"
+   ]
+  },
+  {
+   "id": "O039",
+   "name": "Hội Dị Nhân (Brotherhood)",
+   "description": "Nhóm dị nhân cực đoan của Magneto.",
+   "appears_in": [
+    "F041",
+    "F050"
+   ]
+  },
+  {
+   "id": "O040",
+   "name": "Nightstalkers",
+   "description": "Nhóm thợ săn ma cà rồng trong Blade: Trinity.",
+   "appears_in": [
+    "F047"
+   ]
+  },
+  {
+   "id": "O041",
+   "name": "Hellfire Club",
+   "description": "Hội kín của Sebastian Shaw.",
+   "appears_in": [
+    "F054"
+   ]
+  },
+  {
+   "id": "O042",
+   "name": "Oscorp",
+   "description": "Công ty của nhà Osborn.",
+   "appears_in": [
+    "F055",
+    "F058"
+   ]
+  },
+  {
+   "id": "O043",
+   "name": "X-Force",
+   "description": "Đội của Deadpool trong Deadpool 2.",
+   "appears_in": [
+    "F063"
+   ]
+  },
+  {
+   "id": "O044",
+   "name": "Life Foundation",
+   "description": "Tập đoàn nghiên cứu chất cộng sinh trong Venom.",
+   "appears_in": [
+    "F064"
    ]
   }
  ],
@@ -6293,6 +7953,7 @@
    "name": "Hell's Kitchen",
    "description": "Khu phố ở New York, địa bàn của Daredevil.",
    "appears_in": [
+    "F044",
     "S004",
     "S006",
     "S008",
@@ -7641,6 +9302,237 @@
    "to": "S040",
    "kind": "Liên quan",
    "text": "Các va chạm đa vũ trụ sau khi dòng thời gian phân nhánh."
+  },
+  {
+   "id": "X123",
+   "from": "F040",
+   "to": "F034",
+   "kind": "Liên quan",
+   "text": "Blade (Wesley Snipes) trở lại trong Hư Không ở Deadpool & Wolverine."
+  },
+  {
+   "id": "X124",
+   "from": "F041",
+   "to": "F039",
+   "kind": "Liên quan",
+   "text": "Các X-Men của Fox (Cyclops, Mystique...) xuất hiện trở lại trong Avengers: Doomsday."
+  },
+  {
+   "id": "X125",
+   "from": "F042",
+   "to": "F040",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của loạt Blade."
+  },
+  {
+   "id": "X126",
+   "from": "F043",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Peter của Tobey Maguire và Green Goblin trở lại trong No Way Home."
+  },
+  {
+   "id": "X127",
+   "from": "F045",
+   "to": "F041",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của X-Men."
+  },
+  {
+   "id": "X128",
+   "from": "F046",
+   "to": "F043",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của Spider-Man (Raimi)."
+  },
+  {
+   "id": "X129",
+   "from": "F046",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Doctor Octopus trở lại trong No Way Home."
+  },
+  {
+   "id": "X130",
+   "from": "F047",
+   "to": "F042",
+   "kind": "Nối tiếp",
+   "text": "Phần 3 của loạt Blade."
+  },
+  {
+   "id": "X131",
+   "from": "F048",
+   "to": "F044",
+   "kind": "Nối tiếp",
+   "text": "Ngoại truyện tiếp nối Daredevil (2003)."
+  },
+  {
+   "id": "X132",
+   "from": "F048",
+   "to": "F034",
+   "kind": "Liên quan",
+   "text": "Elektra (Jennifer Garner) trở lại trong Deadpool & Wolverine."
+  },
+  {
+   "id": "X133",
+   "from": "F049",
+   "to": "F034",
+   "kind": "Liên quan",
+   "text": "Johnny Storm của Chris Evans xuất hiện trong Deadpool & Wolverine."
+  },
+  {
+   "id": "X134",
+   "from": "F050",
+   "to": "F045",
+   "kind": "Nối tiếp",
+   "text": "Phần 3 của X-Men."
+  },
+  {
+   "id": "X135",
+   "from": "F050",
+   "to": "F033",
+   "kind": "Liên quan",
+   "text": "Beast do Kelsey Grammer đóng xuất hiện trong cảnh sau danh đề The Marvels."
+  },
+  {
+   "id": "X136",
+   "from": "F051",
+   "to": "F046",
+   "kind": "Nối tiếp",
+   "text": "Phần 3 của Spider-Man (Raimi)."
+  },
+  {
+   "id": "X137",
+   "from": "F051",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Sandman trở lại trong No Way Home."
+  },
+  {
+   "id": "X138",
+   "from": "F052",
+   "to": "F049",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của Fantastic Four (2005)."
+  },
+  {
+   "id": "X139",
+   "from": "F053",
+   "to": "F045",
+   "kind": "Tiền truyện",
+   "text": "Kể quá khứ của Wolverine trước X-Men."
+  },
+  {
+   "id": "X140",
+   "from": "F054",
+   "to": "F041",
+   "kind": "Tiền truyện",
+   "text": "Thời trẻ của Xavier và Magneto."
+  },
+  {
+   "id": "X141",
+   "from": "F055",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Peter của Andrew Garfield và Lizard trở lại trong No Way Home."
+  },
+  {
+   "id": "X142",
+   "from": "F056",
+   "to": "F050",
+   "kind": "Nối tiếp",
+   "text": "Diễn ra sau The Last Stand."
+  },
+  {
+   "id": "X143",
+   "from": "F057",
+   "to": "F054",
+   "kind": "Nối tiếp",
+   "text": "Nối dàn X-Men trẻ của First Class với dàn X-Men gốc."
+  },
+  {
+   "id": "X144",
+   "from": "F058",
+   "to": "F055",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của The Amazing Spider-Man."
+  },
+  {
+   "id": "X145",
+   "from": "F058",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Electro trở lại trong No Way Home; Peter của Andrew cứu MJ như cách anh không cứu được Gwen."
+  },
+  {
+   "id": "X146",
+   "from": "F060",
+   "to": "F034",
+   "kind": "Liên quan",
+   "text": "Deadpool trở thành nhân vật chính của Deadpool & Wolverine."
+  },
+  {
+   "id": "X147",
+   "from": "F061",
+   "to": "F057",
+   "kind": "Nối tiếp",
+   "text": "Diễn ra sau khi lịch sử được viết lại ở Days of Future Past."
+  },
+  {
+   "id": "X148",
+   "from": "F062",
+   "to": "F034",
+   "kind": "Liên quan",
+   "text": "Cái chết của Logan trong phim này là lý do vũ trụ 10005 sắp sụp đổ ở Deadpool & Wolverine."
+  },
+  {
+   "id": "X149",
+   "from": "F063",
+   "to": "F060",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của Deadpool."
+  },
+  {
+   "id": "X150",
+   "from": "F065",
+   "to": "F061",
+   "kind": "Nối tiếp",
+   "text": "Diễn ra sau X-Men: Apocalypse."
+  },
+  {
+   "id": "X151",
+   "from": "F067",
+   "to": "F064",
+   "kind": "Nối tiếp",
+   "text": "Phần 2 của Venom."
+  },
+  {
+   "id": "X152",
+   "from": "F067",
+   "to": "F027",
+   "kind": "Cảnh sau danh đề",
+   "text": "Eddie bị kéo sang MCU, nối với No Way Home."
+  },
+  {
+   "id": "X153",
+   "from": "F068",
+   "to": "F016",
+   "kind": "Cảnh sau danh đề",
+   "text": "Adrian Toomes (Vulture) bị kéo sang vũ trụ của Morbius."
+  },
+  {
+   "id": "X154",
+   "from": "F069",
+   "to": "F067",
+   "kind": "Nối tiếp",
+   "text": "Phần 3 của Venom."
+  },
+  {
+   "id": "X155",
+   "from": "F069",
+   "to": "F027",
+   "kind": "Liên quan",
+   "text": "Mở đầu tiếp nối việc Eddie bị đưa trở về từ MCU sau No Way Home."
   }
  ],
  "upcoming": [
