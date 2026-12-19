@@ -40,6 +40,7 @@ main::-webkit-scrollbar{display:none}
 .frame{position:absolute;inset:0.625rem;border:0.0625rem solid #e8742c55;border-radius:clamp(1.25rem,3.4vw,2.5rem)/clamp(1rem,2.8vw,2rem);pointer-events:none;box-shadow:inset 0 0 0 0.25rem #0000,inset 0 0 0 0.3125rem #e8742c22}
 /* thanh icon */
 nav{position:relative;z-index:1;display:flex;flex-direction:column;gap:0.375rem;max-width:15vw;padding:1.375rem 0.5rem 3.75rem 0.75rem;border-right:0.0625rem solid #e8742c44}
+nav .brand{padding:0.25rem 0.5rem 1rem;margin-bottom:0.5rem;border-bottom:0.0625rem solid #e8742c44}nav .brand img{display:block;width:0;min-width:100%;height:auto}
 nav a{display:flex;align-items:center;gap:0.5rem;min-height:2.75rem;padding:0.375rem 0.625rem;border-radius:0.25rem;color:var(--orange);text-decoration:none;font:1.1875rem var(--mono)}
 nav a svg{width:1.375rem;height:1.375rem;flex:none;stroke:currentColor;fill:none;stroke-width:1.6}
 nav a:hover{background:#e8742c22}
@@ -125,7 +126,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
 .tl .bar{height:1.875rem;display:flex;align-items:center;padding:0 0.625rem;color:#120a04;background:var(--orange);border-radius:0.125rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .tl .yr{color:var(--amber)}
 .empty{font:1.25rem/1.6 var(--mono);color:var(--orange);border:0.0625rem dashed #e8742c88;padding:1.25rem;border-radius:0.375rem;max-width:60ch}
-@media(max-width:720px){.tube{grid-template-columns:1fr}nav{max-width:none;flex-direction:row;overflow-x:auto;padding:1rem 1rem 0.5rem;border-right:0;border-bottom:0.0625rem solid #e8742c44}nav a{flex:none}.tube{grid-template-rows:auto minmax(0,1fr)}main{height:auto;min-height:0}main.fit{height:auto}}
+@media(max-width:720px){.tube{grid-template-columns:1fr}nav{max-width:none;flex-direction:row;overflow-x:auto;padding:1rem 1rem 0.5rem;border-right:0;border-bottom:0.0625rem solid #e8742c44}nav a{flex:none}nav .brand{display:none}.tube{grid-template-rows:auto minmax(0,1fr)}main{height:auto;min-height:0}main.fit{height:auto}}
 </style>
 </head>
 <body>
@@ -142,7 +143,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v41</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v42</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -193,7 +194,7 @@ const icons={
  davutru:'<path d="M3 6c6 0 12 0 18 0M3 12c6 0 12 0 18 0M3 18c6 0 12 0 18 0M10 12c2-3 4-4 6-5"/>'
 };
 const views=Object.keys(T.nav);
-$("nav").innerHTML=views.map(v=>`<a href="#${v}" data-v="${v}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[v]}</svg>${T.nav[v]}</a>`).join("");
+$("nav").innerHTML=`<div class="brand"><img src="lore-logo.svg" alt="L.O.R.E."></div>`+views.map(v=>`<a href="#${v}" data-v="${v}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[v]}</svg>${T.nav[v]}</a>`).join("");
 
 /* Vẽ quả địa cầu kiểu màn hình TVA: lưới kinh tuyến xanh ngọc, lục địa gạch ngang */
 function globe(v,k){
