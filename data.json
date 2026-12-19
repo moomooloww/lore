@@ -1,6 +1,6 @@
 {
  "version": "2026-12-20",
- "note": "MCU database. ID prefixes: F film, S series (one record per season), N short (One-Shot / mockumentary), P special presentation, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese. Key 'films' holds all screen titles (F/S/N/P). release = YYYY-MM or start/end; release_order and chrono_order follow Digital Spy (updated 2026-12-16). phase null = Marvel Television shows (not part of Marvel Studios phases). Sources: Digital Spy list; phases cross-checked with Nerdist.",
+ "note": "MCU database. ID prefixes: F film, S series (one record per season), N short (One-Shot / mockumentary), P special presentation, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese. Key 'films' holds all screen titles (F/S/N/P). release = YYYY-MM or start/end; release_order and chrono_order follow Digital Spy (updated 2026-12-16). Marvel Television shows have phase_by_release=true (phase assigned by release date; not official). Sources: Digital Spy list; phases cross-checked with Nerdist.",
  "films": [
   {
    "id": "F001",
@@ -7642,5 +7642,26 @@
    "kind": "Liên quan",
    "text": "Các va chạm đa vũ trụ sau khi dòng thời gian phân nhánh."
   }
- ]
+ ],
+ "upcoming": [
+  {
+   "title": "Your Friendly Neighborhood Spider-Man · Mùa 2",
+   "type": "series",
+   "date": "2027-01-13",
+   "note": "Phim hoạt hình"
+  },
+  {
+   "title": "Daredevil: Born Again · Mùa 3",
+   "type": "series",
+   "date": "2027-03",
+   "note": ""
+  },
+  {
+   "title": "Avengers: Secret Wars",
+   "type": "film",
+   "date": "2027-12-17",
+   "note": "Phần kết Saga Đa Vũ Trụ"
+  }
+ ],
+ "upcoming_source": "GamesRadar 'Upcoming Marvel movies and shows' (cập nhật 14/10/2026)"
 }
