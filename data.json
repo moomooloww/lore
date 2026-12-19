@@ -83,8 +83,8 @@
    "chrono_order": 10,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2011",
+   "summary": "Hai đặc vụ S.H.I.E.L.D. Coulson và Sitwell được lệnh đưa Abomination (Emil Blonsky) vào Sáng kiến Avengers. Không muốn, họ cử một “người tư vấn” cố tình phá vụ việc: đó là Tony Stark, người đã gặp Tướng Ross ở quán bar cuối phim Hulk."
   },
   {
    "id": "N002",
@@ -97,8 +97,8 @@
    "chrono_order": 11,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2011",
+   "summary": "Trên đường tới New Mexico, đặc vụ Coulson ghé một trạm xăng và một mình hạ gọn hai tên cướp chỉ trong vài giây, rồi bình thản đi tiếp tới chỗ cây búa của Thor."
   },
   {
    "id": "F006",
@@ -125,8 +125,8 @@
    "chrono_order": 14,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2012",
+   "summary": "Sau trận New York, một cặp đôi nhặt được khẩu súng Chitauri và dùng nó đi cướp ngân hàng. Đặc vụ Sitwell và Blake truy tìm khẩu súng (vật chứng số 47), rồi chiêu mộ luôn hai người vào S.H.I.E.L.D."
   },
   {
    "id": "F007",
@@ -139,13 +139,13 @@
    "chrono_order": 18,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2012",
+   "summary": "Sau trận New York, Tony Stark mất ngủ, hoảng loạn và chế hàng chục bộ giáp. Kẻ khủng bố “Mandarin” tấn công nhà Tony; hóa ra Mandarin chỉ là diễn viên Trevor Slattery do Aldrich Killian (AIM) thuê, còn Killian mới là kẻ đứng sau với thuốc biến đổi Extremis. Cuối phim Tony mổ lấy mảnh đạn khỏi tim và ném lò phản ứng xuống biển."
   },
   {
    "id": "N004",
    "type": "short",
-   "title": "Agent Carter",
+   "title": "Agent Carter (One-Shot)",
    "phase": 2,
    "release": "2013-09",
    "release_year": 2013,
@@ -153,8 +153,8 @@
    "chrono_order": 3,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "1946",
+   "summary": "Một năm sau khi Steve Rogers mất tích, Peggy Carter làm việc ở SSR nhưng bị đồng nghiệp nam coi thường. Cô một mình đi lấy lại huyết thanh bí ẩn Zodiac, rồi được Howard Stark mời cùng điều hành tổ chức mới: S.H.I.E.L.D."
   },
   {
    "id": "S001",
@@ -170,8 +170,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2013–2014",
+   "summary": "Phil Coulson sống lại sau trận New York (nhờ chương trình bí mật TAHITI) và lập một đội đặc nhiệm nhỏ gồm May, Ward, Fitz, Simmons và hacker Skye. Họ điều tra dự án siêu chiến binh Centipede và kẻ chủ mưu “Clairvoyant”. Cuối mùa, HYDRA lộ diện trong S.H.I.E.L.D., Ward hóa ra là người của HYDRA."
   },
   {
    "id": "F008",
@@ -184,8 +184,8 @@
    "chrono_order": 16,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2013",
+   "summary": "Kẻ thù cổ xưa Malekith cùng tộc Tiên Hắc Ám thức dậy để đoạt Aether, một chất lỏng hủy diệt đang nằm trong cơ thể Jane Foster. Thor phải nhờ Loki giúp; mẹ họ Frigga bị giết. Trận chiến cuối diễn ra ở London trong lúc chín cõi thẳng hàng. Cuối phim Loki giả chết và giả làm Odin."
   },
   {
    "id": "N005",
@@ -198,8 +198,8 @@
    "chrono_order": 19,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2013",
+   "summary": "Trevor Slattery, kẻ đóng vai Mandarin, ngồi tù và được một nhà làm phim tài liệu phỏng vấn. Cuối phim gã nhà báo lộ diện là người của Thập Nhẫn: Mandarin thật có tồn tại và đang rất bực."
   },
   {
    "id": "F009",
@@ -212,8 +212,8 @@
    "chrono_order": 20,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2014",
+   "summary": "Steve Rogers làm việc cho S.H.I.E.L.D. thì phát hiện HYDRA đã cài người bên trong tổ chức từ lâu, đứng đầu là Alexander Pierce. Cùng Black Widow và người bạn mới Sam Wilson (Falcon), anh chặn dự án Insight và đối mặt Winter Soldier: chính là Bucky Barnes bị tẩy não. S.H.I.E.L.D. sụp đổ."
   },
   {
    "id": "F010",
@@ -226,8 +226,8 @@
    "chrono_order": 22,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2014",
+   "summary": "Peter Quill, kẻ trộm bị bắt cóc khỏi Trái Đất từ nhỏ, đánh cắp một quả cầu bí ẩn mà Ronan muốn dâng cho Thanos. Anh cùng Gamora, Drax, Rocket và Groot thành một nhóm bất đắc dĩ. Quả cầu chứa Viên Đá Sức Mạnh; cả nhóm cầm viên đá cùng lúc để đánh bại Ronan và cứu hành tinh Xandar."
   },
   {
    "id": "S002",
@@ -243,8 +243,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2014–2015",
+   "summary": "Sau khi S.H.I.E.L.D. sụp đổ, Coulson làm Giám đốc và xây lại tổ chức trong bóng tối. Skye phát hiện mình là Inhuman, biến thành Quake sau khi tiếp xúc sương Terrigen. Đội vừa chống HYDRA, vừa đụng độ cộng đồng Inhuman bí mật của mẹ cô, Jiaying."
   },
   {
    "id": "S003",
@@ -260,8 +260,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "1946",
+   "summary": "Năm 1946 ở New York, Peggy Carter bí mật giúp Howard Stark minh oan khi phát minh nguy hiểm của ông bị bán ra chợ đen. Cùng quản gia Edwin Jarvis, cô đối đầu tổ chức Leviathan của Liên Xô trong khi đồng nghiệp SSR vẫn coi thường cô."
   },
   {
    "id": "S004",
@@ -277,8 +277,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2015",
+   "summary": "Luật sư khiếm thị Matt Murdock ban ngày cãi án, ban đêm đeo mặt nạ bảo vệ khu Hell's Kitchen. Đối thủ của anh là ông trùm Wilson Fisk, kẻ muốn “xây lại” thành phố sau trận New York bằng tội ác."
   },
   {
    "id": "F011",
@@ -291,8 +291,8 @@
    "chrono_order": 30,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2015",
+   "summary": "Tony Stark và Bruce Banner dùng viên đá trong quyền trượng của Loki để tạo trí tuệ nhân tạo Ultron, nhưng Ultron quyết định diệt loài người. Avengers đối đầu Ultron cùng cặp song sinh Maximoff; Vision ra đời từ Viên Đá Tâm Trí. Thành phố Sokovia bị nhấc lên trời; Pietro hy sinh, Hulk bỏ đi."
   },
   {
    "id": "F012",
@@ -305,8 +305,8 @@
    "chrono_order": 38,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2015",
+   "summary": "Tên trộm vừa ra tù Scott Lang được nhà khoa học Hank Pym chọn để mặc bộ đồ thu nhỏ Ant-Man, ngăn học trò cũ Darren Cross bán công nghệ Yellowjacket. Scott lọt vào Lượng Tử Giới rồi thoát ra được, điều chưa ai làm được."
   },
   {
    "id": "S005",
@@ -322,8 +322,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2015–2016",
+   "summary": "Sương Terrigen lan ra khiến nhiều người hóa Inhuman. Coulson lập đội Secret Warriors, còn HYDRA hồi sinh một Inhuman cổ đại tên Hive, kẻ chiếm xác Grant Ward. Lincoln hy sinh để chặn Hive."
   },
   {
    "id": "S006",
@@ -339,8 +339,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2015",
+   "summary": "Thám tử tư Jessica Jones có sức mạnh phi thường nhưng đầy sang chấn vì từng bị Kilgrave, kẻ ra lệnh ai cũng phải nghe, điều khiển. Khi hắn quay lại, cô phải đối mặt quá khứ để chặn hắn."
   },
   {
    "id": "S007",
@@ -356,8 +356,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "1947",
+   "summary": "Peggy Carter sang Los Angeles điều tra một vụ án liên quan tới “Vật Chất Không”, thứ năng lượng đen bí ẩn. Kẻ thù là nữ diễn viên Whitney Frost, người hấp thụ chính thứ vật chất ấy và khao khát quyền lực."
   },
   {
    "id": "S008",
@@ -373,8 +373,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Daredevil chạm trán Frank Castle, cựu lính thủy đánh bộ đi trả thù các băng đảng bằng súng (The Punisher), và gặp lại người tình cũ Elektra. Tổ chức The Hand lộ rõ âm mưu dưới lòng Hell's Kitchen."
   },
   {
    "id": "F013",
@@ -387,8 +387,8 @@
    "chrono_order": 42,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Sau thảm họa Sokovia, Liên Hợp Quốc đưa ra Hiệp ước Sokovia buộc Avengers chịu sự quản lý. Tony ký, Steve không. Khi Bucky bị gài tội đánh bom, hai phe đánh nhau ở sân bay Leipzig. Kẻ chủ mưu Zemo tiết lộ Bucky từng giết bố mẹ Tony, khiến Avengers tan rã."
   },
   {
    "id": "N006",
@@ -401,8 +401,8 @@
    "chrono_order": 43,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Phim tài liệu giả hài hước: Thor nghỉ ở Úc trong lúc các bạn đánh nhau ở Civil War, sống chung phòng với Darryl, một nhân viên văn phòng bình thường."
   },
   {
    "id": "S009",
@@ -418,8 +418,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016–2017",
+   "summary": "S.H.I.E.L.D. trở lại hợp pháp với Giám đốc mới. Đội đối mặt Ghost Rider (Robbie Reyes), cuốn sách cấm Darkhold, người máy Aida và thế giới ảo Framework nơi HYDRA thống trị."
   },
   {
    "id": "S010",
@@ -435,8 +435,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Luke Cage, người có da đạn bắn không thủng, sống lặng lẽ ở Harlem cho tới khi xung đột với trùm Cottonmouth và Mariah Dillard buộc anh đứng ra bảo vệ khu phố."
   },
   {
    "id": "F014",
@@ -449,8 +449,8 @@
    "chrono_order": 49,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016–2017",
+   "summary": "Bác sĩ phẫu thuật Stephen Strange hỏng đôi tay sau tai nạn, tìm tới Kamar-Taj và học phép thuật từ Ancient One. Anh dùng Mắt Agamotto (Viên Đá Thời Gian) để nhốt thực thể hắc ám Dormammu trong vòng lặp thời gian, buộc hắn rút lui."
   },
   {
    "id": "N007",
@@ -463,8 +463,8 @@
    "chrono_order": 44,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Phần tiếp phim tài liệu giả: Thor vẫn ở cùng Darryl và cố gắng hòa nhập cuộc sống bình thường, kể cả đi làm và chơi với bạn mới."
   },
   {
    "id": "S011",
@@ -480,8 +480,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Danny Rand, người được coi là đã chết sau tai nạn máy bay, trở về New York sau 15 năm luyện võ ở K'un-Lun với sức mạnh Nắm Đấm Sắt. Anh đòi lại công ty gia đình và chống lại The Hand."
   },
   {
    "id": "F015",
@@ -494,8 +494,8 @@
    "chrono_order": 23,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2014",
+   "summary": "Vài tháng sau phần 1, nhóm Vệ Binh gặp Ego, cha ruột của Peter Quill: một Celestial sống dưới dạng hành tinh. Ego muốn dùng Peter để nuốt chửng vũ trụ. Yondu hy sinh cứu Peter; Gamora và Nebula làm lành."
   },
   {
    "id": "F016",
@@ -508,8 +508,8 @@
    "chrono_order": 54,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Peter Parker, 15 tuổi, muốn chứng tỏ mình với Tony Stark để được vào Avengers. Cậu đối đầu Vulture, kẻ buôn vũ khí chế từ đồ phế liệu Chitauri, và nhận ra Vulture là bố của bạn gái mình."
   },
   {
    "id": "S012",
@@ -525,8 +525,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Daredevil, Jessica Jones, Luke Cage và Iron Fist lần đầu hợp sức để ngăn The Hand phá hủy New York. Cuối series, Matt Murdock bị cho là đã chết dưới đống đổ nát."
   },
   {
    "id": "S013",
@@ -542,8 +542,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Hoàng gia Inhuman sống bí mật trên Mặt Trăng ở thành phố Attilan. Sau cuộc đảo chính của Maximus, vua Black Bolt và gia đình phải trốn xuống Hawaii."
   },
   {
    "id": "F017",
@@ -556,8 +556,8 @@
    "chrono_order": 55,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Thor phát hiện Odin bị Loki bỏ ở Trái Đất. Odin qua đời, giải phóng Hela, chị cả của Thor, kẻ chiếm Asgard. Thor bị ném tới hành tinh rác Sakaar, phải đấu với Hulk, rồi cùng Valkyrie và Loki quay về. Họ phải để Surtur thiêu rụi Asgard để diệt Hela."
   },
   {
    "id": "S014",
@@ -573,8 +573,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "Frank Castle tưởng đã trả thù xong cho vợ con, nhưng phát hiện vụ thảm sát liên quan tới một chiến dịch quân sự bẩn ở Afghanistan và người bạn thân Billy Russo."
   },
   {
    "id": "S015",
@@ -590,8 +590,8 @@
    "network": "Hulu",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Sáu thiếu niên ở Los Angeles phát hiện bố mẹ mình thuộc tổ chức Pride làm việc ác. Mỗi đứa có năng lực riêng, cả nhóm bỏ trốn để vạch trần bố mẹ."
   },
   {
    "id": "S016",
@@ -607,8 +607,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018 / tương lai 2091",
+   "summary": "Đội của Coulson bị đưa tới tương lai năm 2091, nơi Trái Đất đã vỡ và loài người bị Kree bắt làm nô lệ. Trở về hiện tại, họ phải ngăn thảm họa đó. Coulson biết mình sắp chết vì cái giá của việc hồi sinh."
   },
   {
    "id": "F018",
@@ -621,8 +621,8 @@
    "chrono_order": 50,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2016",
+   "summary": "T'Challa lên ngôi vua Wakanda, vương quốc bí mật giàu vibranium. Người anh họ Erik Killmonger trở về đòi ngai vàng và muốn dùng vũ khí Wakanda giải phóng người da màu khắp thế giới. Sau khi thắng, T'Challa quyết định mở cửa Wakanda ra thế giới."
   },
   {
    "id": "N008",
@@ -635,8 +635,8 @@
    "chrono_order": 56,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Darryl có bạn cùng phòng mới là Grandmaster, kẻ vừa mất ngai vàng ở Sakaar và đang tập sống như người Trái Đất."
   },
   {
    "id": "S017",
@@ -652,8 +652,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Jessica điều tra tổ chức IGH, nơi đã thí nghiệm trên cô, và phát hiện mẹ ruột còn sống, cũng có siêu năng lực nhưng không kiểm soát được cơn giận."
   },
   {
    "id": "F019",
@@ -666,8 +666,8 @@
    "chrono_order": 72,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Thanos đi gom sáu Viên Đá Vô Cực để xóa sổ một nửa sự sống. Avengers chia nhiều mặt trận: ở Titan, New York, Wakanda và trên tàu không gian. Thanos đánh đổi Gamora lấy Viên Đá Linh Hồn, giết Loki và Vision, rồi búng tay. Một nửa sự sống tan thành bụi."
   },
   {
    "id": "S018",
@@ -683,8 +683,8 @@
    "network": "Freeform",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Hai thiếu niên ở New Orleans, Tandy và Tyrone, có năng lực trái ngược (ánh sáng và bóng tối) sau một tai nạn ở giàn khoan Roxxon, và phải học cách dựa vào nhau."
   },
   {
    "id": "S019",
@@ -700,8 +700,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2017",
+   "summary": "Luke Cage nổi tiếng ở Harlem nhưng đối mặt Bushmaster, kẻ muốn trả thù gia đình Mariah Dillard. Cuối mùa, Luke tiếp quản câu lạc bộ Harlem's Paradise."
   },
   {
    "id": "F020",
@@ -714,8 +714,8 @@
    "chrono_order": 71,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Đang bị giam lỏng sau Civil War, Scott Lang giúp Hank Pym và Hope cứu Janet van Dyne khỏi Lượng Tử Giới, trong lúc né cô gái Ghost, người có cơ thể lúc ẩn lúc hiện."
   },
   {
    "id": "S020",
@@ -731,8 +731,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Danny Rand bảo vệ Chinatown thay Daredevil, nhưng bạn cũ Davos muốn đoạt sức mạnh Nắm Đấm Sắt. Cuối mùa, Colleen Wing nhận sức mạnh này."
   },
   {
    "id": "S021",
@@ -748,8 +748,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Matt Murdock sống sót và mất niềm tin. Wilson Fisk ra tù bằng thỏa thuận với FBI và dựng ra Bullseye giả Daredevil để bôi nhọ anh. Matt, Karen và Foggy hợp sức đưa Fisk vào tù lại."
   },
   {
    "id": "S022",
@@ -765,8 +765,8 @@
    "network": "Hulu",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Nhóm Runaways sống trốn trong một ngôi nhà bỏ hoang, vừa tránh bố mẹ vừa đối mặt Jonah, sinh vật ngoài hành tinh đứng sau tổ chức Pride."
   },
   {
    "id": "S023",
@@ -782,8 +782,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Frank Castle đang sống ẩn dật thì phải bảo vệ một cô gái bị truy sát, trong lúc Billy Russo (Jigsaw) tỉnh lại và quay về."
   },
   {
    "id": "F021",
@@ -796,8 +796,8 @@
    "chrono_order": 6,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "1995",
+   "summary": "Năm 1995, Carol Danvers là chiến binh Kree mất trí nhớ. Rơi xuống Trái Đất, cô gặp Nick Fury trẻ, phát hiện mình là phi công người Mỹ và người Skrull mới là nạn nhân chiến tranh. Cô giải phóng toàn bộ sức mạnh từ năng lượng Tesseract."
   },
   {
    "id": "S024",
@@ -813,8 +813,8 @@
    "network": "Freeform",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Cloak và Dagger tìm cách cứu những cô gái bị bắt cóc ở New Orleans, đối đầu kẻ buôn người dùng ma túy nguy hiểm, và kẻ thù có hai nhân cách Mayhem."
   },
   {
    "id": "F022",
@@ -827,8 +827,8 @@
    "chrono_order": 77,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2023",
+   "summary": "Năm năm sau cú búng tay, Scott Lang thoát khỏi Lượng Tử Giới với ý tưởng du hành thời gian. Avengers quay về quá khứ (2012, 2013, 2014, 1970) để gom các Viên Đá, đưa mọi người trở lại. Trận chiến cuối với Thanos kết thúc khi Tony Stark búng tay và hy sinh. Steve ở lại quá khứ sống với Peggy."
   },
   {
    "id": "S025",
@@ -844,8 +844,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2019",
+   "summary": "Sau cái chết của Coulson, một người giống hệt ông tên Sarge xuất hiện cùng nhóm thợ săn ngoài hành tinh. Fitz và Simmons lạc ngoài vũ trụ trước khi đoàn tụ."
   },
   {
    "id": "S026",
@@ -861,8 +861,8 @@
    "network": "Netflix",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2018",
+   "summary": "Jessica và Trish ngày càng đối đầu khi Trish có siêu năng lực và trở thành kẻ trừng phạt quá tay, cùng lúc Jessica truy một sát nhân thông minh tên Gregory Sallinger."
   },
   {
    "id": "F023",
@@ -875,8 +875,8 @@
    "chrono_order": 89,
    "studio": "Marvel Studios",
    "earth": "E616",
-   "story_year": "",
-   "summary": ""
+   "story_year": "2024",
+   "summary": "Tám tháng sau Endgame, Peter Parker đi du lịch châu Âu cùng lớp thì bị Nick Fury kéo vào cuộc chiến với “Nguyên Tố”. Mysterio, người tự xưng đến từ vũ trụ khác, hóa ra là kẻ lừa đảo dùng ảo ảnh để chiếm công nghệ của Tony. Cuối phim, hắn công khai danh tính thật của Peter."
   },
   {
    "id": "S027",
@@ -892,8 +892,8 @@
    "network": "Hulu",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "2019",
+   "summary": "Mùa cuối: nhóm Runaways đối đầu phù thủy Morgan le Fay, có cả cuộc gặp với Cloak và Dagger."
   },
   {
    "id": "S028",
@@ -909,8 +909,8 @@
    "network": "ABC",
    "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
    "earth": null,
-   "story_year": "",
-   "summary": ""
+   "story_year": "1931–1983, 2019",
+   "summary": "Mùa cuối: đội S.H.I.E.L.D. du hành ngược thời gian, từ năm 1931 tới những năm 1980, để chặn người Chronicom xóa sổ tổ chức. Cuối cùng họ chia tay, mỗi người một con đường."
   },
   {
    "id": "S029",
@@ -1527,7 +1527,14 @@
     "F001",
     "F002",
     "F003",
-    "F006"
+    "N001",
+    "F006",
+    "F007",
+    "F011",
+    "F013",
+    "F016",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1538,7 +1545,10 @@
    "appears_in": [
     "F001",
     "F003",
-    "F006"
+    "F006",
+    "F007",
+    "F016",
+    "F022"
    ]
   },
   {
@@ -1548,7 +1558,12 @@
    "earth": "E616",
    "appears_in": [
     "F001",
-    "F003"
+    "F003",
+    "F007",
+    "F011",
+    "F013",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1569,7 +1584,16 @@
     "F001",
     "F003",
     "F004",
-    "F006"
+    "N001",
+    "N002",
+    "F006",
+    "S001",
+    "S002",
+    "S005",
+    "S009",
+    "S016",
+    "F021",
+    "S028"
    ]
   },
   {
@@ -1581,7 +1605,13 @@
     "F001",
     "F003",
     "F005",
-    "F006"
+    "F006",
+    "S001",
+    "F009",
+    "F011",
+    "F019",
+    "F021",
+    "F023"
    ]
   },
   {
@@ -1591,7 +1621,11 @@
    "earth": "E616",
    "appears_in": [
     "F001",
-    "F003"
+    "F003",
+    "F007",
+    "F016",
+    "F022",
+    "F023"
    ]
   },
   {
@@ -1610,7 +1644,12 @@
    "earth": "E616",
    "appears_in": [
     "F002",
-    "F006"
+    "F006",
+    "F007",
+    "F011",
+    "F017",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1628,7 +1667,9 @@
    "alias": "Tướng Ross",
    "earth": "E616",
    "appears_in": [
-    "F002"
+    "F002",
+    "N001",
+    "F013"
    ]
   },
   {
@@ -1637,7 +1678,8 @@
    "alias": "Abomination",
    "earth": "E616",
    "appears_in": [
-    "F002"
+    "F002",
+    "N001"
    ]
   },
   {
@@ -1647,7 +1689,12 @@
    "earth": "E616",
    "appears_in": [
     "F003",
-    "F006"
+    "F006",
+    "F009",
+    "F011",
+    "F013",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1665,7 +1712,8 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F003"
+    "F003",
+    "N005"
    ]
   },
   {
@@ -1675,7 +1723,12 @@
    "earth": "E616",
    "appears_in": [
     "F003",
-    "F005"
+    "F005",
+    "N004",
+    "S003",
+    "F012",
+    "S007",
+    "F022"
    ]
   },
   {
@@ -1685,7 +1738,15 @@
    "earth": "E616",
    "appears_in": [
     "F004",
-    "F006"
+    "F006",
+    "F008",
+    "F011",
+    "N006",
+    "F014",
+    "N007",
+    "F017",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1695,7 +1756,11 @@
    "earth": "E616",
    "appears_in": [
     "F004",
-    "F006"
+    "F006",
+    "F008",
+    "F017",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1704,7 +1769,9 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008",
+    "F017"
    ]
   },
   {
@@ -1713,7 +1780,9 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008",
+    "F022"
    ]
   },
   {
@@ -1722,7 +1791,8 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008"
    ]
   },
   {
@@ -1732,7 +1802,9 @@
    "earth": "E616",
    "appears_in": [
     "F004",
-    "F006"
+    "F006",
+    "F008",
+    "F011"
    ]
   },
   {
@@ -1741,7 +1813,11 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008",
+    "F011",
+    "F017",
+    "F019"
    ]
   },
   {
@@ -1751,7 +1827,10 @@
    "earth": "E616",
    "appears_in": [
     "F004",
-    "F006"
+    "F006",
+    "F011",
+    "F013",
+    "F022"
    ]
   },
   {
@@ -1761,7 +1840,13 @@
    "earth": "E616",
    "appears_in": [
     "F005",
-    "F006"
+    "F006",
+    "F009",
+    "F011",
+    "F012",
+    "F013",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1770,16 +1855,28 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F005"
+    "F005",
+    "N004",
+    "F009",
+    "S003",
+    "F012",
+    "S007",
+    "F022"
    ]
   },
   {
    "id": "C027",
    "name": "Bucky Barnes",
-   "alias": "",
+   "alias": "Winter Soldier",
    "earth": "E616",
    "appears_in": [
-    "F005"
+    "F005",
+    "F009",
+    "F012",
+    "F013",
+    "F018",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1806,7 +1903,8 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F005"
+    "F005",
+    "F009"
    ]
   },
   {
@@ -1815,7 +1913,12 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F006"
+    "F006",
+    "S001",
+    "F009",
+    "F011",
+    "F019",
+    "F023"
    ]
   },
   {
@@ -1824,7 +1927,12 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F006"
+    "F006",
+    "F010",
+    "F011",
+    "F017",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1833,7 +1941,8 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008"
    ]
   },
   {
@@ -1842,7 +1951,1879 @@
    "alias": "",
    "earth": "E616",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008"
+   ]
+  },
+  {
+   "id": "C035",
+   "name": "Jasper Sitwell",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "N001",
+    "N003",
+    "S001",
+    "F009"
+   ]
+  },
+  {
+   "id": "C036",
+   "name": "Felix Blake",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "N003"
+   ]
+  },
+  {
+   "id": "C037",
+   "name": "Aldrich Killian",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "C038",
+   "name": "Maya Hansen",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "C039",
+   "name": "Trevor Slattery",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F007",
+    "N005"
+   ]
+  },
+  {
+   "id": "C040",
+   "name": "Harley Keener",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "C041",
+   "name": "Eric Savin",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "C042",
+   "name": "Daisy Johnson",
+   "alias": "Quake / Skye",
+   "earth": null,
+   "appears_in": [
+    "S001",
+    "S002",
+    "S005",
+    "S009",
+    "S016",
+    "S025",
+    "S028"
+   ]
+  },
+  {
+   "id": "C043",
+   "name": "Melinda May",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S001",
+    "S002",
+    "S005",
+    "S009",
+    "S016",
+    "S025",
+    "S028"
+   ]
+  },
+  {
+   "id": "C044",
+   "name": "Grant Ward",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S001",
+    "S002",
+    "S005"
+   ]
+  },
+  {
+   "id": "C045",
+   "name": "Leo Fitz",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S001",
+    "S002",
+    "S005",
+    "S009",
+    "S016",
+    "S025",
+    "S028"
+   ]
+  },
+  {
+   "id": "C046",
+   "name": "Jemma Simmons",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S001",
+    "S002",
+    "S005",
+    "S009",
+    "S016",
+    "S025",
+    "S028"
+   ]
+  },
+  {
+   "id": "C047",
+   "name": "John Garrett",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S001"
+   ]
+  },
+  {
+   "id": "C048",
+   "name": "Malekith",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "C049",
+   "name": "Algrim",
+   "alias": "Kurse",
+   "earth": "E616",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "C050",
+   "name": "Volstagg",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "C051",
+   "name": "Fandral",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "C052",
+   "name": "Hogun",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "C053",
+   "name": "Taneleer Tivan",
+   "alias": "The Collector",
+   "earth": "E616",
+   "appears_in": [
+    "F008",
+    "F010"
+   ]
+  },
+  {
+   "id": "C054",
+   "name": "Sam Wilson",
+   "alias": "Falcon",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F011",
+    "F012",
+    "F013",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C055",
+   "name": "Alexander Pierce",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F009"
+   ]
+  },
+  {
+   "id": "C056",
+   "name": "Sharon Carter",
+   "alias": "Agent 13",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F013"
+   ]
+  },
+  {
+   "id": "C057",
+   "name": "Brock Rumlow",
+   "alias": "Crossbones",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F013"
+   ]
+  },
+  {
+   "id": "C058",
+   "name": "Wolfgang von Strucker",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F011"
+   ]
+  },
+  {
+   "id": "C059",
+   "name": "Wanda Maximoff",
+   "alias": "Scarlet Witch",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F011",
+    "F013",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C060",
+   "name": "Pietro Maximoff",
+   "alias": "Quicksilver",
+   "earth": "E616",
+   "appears_in": [
+    "F009",
+    "F011"
+   ]
+  },
+  {
+   "id": "C061",
+   "name": "Peter Quill",
+   "alias": "Star-Lord",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019"
+   ]
+  },
+  {
+   "id": "C062",
+   "name": "Gamora",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C063",
+   "name": "Drax",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019"
+   ]
+  },
+  {
+   "id": "C064",
+   "name": "Rocket",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C065",
+   "name": "Groot",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019"
+   ]
+  },
+  {
+   "id": "C066",
+   "name": "Ronan",
+   "alias": "Kẻ Buộc Tội",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F021"
+   ]
+  },
+  {
+   "id": "C067",
+   "name": "Nebula",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C068",
+   "name": "Yondu Udonta",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F015"
+   ]
+  },
+  {
+   "id": "C069",
+   "name": "Korath",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010",
+    "F021"
+   ]
+  },
+  {
+   "id": "C070",
+   "name": "Rhomann Dey",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010"
+   ]
+  },
+  {
+   "id": "C071",
+   "name": "Nova Prime",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F010"
+   ]
+  },
+  {
+   "id": "C072",
+   "name": "Bobbi Morse",
+   "alias": "Mockingbird",
+   "earth": null,
+   "appears_in": [
+    "S002",
+    "S005"
+   ]
+  },
+  {
+   "id": "C073",
+   "name": "Lance Hunter",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S002",
+    "S005"
+   ]
+  },
+  {
+   "id": "C074",
+   "name": "Jiaying",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S002"
+   ]
+  },
+  {
+   "id": "C075",
+   "name": "Calvin Zabo",
+   "alias": "Mr. Hyde",
+   "earth": null,
+   "appears_in": [
+    "S002"
+   ]
+  },
+  {
+   "id": "C076",
+   "name": "Edwin Jarvis",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S003",
+    "S007"
+   ]
+  },
+  {
+   "id": "C077",
+   "name": "Daniel Sousa",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S003",
+    "S007",
+    "S028"
+   ]
+  },
+  {
+   "id": "C078",
+   "name": "Jack Thompson",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S003",
+    "S007"
+   ]
+  },
+  {
+   "id": "C079",
+   "name": "Dottie Underwood",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S003"
+   ]
+  },
+  {
+   "id": "C080",
+   "name": "Johann Fennhoff",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S003"
+   ]
+  },
+  {
+   "id": "C081",
+   "name": "Matt Murdock",
+   "alias": "Daredevil",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S008",
+    "S012",
+    "S021"
+   ]
+  },
+  {
+   "id": "C082",
+   "name": "Wilson Fisk",
+   "alias": "Kingpin",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S008",
+    "S021"
+   ]
+  },
+  {
+   "id": "C083",
+   "name": "Foggy Nelson",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S008",
+    "S021"
+   ]
+  },
+  {
+   "id": "C084",
+   "name": "Karen Page",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S008",
+    "S014",
+    "S021"
+   ]
+  },
+  {
+   "id": "C085",
+   "name": "Claire Temple",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S006",
+    "S008",
+    "S010",
+    "S011",
+    "S012"
+   ]
+  },
+  {
+   "id": "C086",
+   "name": "Stick",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S008",
+    "S012"
+   ]
+  },
+  {
+   "id": "C087",
+   "name": "Vanessa Marianna",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S004",
+    "S021"
+   ]
+  },
+  {
+   "id": "C088",
+   "name": "Ultron",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F011"
+   ]
+  },
+  {
+   "id": "C089",
+   "name": "Vision",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F011",
+    "F013",
+    "F019"
+   ]
+  },
+  {
+   "id": "C090",
+   "name": "Ulysses Klaue",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F011",
+    "F018"
+   ]
+  },
+  {
+   "id": "C091",
+   "name": "Laura Barton",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F011"
+   ]
+  },
+  {
+   "id": "C092",
+   "name": "Scott Lang",
+   "alias": "Ant-Man",
+   "earth": "E616",
+   "appears_in": [
+    "F012",
+    "F013",
+    "F020",
+    "F022"
+   ]
+  },
+  {
+   "id": "C093",
+   "name": "Hank Pym",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F012",
+    "F020"
+   ]
+  },
+  {
+   "id": "C094",
+   "name": "Hope van Dyne",
+   "alias": "Wasp",
+   "earth": "E616",
+   "appears_in": [
+    "F012",
+    "F020",
+    "F022"
+   ]
+  },
+  {
+   "id": "C095",
+   "name": "Darren Cross",
+   "alias": "Yellowjacket",
+   "earth": "E616",
+   "appears_in": [
+    "F012"
+   ]
+  },
+  {
+   "id": "C096",
+   "name": "Cassie Lang",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F012",
+    "F020"
+   ]
+  },
+  {
+   "id": "C097",
+   "name": "Luis",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F012",
+    "F020"
+   ]
+  },
+  {
+   "id": "C098",
+   "name": "Hive",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S005"
+   ]
+  },
+  {
+   "id": "C099",
+   "name": "Lincoln Campbell",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S005"
+   ]
+  },
+  {
+   "id": "C100",
+   "name": "Gideon Malick",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S005"
+   ]
+  },
+  {
+   "id": "C101",
+   "name": "Jessica Jones",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S006",
+    "S012",
+    "S017",
+    "S026"
+   ]
+  },
+  {
+   "id": "C102",
+   "name": "Kilgrave",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S006"
+   ]
+  },
+  {
+   "id": "C103",
+   "name": "Trish Walker",
+   "alias": "Hellcat",
+   "earth": null,
+   "appears_in": [
+    "S006",
+    "S017",
+    "S026"
+   ]
+  },
+  {
+   "id": "C104",
+   "name": "Luke Cage",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S006",
+    "S010",
+    "S012",
+    "S019"
+   ]
+  },
+  {
+   "id": "C105",
+   "name": "Jeri Hogarth",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S006",
+    "S017",
+    "S026"
+   ]
+  },
+  {
+   "id": "C106",
+   "name": "Malcolm Ducasse",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S006",
+    "S017",
+    "S026"
+   ]
+  },
+  {
+   "id": "C107",
+   "name": "Whitney Frost",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S007"
+   ]
+  },
+  {
+   "id": "C108",
+   "name": "Frank Castle",
+   "alias": "The Punisher",
+   "earth": null,
+   "appears_in": [
+    "S008",
+    "S014",
+    "S023"
+   ]
+  },
+  {
+   "id": "C109",
+   "name": "Elektra Natchios",
+   "alias": "Elektra",
+   "earth": null,
+   "appears_in": [
+    "S008",
+    "S012"
+   ]
+  },
+  {
+   "id": "C110",
+   "name": "Nobu Yoshioka",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S008"
+   ]
+  },
+  {
+   "id": "C111",
+   "name": "T'Challa",
+   "alias": "Black Panther",
+   "earth": "E616",
+   "appears_in": [
+    "F013",
+    "F018",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C112",
+   "name": "Peter Parker",
+   "alias": "Spider-Man",
+   "earth": "E616",
+   "appears_in": [
+    "F013",
+    "F016",
+    "F019",
+    "F022",
+    "F023"
+   ]
+  },
+  {
+   "id": "C113",
+   "name": "Helmut Zemo",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F013"
+   ]
+  },
+  {
+   "id": "C114",
+   "name": "May Parker",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F013",
+    "F016",
+    "F023"
+   ]
+  },
+  {
+   "id": "C115",
+   "name": "T'Chaka",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F013"
+   ]
+  },
+  {
+   "id": "C116",
+   "name": "Darryl Jacobson",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "N006",
+    "N007",
+    "N008"
+   ]
+  },
+  {
+   "id": "C117",
+   "name": "Robbie Reyes",
+   "alias": "Ghost Rider",
+   "earth": null,
+   "appears_in": [
+    "S009"
+   ]
+  },
+  {
+   "id": "C118",
+   "name": "Aida",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S009"
+   ]
+  },
+  {
+   "id": "C119",
+   "name": "Holden Radcliffe",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S009"
+   ]
+  },
+  {
+   "id": "C120",
+   "name": "Jeffrey Mace",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S009"
+   ]
+  },
+  {
+   "id": "C121",
+   "name": "Misty Knight",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S010",
+    "S019",
+    "S020"
+   ]
+  },
+  {
+   "id": "C122",
+   "name": "Cornell Stokes",
+   "alias": "Cottonmouth",
+   "earth": null,
+   "appears_in": [
+    "S010"
+   ]
+  },
+  {
+   "id": "C123",
+   "name": "Mariah Dillard",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S010",
+    "S019"
+   ]
+  },
+  {
+   "id": "C124",
+   "name": "Willis Stryker",
+   "alias": "Diamondback",
+   "earth": null,
+   "appears_in": [
+    "S010"
+   ]
+  },
+  {
+   "id": "C125",
+   "name": "Stephen Strange",
+   "alias": "Doctor Strange",
+   "earth": "E616",
+   "appears_in": [
+    "F014",
+    "F017",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C126",
+   "name": "Ancient One",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014",
+    "F022"
+   ]
+  },
+  {
+   "id": "C127",
+   "name": "Wong",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C128",
+   "name": "Karl Mordo",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "C129",
+   "name": "Kaecilius",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "C130",
+   "name": "Christine Palmer",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "C131",
+   "name": "Dormammu",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "C132",
+   "name": "Danny Rand",
+   "alias": "Iron Fist",
+   "earth": null,
+   "appears_in": [
+    "S011",
+    "S012",
+    "S019",
+    "S020"
+   ]
+  },
+  {
+   "id": "C133",
+   "name": "Colleen Wing",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S011",
+    "S020"
+   ]
+  },
+  {
+   "id": "C134",
+   "name": "Ward Meachum",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S011"
+   ]
+  },
+  {
+   "id": "C135",
+   "name": "Joy Meachum",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S011"
+   ]
+  },
+  {
+   "id": "C136",
+   "name": "Harold Meachum",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S011"
+   ]
+  },
+  {
+   "id": "C137",
+   "name": "Madame Gao",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S011",
+    "S012"
+   ]
+  },
+  {
+   "id": "C138",
+   "name": "Ego",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "C139",
+   "name": "Mantis",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F015",
+    "F019"
+   ]
+  },
+  {
+   "id": "C140",
+   "name": "Kraglin",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "C141",
+   "name": "Ayesha",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "C142",
+   "name": "Stakar Ogord",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "C143",
+   "name": "Adrian Toomes",
+   "alias": "Vulture",
+   "earth": "E616",
+   "appears_in": [
+    "F016"
+   ]
+  },
+  {
+   "id": "C144",
+   "name": "Ned Leeds",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F016",
+    "F023"
+   ]
+  },
+  {
+   "id": "C145",
+   "name": "Michelle Jones",
+   "alias": "MJ",
+   "earth": "E616",
+   "appears_in": [
+    "F016",
+    "F023"
+   ]
+  },
+  {
+   "id": "C146",
+   "name": "Liz Allan",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F016"
+   ]
+  },
+  {
+   "id": "C147",
+   "name": "Mac Gargan",
+   "alias": "Scorpion",
+   "earth": "E616",
+   "appears_in": [
+    "F016"
+   ]
+  },
+  {
+   "id": "C148",
+   "name": "Alexandra Reid",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S012"
+   ]
+  },
+  {
+   "id": "C149",
+   "name": "Black Bolt",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C150",
+   "name": "Medusa",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C151",
+   "name": "Maximus",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C152",
+   "name": "Karnak",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C153",
+   "name": "Gorgon",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C154",
+   "name": "Crystal",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "C155",
+   "name": "Brunnhilde",
+   "alias": "Valkyrie",
+   "earth": "E616",
+   "appears_in": [
+    "F017",
+    "F022"
+   ]
+  },
+  {
+   "id": "C156",
+   "name": "Hela",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "C157",
+   "name": "Skurge",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "C158",
+   "name": "Grandmaster",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017",
+    "N008"
+   ]
+  },
+  {
+   "id": "C159",
+   "name": "Korg",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017",
+    "F022"
+   ]
+  },
+  {
+   "id": "C160",
+   "name": "Miek",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "C161",
+   "name": "Surtur",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "C162",
+   "name": "David Lieberman",
+   "alias": "Micro",
+   "earth": null,
+   "appears_in": [
+    "S014"
+   ]
+  },
+  {
+   "id": "C163",
+   "name": "Billy Russo",
+   "alias": "Jigsaw",
+   "earth": null,
+   "appears_in": [
+    "S014",
+    "S023"
+   ]
+  },
+  {
+   "id": "C164",
+   "name": "Dinah Madani",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S014",
+    "S023"
+   ]
+  },
+  {
+   "id": "C165",
+   "name": "Alex Wilder",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C166",
+   "name": "Nico Minoru",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C167",
+   "name": "Karolina Dean",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C168",
+   "name": "Gert Yorkes",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C169",
+   "name": "Chase Stein",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C170",
+   "name": "Molly Hernandez",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S015",
+    "S022",
+    "S027"
+   ]
+  },
+  {
+   "id": "C171",
+   "name": "Deke Shaw",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S016",
+    "S025",
+    "S028"
+   ]
+  },
+  {
+   "id": "C172",
+   "name": "Glenn Talbot",
+   "alias": "Graviton",
+   "earth": null,
+   "appears_in": [
+    "S016"
+   ]
+  },
+  {
+   "id": "C173",
+   "name": "Elena Rodriguez",
+   "alias": "Yo-Yo",
+   "earth": null,
+   "appears_in": [
+    "S016"
+   ]
+  },
+  {
+   "id": "C174",
+   "name": "Erik Killmonger",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C175",
+   "name": "Nakia",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C176",
+   "name": "Okoye",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "id": "C177",
+   "name": "Shuri",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "id": "C178",
+   "name": "Ramonda",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C179",
+   "name": "M'Baku",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "id": "C180",
+   "name": "Zuri",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C181",
+   "name": "W'Kabi",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C182",
+   "name": "Everett Ross",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "C183",
+   "name": "Alisa Jones",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S017"
+   ]
+  },
+  {
+   "id": "C184",
+   "name": "Eitri",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "C185",
+   "name": "Red Skull",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "C186",
+   "name": "Ebony Maw",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "C187",
+   "name": "Proxima Midnight",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "C188",
+   "name": "Corvus Glaive",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "C189",
+   "name": "Cull Obsidian",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "C190",
+   "name": "Tandy Bowen",
+   "alias": "Dagger",
+   "earth": null,
+   "appears_in": [
+    "S018",
+    "S024",
+    "S027"
+   ]
+  },
+  {
+   "id": "C191",
+   "name": "Tyrone Johnson",
+   "alias": "Cloak",
+   "earth": null,
+   "appears_in": [
+    "S018",
+    "S024",
+    "S027"
+   ]
+  },
+  {
+   "id": "C192",
+   "name": "Brigid O'Reilly",
+   "alias": "Mayhem",
+   "earth": null,
+   "appears_in": [
+    "S018",
+    "S024"
+   ]
+  },
+  {
+   "id": "C193",
+   "name": "Shades",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S019"
+   ]
+  },
+  {
+   "id": "C194",
+   "name": "John McIver",
+   "alias": "Bushmaster",
+   "earth": null,
+   "appears_in": [
+    "S019"
+   ]
+  },
+  {
+   "id": "C195",
+   "name": "Janet van Dyne",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "C196",
+   "name": "Ava Starr",
+   "alias": "Ghost",
+   "earth": "E616",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "C197",
+   "name": "Bill Foster",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "C198",
+   "name": "Jimmy Woo",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "C199",
+   "name": "Sonny Burch",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "C200",
+   "name": "Davos",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S020"
+   ]
+  },
+  {
+   "id": "C201",
+   "name": "Mary Walker",
+   "alias": "Typhoid Mary",
+   "earth": null,
+   "appears_in": [
+    "S020"
+   ]
+  },
+  {
+   "id": "C202",
+   "name": "Benjamin Poindexter",
+   "alias": "Bullseye",
+   "earth": null,
+   "appears_in": [
+    "S021"
+   ]
+  },
+  {
+   "id": "C203",
+   "name": "Rahul Nadeem",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S021"
+   ]
+  },
+  {
+   "id": "C204",
+   "name": "Jonah",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S022"
+   ]
+  },
+  {
+   "id": "C205",
+   "name": "Amy Bendix",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S023"
+   ]
+  },
+  {
+   "id": "C206",
+   "name": "John Pilgrim",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S023"
+   ]
+  },
+  {
+   "id": "C207",
+   "name": "Carol Danvers",
+   "alias": "Captain Marvel",
+   "earth": "E616",
+   "appears_in": [
+    "F021",
+    "F022"
+   ]
+  },
+  {
+   "id": "C208",
+   "name": "Yon-Rogg",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C209",
+   "name": "Talos",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021",
+    "F023"
+   ]
+  },
+  {
+   "id": "C210",
+   "name": "Maria Rambeau",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C211",
+   "name": "Monica Rambeau",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C212",
+   "name": "Mar-Vell",
+   "alias": "Wendy Lawson",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C213",
+   "name": "Supreme Intelligence",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C214",
+   "name": "Goose",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "C215",
+   "name": "Andre Deschaine",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S024"
+   ]
+  },
+  {
+   "id": "C216",
+   "name": "Morgan Stark",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F022"
+   ]
+  },
+  {
+   "id": "C218",
+   "name": "Sarge",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S025"
+   ]
+  },
+  {
+   "id": "C219",
+   "name": "Izel",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S025"
+   ]
+  },
+  {
+   "id": "C220",
+   "name": "Gregory Sallinger",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S026"
+   ]
+  },
+  {
+   "id": "C221",
+   "name": "Quentin Beck",
+   "alias": "Mysterio",
+   "earth": "E616",
+   "appears_in": [
+    "F023"
+   ]
+  },
+  {
+   "id": "C222",
+   "name": "J. Jonah Jameson",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F023"
+   ]
+  },
+  {
+   "id": "C223",
+   "name": "Morgan le Fay",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S027"
+   ]
+  },
+  {
+   "id": "C224",
+   "name": "Nathaniel Malick",
+   "alias": "",
+   "earth": null,
+   "appears_in": [
+    "S028"
    ]
   }
  ],
@@ -1854,7 +3835,11 @@
    "appears_in": [
     "F004",
     "F005",
-    "F006"
+    "F006",
+    "F017",
+    "F019",
+    "F021",
+    "F022"
    ]
   },
   {
@@ -1864,7 +3849,9 @@
    "appears_in": [
     "F003",
     "F004",
-    "F006"
+    "F006",
+    "F017",
+    "F022"
    ]
   },
   {
@@ -1874,7 +3861,10 @@
    "appears_in": [
     "F003",
     "F005",
-    "F006"
+    "F006",
+    "F009",
+    "F013",
+    "F022"
    ]
   },
   {
@@ -1884,7 +3874,8 @@
    "appears_in": [
     "F001",
     "F003",
-    "F006"
+    "F006",
+    "F007"
    ]
   },
   {
@@ -1901,7 +3892,149 @@
    "name": "Quyền trượng của Loki",
    "description": "Cây trượng Loki dùng để điều khiển tâm trí. Về sau được tiết lộ chứa Viên Đá Tâm Trí.",
    "appears_in": [
-    "F006"
+    "F006",
+    "F009",
+    "F011",
+    "F022"
+   ]
+  },
+  {
+   "id": "I007",
+   "name": "Vũ khí Chitauri",
+   "description": "Súng và công nghệ của đội quân Chitauri rơi lại sau trận New York 2012.",
+   "appears_in": [
+    "N003",
+    "F016"
+   ]
+  },
+  {
+   "id": "I008",
+   "name": "Extremis",
+   "description": "Thuốc biến đổi gen giúp cơ thể tự lành và nóng rực, dễ phát nổ.",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "I009",
+   "name": "Aether",
+   "description": "Chất lỏng đỏ, về sau được biết là Viên Đá Thực Tại.",
+   "appears_in": [
+    "F008",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "I010",
+   "name": "Viên Đá Sức Mạnh",
+   "description": "Viên Đá Vô Cực màu tím, giấu trong quả cầu Orb.",
+   "appears_in": [
+    "F010",
+    "F019"
+   ]
+  },
+  {
+   "id": "I011",
+   "name": "Viên Đá Tâm Trí",
+   "description": "Viên Đá Vô Cực màu vàng, nằm trong quyền trượng, sau gắn trên trán Vision.",
+   "appears_in": [
+    "F011",
+    "F019"
+   ]
+  },
+  {
+   "id": "I012",
+   "name": "Vibranium",
+   "description": "Kim loại hiếm từ Wakanda, Ultron dùng làm cơ thể.",
+   "appears_in": [
+    "F011",
+    "F018"
+   ]
+  },
+  {
+   "id": "I013",
+   "name": "Găng Vô Cực",
+   "description": "Chiếc găng chứa sáu Viên Đá Vô Cực.",
+   "appears_in": [
+    "F011",
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "I014",
+   "name": "Hạt Pym",
+   "description": "Hạt giúp thu nhỏ hoặc phóng to vật thể.",
+   "appears_in": [
+    "F012",
+    "F020",
+    "F022"
+   ]
+  },
+  {
+   "id": "I015",
+   "name": "Hiệp ước Sokovia",
+   "description": "Văn bản buộc siêu anh hùng đăng ký và chịu sự quản lý của Liên Hợp Quốc.",
+   "appears_in": [
+    "F013"
+   ]
+  },
+  {
+   "id": "I016",
+   "name": "Darkhold",
+   "description": "Cuốn sách cổ chứa ma thuật đen.",
+   "appears_in": [
+    "S009"
+   ]
+  },
+  {
+   "id": "I017",
+   "name": "Mắt Agamotto",
+   "description": "Bùa hộ mệnh chứa Viên Đá Thời Gian.",
+   "appears_in": [
+    "F014",
+    "F019"
+   ]
+  },
+  {
+   "id": "I018",
+   "name": "Áo choàng Levitation",
+   "description": "Áo choàng biết bay, tự chọn Strange làm chủ.",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "I020",
+   "name": "Thảo dược hình tim",
+   "description": "Cây thảo dược ban sức mạnh Black Panther.",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "I021",
+   "name": "Viên Đá Linh Hồn",
+   "description": "Viên Đá Vô Cực màu cam ở Vormir, đòi hy sinh người mình yêu.",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "I022",
+   "name": "Stormbreaker",
+   "description": "Rìu mới của Thor, rèn ở Nidavellir.",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "I023",
+   "name": "Kính E.D.I.T.H.",
+   "description": "Cặp kính Tony để lại, điều khiển mạng vệ tinh và drone của Stark.",
+   "appears_in": [
+    "F023"
    ]
   }
  ],
@@ -1914,7 +4047,21 @@
     "F001",
     "F003",
     "F004",
-    "F006"
+    "N001",
+    "N002",
+    "F006",
+    "N003",
+    "N004",
+    "S001",
+    "F009",
+    "S002",
+    "F012",
+    "S005",
+    "S009",
+    "S016",
+    "F021",
+    "S025",
+    "S028"
    ]
   },
   {
@@ -1922,7 +4069,16 @@
    "name": "HYDRA",
    "description": "Tổ chức khoa học của Red Skull, tách khỏi Đức Quốc xã.",
    "appears_in": [
-    "F005"
+    "F005",
+    "S001",
+    "F009",
+    "S002",
+    "F011",
+    "F012",
+    "S005",
+    "F013",
+    "S009",
+    "S028"
    ]
   },
   {
@@ -1930,7 +4086,11 @@
    "name": "Avengers",
    "description": "Đội siêu anh hùng được Nick Fury tập hợp.",
    "appears_in": [
-    "F006"
+    "F006",
+    "F011",
+    "F013",
+    "F019",
+    "F022"
    ]
   },
   {
@@ -1938,7 +4098,9 @@
    "name": "Ten Rings (Thập Nhẫn)",
    "description": "Nhóm khủng bố bắt cóc Tony ở Afghanistan.",
    "appears_in": [
-    "F001"
+    "F001",
+    "F007",
+    "N005"
    ]
   },
   {
@@ -1946,7 +4108,10 @@
    "name": "SSR",
    "description": "Đơn vị khoa học chiến lược thời Thế chiến II, tiền thân của S.H.I.E.L.D.",
    "appears_in": [
-    "F005"
+    "F005",
+    "N004",
+    "S003",
+    "S007"
    ]
   },
   {
@@ -1954,7 +4119,141 @@
    "name": "Chitauri",
    "description": "Đội quân ngoài hành tinh Loki dẫn vào New York.",
    "appears_in": [
-    "F006"
+    "F006",
+    "N003"
+   ]
+  },
+  {
+   "id": "O007",
+   "name": "AIM",
+   "description": "Advanced Idea Mechanics, công ty khoa học của Aldrich Killian, tạo ra Extremis.",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "O008",
+   "name": "Nova Corps",
+   "description": "Lực lượng cảnh sát liên hành tinh đóng ở Xandar.",
+   "appears_in": [
+    "F010"
+   ]
+  },
+  {
+   "id": "O009",
+   "name": "Ravagers",
+   "description": "Băng hải tặc vũ trụ do Yondu dẫn dắt, nơi Peter Quill lớn lên.",
+   "appears_in": [
+    "F010",
+    "F015"
+   ]
+  },
+  {
+   "id": "O010",
+   "name": "Kree",
+   "description": "Đế chế người ngoài hành tinh hiếu chiến; từng tạo ra Inhumans trên Trái Đất.",
+   "appears_in": [
+    "F010",
+    "S002",
+    "S016",
+    "F021"
+   ]
+  },
+  {
+   "id": "O011",
+   "name": "Inhumans",
+   "description": "Người có gen Kree, lộ siêu năng lực khi tiếp xúc sương Terrigen.",
+   "appears_in": [
+    "S002",
+    "S005",
+    "S013"
+   ]
+  },
+  {
+   "id": "O012",
+   "name": "Leviathan",
+   "description": "Tổ chức gián điệp bí mật của Liên Xô thời hậu Thế chiến II.",
+   "appears_in": [
+    "S003"
+   ]
+  },
+  {
+   "id": "O013",
+   "name": "The Hand",
+   "description": "Tổ chức ninja cổ xưa, kẻ thù của Daredevil và nhóm Defenders.",
+   "appears_in": [
+    "S004",
+    "S008",
+    "S011",
+    "S012"
+   ]
+  },
+  {
+   "id": "O014",
+   "name": "Masters of the Mystic Arts",
+   "description": "Hội pháp sư bảo vệ Trái Đất khỏi hiểm họa huyền bí.",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "O015",
+   "name": "Sovereign",
+   "description": "Chủng tộc da vàng kiêu ngạo, điều khiển phi thuyền từ xa.",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "O016",
+   "name": "Damage Control",
+   "description": "Cơ quan dọn dẹp hậu quả các trận chiến siêu anh hùng.",
+   "appears_in": [
+    "F016"
+   ]
+  },
+  {
+   "id": "O017",
+   "name": "The Pride",
+   "description": "Hội kín của bố mẹ nhóm Runaways.",
+   "appears_in": [
+    "S015",
+    "S022"
+   ]
+  },
+  {
+   "id": "O018",
+   "name": "Dora Milaje",
+   "description": "Đội nữ cận vệ tinh nhuệ của vua Wakanda.",
+   "appears_in": [
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "id": "O019",
+   "name": "Black Order",
+   "description": "Các thuộc hạ thân cận của Thanos.",
+   "appears_in": [
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "O020",
+   "name": "Roxxon",
+   "description": "Tập đoàn dầu khí xuất hiện nhiều lần trong MCU.",
+   "appears_in": [
+    "S018"
+   ]
+  },
+  {
+   "id": "O021",
+   "name": "Skrull",
+   "description": "Chủng tộc ngoài hành tinh có thể biến đổi hình dạng.",
+   "appears_in": [
+    "F021",
+    "F023"
    ]
   }
  ],
@@ -1964,7 +4263,9 @@
    "name": "Asgard",
    "description": "Quê hương của Thor và Loki.",
    "appears_in": [
-    "F004"
+    "F004",
+    "F008",
+    "F017"
    ]
   },
   {
@@ -1973,7 +4274,9 @@
    "description": "Nơi diễn ra trận chiến Chitauri năm 2012.",
    "appears_in": [
     "F002",
-    "F006"
+    "F006",
+    "S003",
+    "F022"
    ]
   },
   {
@@ -1982,7 +4285,8 @@
    "description": "Nơi Thor rơi xuống Trái Đất và búa Mjolnir cắm xuống.",
    "appears_in": [
     "F003",
-    "F004"
+    "F004",
+    "N002"
    ]
   },
   {
@@ -1999,6 +4303,299 @@
    "description": "Vương quốc của Người Khổng Lồ Băng, quê gốc của Loki.",
    "appears_in": [
     "F004"
+   ]
+  },
+  {
+   "id": "L006",
+   "name": "Malibu",
+   "description": "Nơi có biệt thự của Tony Stark.",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "L007",
+   "name": "Tennessee",
+   "description": "Thị trấn Rose Hill, nơi Tony gặp cậu bé Harley.",
+   "appears_in": [
+    "F007"
+   ]
+  },
+  {
+   "id": "L008",
+   "name": "London",
+   "description": "Nơi diễn ra trận chiến cuối trong lúc chín cõi thẳng hàng.",
+   "appears_in": [
+    "F008",
+    "F023"
+   ]
+  },
+  {
+   "id": "L009",
+   "name": "Svartalfheim",
+   "description": "Quê nhà của tộc Tiên Hắc Ám.",
+   "appears_in": [
+    "F008"
+   ]
+  },
+  {
+   "id": "L010",
+   "name": "Knowhere",
+   "description": "Trạm khai thác trong đầu một Celestial đã chết, nơi Collector cất bộ sưu tập.",
+   "appears_in": [
+    "F008",
+    "F010"
+   ]
+  },
+  {
+   "id": "L011",
+   "name": "Washington, D.C.",
+   "description": "Trụ sở Triskelion của S.H.I.E.L.D.",
+   "appears_in": [
+    "F009"
+   ]
+  },
+  {
+   "id": "L012",
+   "name": "Xandar",
+   "description": "Hành tinh thủ phủ của Nova Corps.",
+   "appears_in": [
+    "F010"
+   ]
+  },
+  {
+   "id": "L013",
+   "name": "Morag",
+   "description": "Hành tinh bỏ hoang nơi Quill trộm quả cầu.",
+   "appears_in": [
+    "F010"
+   ]
+  },
+  {
+   "id": "L014",
+   "name": "Hell's Kitchen",
+   "description": "Khu phố ở New York, địa bàn của Daredevil.",
+   "appears_in": [
+    "S004",
+    "S006",
+    "S008"
+   ]
+  },
+  {
+   "id": "L015",
+   "name": "Sokovia",
+   "description": "Quốc gia Đông Âu bị Ultron nhấc lên trời.",
+   "appears_in": [
+    "F011"
+   ]
+  },
+  {
+   "id": "L016",
+   "name": "Wakanda",
+   "description": "Vương quốc châu Phi giàu vibranium, giả làm nước nghèo để giữ bí mật.",
+   "appears_in": [
+    "F011",
+    "F013",
+    "F018",
+    "F019"
+   ]
+  },
+  {
+   "id": "L017",
+   "name": "Lượng Tử Giới",
+   "description": "Cõi siêu nhỏ ngoài thời gian và không gian thường.",
+   "appears_in": [
+    "F012",
+    "F020",
+    "F022"
+   ]
+  },
+  {
+   "id": "L018",
+   "name": "Los Angeles",
+   "description": "Thành phố ở California.",
+   "appears_in": [
+    "S007",
+    "S015"
+   ]
+  },
+  {
+   "id": "L019",
+   "name": "Leipzig",
+   "description": "Sân bay nơi hai phe Avengers đánh nhau.",
+   "appears_in": [
+    "F013"
+   ]
+  },
+  {
+   "id": "L020",
+   "name": "Úc",
+   "description": "Nơi Thor “ở ẩn” lúc Civil War.",
+   "appears_in": [
+    "N006"
+   ]
+  },
+  {
+   "id": "L021",
+   "name": "Harlem",
+   "description": "Khu phố ở New York, địa bàn của Luke Cage.",
+   "appears_in": [
+    "S010",
+    "S019"
+   ]
+  },
+  {
+   "id": "L022",
+   "name": "Kamar-Taj",
+   "description": "Tu viện ở Kathmandu, nơi các pháp sư luyện phép.",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "L023",
+   "name": "Sanctum Sanctorum",
+   "description": "Đền thánh ở New York, một trong ba đền bảo vệ Trái Đất.",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "L024",
+   "name": "Chiều Hắc Ám",
+   "description": "Cõi của Dormammu.",
+   "appears_in": [
+    "F014"
+   ]
+  },
+  {
+   "id": "L025",
+   "name": "K'un-Lun",
+   "description": "Thành phố huyền bí chỉ mở cửa mỗi 15 năm.",
+   "appears_in": [
+    "S011"
+   ]
+  },
+  {
+   "id": "L026",
+   "name": "Ego",
+   "description": "Hành tinh sống, cũng là thân thể của Ego.",
+   "appears_in": [
+    "F015"
+   ]
+  },
+  {
+   "id": "L027",
+   "name": "Queens",
+   "description": "Khu phố ở New York, nhà của Peter Parker.",
+   "appears_in": [
+    "F016"
+   ]
+  },
+  {
+   "id": "L028",
+   "name": "Attilan",
+   "description": "Thành phố của Inhuman trên Mặt Trăng.",
+   "appears_in": [
+    "S013"
+   ]
+  },
+  {
+   "id": "L029",
+   "name": "Sakaar",
+   "description": "Hành tinh rác do Grandmaster cai trị.",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "L030",
+   "name": "Na Uy",
+   "description": "Nơi Odin qua đời.",
+   "appears_in": [
+    "F017"
+   ]
+  },
+  {
+   "id": "L031",
+   "name": "Busan",
+   "description": "Thành phố Hàn Quốc, nơi diễn ra vụ truy đuổi Klaue.",
+   "appears_in": [
+    "F018"
+   ]
+  },
+  {
+   "id": "L032",
+   "name": "Titan",
+   "description": "Quê nhà đã chết của Thanos.",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "L033",
+   "name": "Vormir",
+   "description": "Hành tinh giữ Viên Đá Linh Hồn.",
+   "appears_in": [
+    "F019",
+    "F022"
+   ]
+  },
+  {
+   "id": "L034",
+   "name": "Nidavellir",
+   "description": "Lò rèn của người lùn.",
+   "appears_in": [
+    "F019"
+   ]
+  },
+  {
+   "id": "L035",
+   "name": "New Orleans",
+   "description": "Thành phố ở Louisiana, nơi Cloak & Dagger hoạt động.",
+   "appears_in": [
+    "S018",
+    "S024"
+   ]
+  },
+  {
+   "id": "L036",
+   "name": "San Francisco",
+   "description": "Thành phố nơi Scott Lang và gia đình Pym sống.",
+   "appears_in": [
+    "F020"
+   ]
+  },
+  {
+   "id": "L037",
+   "name": "Hala",
+   "description": "Thủ phủ của đế chế Kree.",
+   "appears_in": [
+    "F021"
+   ]
+  },
+  {
+   "id": "L038",
+   "name": "Venice",
+   "description": "Thành phố Ý, Peter Parker chạm trán Nguyên Tố Nước.",
+   "appears_in": [
+    "F023"
+   ]
+  },
+  {
+   "id": "L039",
+   "name": "Prague",
+   "description": "Thủ đô Séc, nơi Mysterio dàn cảnh Nguyên Tố Lửa.",
+   "appears_in": [
+    "F023"
+   ]
+  },
+  {
+   "id": "L040",
+   "name": "Berlin",
+   "description": "Thủ đô Đức, Peter lạc trong ảo ảnh của Mysterio.",
+   "appears_in": [
+    "F023"
    ]
   }
  ],
@@ -2094,6 +4691,370 @@
    "to": null,
    "kind": "Cảnh sau danh đề",
    "text": "Lộ diện Thanos, kẻ đứng sau cuộc tấn công của Chitauri."
+  },
+  {
+   "id": "X008",
+   "from": "N001",
+   "to": "F002",
+   "kind": "Giải thích",
+   "text": "Cho biết vì sao Tony Stark xuất hiện gặp Tướng Ross ở cảnh cuối The Incredible Hulk."
+  },
+  {
+   "id": "X009",
+   "from": "N002",
+   "to": "F004",
+   "kind": "Diễn ra ngay trước",
+   "text": "Coulson đang trên đường tới hố nơi búa Mjolnir rơi xuống."
+  },
+  {
+   "id": "X010",
+   "from": "N003",
+   "to": "F006",
+   "kind": "Hậu quả",
+   "text": "Vũ khí Chitauri bỏ lại sau trận New York lọt vào tay dân thường."
+  },
+  {
+   "id": "X011",
+   "from": "F007",
+   "to": "N005",
+   "kind": "Nối tiếp",
+   "text": "Ten Rings thật tức giận vì Trevor dám mạo danh Mandarin."
+  },
+  {
+   "id": "X012",
+   "from": "F007",
+   "to": "F025",
+   "kind": "Hạt giống",
+   "text": "Mandarin thật và Thập Nhẫn được kể lại trong Shang-Chi."
+  },
+  {
+   "id": "X013",
+   "from": "N004",
+   "to": "S003",
+   "kind": "Mở đường",
+   "text": "Thành công của bộ phim ngắn dẫn tới series Agent Carter."
+  },
+  {
+   "id": "X014",
+   "from": "S001",
+   "to": "F009",
+   "kind": "Song song",
+   "text": "Mùa 1 ăn khớp với sự kiện S.H.I.E.L.D. sụp đổ trong The Winter Soldier."
+  },
+  {
+   "id": "X015",
+   "from": "S001",
+   "to": "F008",
+   "kind": "Song song",
+   "text": "Một tập phim dọn dẹp hậu quả trận London của Thor: The Dark World."
+  },
+  {
+   "id": "X016",
+   "from": "F008",
+   "to": "F010",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Sif và Volstagg giao Aether cho Collector ở Knowhere."
+  },
+  {
+   "id": "X017",
+   "from": "F008",
+   "to": "F017",
+   "kind": "Hạt giống",
+   "text": "Loki giả làm Odin, dẫn tới việc Odin bị bỏ ở Trái Đất trong Ragnarok."
+  },
+  {
+   "id": "X018",
+   "from": "N005",
+   "to": "F025",
+   "kind": "Hạt giống",
+   "text": "Mandarin thật (Xu Wenwu) xuất hiện trong Shang-Chi."
+  },
+  {
+   "id": "X019",
+   "from": "F009",
+   "to": "F011",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Baron Strucker giữ quyền trượng của Loki và cặp song sinh Maximoff."
+  },
+  {
+   "id": "X020",
+   "from": "F009",
+   "to": "F013",
+   "kind": "Hạt giống",
+   "text": "Bucky bắt đầu nhớ lại, mở đường cho Civil War."
+  },
+  {
+   "id": "X021",
+   "from": "F010",
+   "to": "F015",
+   "kind": "Tiếp nối",
+   "text": "Câu chuyện của nhóm Vệ Binh tiếp tục trong Vol. 2."
+  },
+  {
+   "id": "X022",
+   "from": "F010",
+   "to": "F019",
+   "kind": "Hạt giống",
+   "text": "Viên Đá Sức Mạnh được Nova Corps cất giữ, sau bị Thanos cướp."
+  },
+  {
+   "id": "X023",
+   "from": "S002",
+   "to": "F011",
+   "kind": "Song song",
+   "text": "Mùa 2 dẫn thẳng vào phần mở đầu Age of Ultron (tấn công căn cứ của Strucker)."
+  },
+  {
+   "id": "X024",
+   "from": "S003",
+   "to": "S007",
+   "kind": "Tiếp nối",
+   "text": "Mùa 2 chuyển bối cảnh sang Los Angeles năm 1947."
+  },
+  {
+   "id": "X025",
+   "from": "S004",
+   "to": "S045",
+   "kind": "Hồi sinh",
+   "text": "Daredevil và Kingpin trở lại trong Daredevil: Born Again."
+  },
+  {
+   "id": "X026",
+   "from": "F011",
+   "to": "F019",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Thanos đeo Găng Vô Cực: “Được thôi, ta tự làm.”"
+  },
+  {
+   "id": "X027",
+   "from": "F011",
+   "to": "F013",
+   "kind": "Hệ quả",
+   "text": "Thảm họa Sokovia dẫn tới Hiệp ước Sokovia trong Civil War."
+  },
+  {
+   "id": "X028",
+   "from": "F011",
+   "to": "F018",
+   "kind": "Hạt giống",
+   "text": "Ulysses Klaue và vibranium dẫn tới Black Panther."
+  },
+  {
+   "id": "X029",
+   "from": "F012",
+   "to": "F013",
+   "kind": "Cảnh sau danh đề",
+   "text": "Steve và Sam tìm được Bucky, nói tới “người tí hon” (Ant-Man)."
+  },
+  {
+   "id": "X030",
+   "from": "F012",
+   "to": "F020",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Hank cho Hope xem bộ đồ Wasp mới."
+  },
+  {
+   "id": "X031",
+   "from": "S005",
+   "to": "F013",
+   "kind": "Song song",
+   "text": "Cuối mùa 3 nhắc tới Hiệp ước Sokovia của Civil War."
+  },
+  {
+   "id": "X032",
+   "from": "S006",
+   "to": "S012",
+   "kind": "Hội ngộ",
+   "text": "Jessica gia nhập nhóm The Defenders."
+  },
+  {
+   "id": "X033",
+   "from": "S008",
+   "to": "S014",
+   "kind": "Tách riêng",
+   "text": "The Punisher có series riêng."
+  },
+  {
+   "id": "X034",
+   "from": "F013",
+   "to": "F016",
+   "kind": "Ra mắt",
+   "text": "Peter Parker lần đầu xuất hiện, dẫn tới Homecoming."
+  },
+  {
+   "id": "X035",
+   "from": "F013",
+   "to": "F018",
+   "kind": "Ra mắt",
+   "text": "T'Challa trở thành vua sau khi T'Chaka mất."
+  },
+  {
+   "id": "X036",
+   "from": "F013",
+   "to": "F019",
+   "kind": "Hệ quả",
+   "text": "Avengers chia rẽ khi Thanos tới."
+  },
+  {
+   "id": "X037",
+   "from": "S009",
+   "to": "F028",
+   "kind": "Cùng vật phẩm",
+   "text": "Darkhold xuất hiện lại trong WandaVision và Doctor Strange 2."
+  },
+  {
+   "id": "X038",
+   "from": "F014",
+   "to": "F017",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Strange gặp Thor đang tìm Odin."
+  },
+  {
+   "id": "X039",
+   "from": "F014",
+   "to": "F019",
+   "kind": "Hạt giống",
+   "text": "Strange giữ Viên Đá Thời Gian khi Thanos tới."
+  },
+  {
+   "id": "X040",
+   "from": "F015",
+   "to": "F032",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Ayesha tạo ra Adam Warlock, người xuất hiện ở Vol. 3."
+  },
+  {
+   "id": "X041",
+   "from": "F015",
+   "to": "F019",
+   "kind": "Hệ quả",
+   "text": "Nhóm Vệ Binh gặp Thor trong Infinity War."
+  },
+  {
+   "id": "X042",
+   "from": "F016",
+   "to": "F023",
+   "kind": "Tiếp nối",
+   "text": "Câu chuyện Spider-Man tiếp tục trong Far From Home."
+  },
+  {
+   "id": "X043",
+   "from": "F017",
+   "to": "F019",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Phi thuyền người Asgard chạm trán con tàu khổng lồ của Thanos."
+  },
+  {
+   "id": "X044",
+   "from": "S016",
+   "to": "F019",
+   "kind": "Song song",
+   "text": "Cuối mùa 5 diễn ra cùng lúc Thanos tấn công."
+  },
+  {
+   "id": "X045",
+   "from": "F018",
+   "to": "F019",
+   "kind": "Cảnh sau danh đề",
+   "text": "Bucky tỉnh dậy ở Wakanda, mọi người gọi anh là “Sói Trắng”."
+  },
+  {
+   "id": "X046",
+   "from": "F018",
+   "to": "F030",
+   "kind": "Tiếp nối",
+   "text": "Wakanda Forever tiếp câu chuyện sau khi T'Challa mất."
+  },
+  {
+   "id": "X047",
+   "from": "F019",
+   "to": "F021",
+   "kind": "Cảnh sau danh đề",
+   "text": "Nick Fury tan biến sau khi kịp gửi tín hiệu cho Captain Marvel."
+  },
+  {
+   "id": "X048",
+   "from": "F019",
+   "to": "F022",
+   "kind": "Kết nối",
+   "text": "Endgame tiếp ngay sau cú búng tay."
+  },
+  {
+   "id": "X049",
+   "from": "F020",
+   "to": "F022",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Scott bị kẹt trong Lượng Tử Giới đúng lúc cú búng tay xảy ra."
+  },
+  {
+   "id": "X050",
+   "from": "S021",
+   "to": "S045",
+   "kind": "Hồi sinh",
+   "text": "Câu chuyện của Matt và Fisk tiếp tục trong Daredevil: Born Again."
+  },
+  {
+   "id": "X051",
+   "from": "F021",
+   "to": "F022",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Carol xuất hiện trước các Avengers còn sống."
+  },
+  {
+   "id": "X052",
+   "from": "F021",
+   "to": "F033",
+   "kind": "Tiếp nối",
+   "text": "Carol, Monica và Kamala gặp nhau trong The Marvels."
+  },
+  {
+   "id": "X053",
+   "from": "F021",
+   "to": "S038",
+   "kind": "Hạt giống",
+   "text": "Fury và Talos cùng người Skrull trở lại trong Secret Invasion."
+  },
+  {
+   "id": "X054",
+   "from": "F022",
+   "to": "S031",
+   "kind": "Nhánh rẽ",
+   "text": "Loki năm 2012 lấy Tesseract chạy trốn, tạo nhánh thời gian mới."
+  },
+  {
+   "id": "X055",
+   "from": "F022",
+   "to": "F023",
+   "kind": "Hệ quả",
+   "text": "Thế giới hậu Endgame, Peter nhớ Tony."
+  },
+  {
+   "id": "X056",
+   "from": "F022",
+   "to": "S030",
+   "kind": "Hệ quả",
+   "text": "Steve trao khiên cho Sam."
+  },
+  {
+   "id": "X057",
+   "from": "F022",
+   "to": "S029",
+   "kind": "Hệ quả",
+   "text": "Wanda đau khổ vì mất Vision."
+  },
+  {
+   "id": "X058",
+   "from": "F023",
+   "to": "F027",
+   "kind": "Cảnh giữa danh đề",
+   "text": "Mysterio lộ danh tính Spider-Man, dẫn thẳng vào No Way Home."
+  },
+  {
+   "id": "X059",
+   "from": "F023",
+   "to": "S038",
+   "kind": "Cảnh sau danh đề",
+   "text": "Fury thật đang ở trên tàu Skrull ngoài vũ trụ."
   }
  ]
 }
