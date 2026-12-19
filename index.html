@@ -141,7 +141,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v30</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v31</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -247,6 +247,29 @@ setInterval(()=>{
  el.innerHTML=globe({...verses[cur],rot:ang[cur]},cur);
 },1000/12);
 
+
+/* viền chữ LORE đứt ở chân chữ E: đầu viền phóng thẳng sang mép trái màn hình, đuôi bò theo viền chữ rút dần */
+function snake(logo,lr,br,T){
+ logo.style.overflow="visible";
+ const xEdge=-14-(lr.left-br.left)*616/lr.width-40;
+ logo.querySelectorAll('path[stroke="#E8742C"],path[stroke="#F4A24A"]').forEach(p=>{
+  const d0=p.dataset.d0||p.getAttribute("d");p.dataset.d0=d0;
+  const subs=d0.match(/M[^M]*/g),main=subs[0],holes=subs.slice(1).join("");
+  const pts=main.replace(/[MZ]/g,"").split("L").map(t=>t.trim().split(/\s+/).map(Number));
+  const my=Math.max(...pts.map(q=>q[1]));let ci=-1;pts.forEach((q,i)=>{if(q[1]===my&&(ci<0||q[0]>pts[ci][0]))ci=i});
+  const n=pts.length,prev=pts[(ci-1+n)%n],rev=prev[1]===my&&prev[0]<pts[ci][0];
+  const seq=[];for(let k=0;k<=n;k++)seq.push(pts[((rev?ci-k:ci+k)%n+n)%n]);
+  const c=pts[ci];seq.push([xEdge,c[1]]);
+  p.setAttribute("d","M"+seq.map(q=>q[0].toFixed(1)+" "+q[1].toFixed(1)).join("L"));
+  const tot=p.getTotalLength(),per=tot-(c[0]-xEdge);
+  p.style.strokeDasharray=per+" "+(tot+50);
+  p.animate([{strokeDashoffset:0},{strokeDashoffset:-tot}],{duration:T(1500),easing:"cubic-bezier(.45,0,.8,.6)",fill:"forwards"});
+  if(holes){const h=p.cloneNode();h.classList.add("hole");h.setAttribute("d",holes);h.style.strokeDasharray="";p.after(h);
+   h.animate([{opacity:1},{opacity:0}],{duration:T(250),fill:"forwards"})}
+ });
+}
+function unsnake(logo){logo.style.overflow="";logo.querySelectorAll(".hole").forEach(e=>e.remove());
+ logo.querySelectorAll("path[data-d0]").forEach(p=>{p.getAnimations().forEach(a=>a.cancel());p.setAttribute("d",p.dataset.d0);p.style.strokeDasharray=""})}
 /* quả cầu trong logo: quay nhanh 12 hình/giây khi màn khởi động đang hiện */
 let logoAng=0;
 function drawLogoGlobe(){
@@ -380,7 +403,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
   resetBoot();
   $("load").hidden=true;$("login").hidden=false;boot.hidden=false;$("logout").hidden=true;$("login").focus();
  });
- const resetBoot=()=>{boot.classList.remove("go");boot.querySelectorAll(".lglobe,.phrase").forEach(e=>e.remove());
+ const resetBoot=()=>{boot.classList.remove("go");unsnake(boot.querySelector(".logo"));boot.querySelectorAll(".lglobe,.phrase").forEach(e=>e.remove());
   boot.querySelectorAll(".logo,.sub2,#login").forEach(e=>e.getAnimations().forEach(x=>x.cancel()));
   const w=$("logoGlobeWrap");if(w)w.style.visibility=""};
  /* đăng nhập: quả cầu bay ra giữa + vòng tải; chữ logo tan thành cụm Library of Realities & Eras */
@@ -394,7 +417,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
   boot.appendChild(ov);drawLogoGlobe();wrap.style.visibility="hidden";
   const cx=gr.left+gr.width/2-br.left,cy=gr.top+gr.height/2-br.top,k=s0/D;
   ov.animate([{transform:`translate(${cx-D*k/2}px,${cy-D*k/2}px) scale(${k})`},{transform:`translate(${fcx-D/2}px,${fcy-D/2}px) scale(1)`}],{duration:T(900),easing:"cubic-bezier(.65,0,.35,1)",fill:"forwards"});
-  logo.animate([{opacity:1,filter:"blur(0)",transform:"none"},{opacity:0,filter:"blur(.5rem)",transform:"scaleX(1.35) scaleY(.5)"}],{duration:T(650),easing:"ease-in",fill:"forwards"});
+  snake(logo,lr,br,T);
   boot.querySelectorAll(".sub2,#login").forEach(e=>e.animate([{opacity:1},{opacity:0}],{duration:T(250),fill:"forwards"}));
   const ph=document.createElement("div");ph.className="org phrase";ph.setAttribute("aria-label","Library of Realities & Eras");
   ph.innerHTML='<span><b>L</b>IBRARY</span><span><b>O</b>F</span><span><b>R</b>EALITIES</span><span class="amp">&amp;</span><span><b>E</b>RAS</span>';
