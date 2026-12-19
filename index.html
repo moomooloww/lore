@@ -141,7 +141,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v31</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v32</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -248,22 +248,22 @@ setInterval(()=>{
 },1000/12);
 
 
-/* viền chữ LORE đứt ở chân chữ E: đầu viền phóng thẳng sang mép trái màn hình, đuôi bò theo viền chữ rút dần */
+/* viền chữ LORE đứt ở góc dưới chân chữ E: sợi đáy là đầu rắn chạy sang mép PHẢI màn hình, đuôi bò theo viền chữ rút dần */
 function snake(logo,lr,br,T){
  logo.style.overflow="visible";
- const xEdge=-14-(lr.left-br.left)*616/lr.width-40;
+ const xEdge=-14+(br.right-lr.left)*616/lr.width+40;
  logo.querySelectorAll('path[stroke="#E8742C"],path[stroke="#F4A24A"]').forEach(p=>{
   const d0=p.dataset.d0||p.getAttribute("d");p.dataset.d0=d0;
   const subs=d0.match(/M[^M]*/g),main=subs[0],holes=subs.slice(1).join("");
   const pts=main.replace(/[MZ]/g,"").split("L").map(t=>t.trim().split(/\s+/).map(Number));
   const my=Math.max(...pts.map(q=>q[1]));let ci=-1;pts.forEach((q,i)=>{if(q[1]===my&&(ci<0||q[0]>pts[ci][0]))ci=i});
-  const n=pts.length,prev=pts[(ci-1+n)%n],rev=prev[1]===my&&prev[0]<pts[ci][0];
+  const n=pts.length,prev=pts[(ci-1+n)%n],rev=!(prev[1]===my&&prev[0]<pts[ci][0]);
   const seq=[];for(let k=0;k<=n;k++)seq.push(pts[((rev?ci-k:ci+k)%n+n)%n]);
   const c=pts[ci];seq.push([xEdge,c[1]]);
   p.setAttribute("d","M"+seq.map(q=>q[0].toFixed(1)+" "+q[1].toFixed(1)).join("L"));
-  const tot=p.getTotalLength(),per=tot-(c[0]-xEdge);
+  const tot=p.getTotalLength(),per=tot-(xEdge-c[0]);
   p.style.strokeDasharray=per+" "+(tot+50);
-  p.animate([{strokeDashoffset:0},{strokeDashoffset:-tot}],{duration:T(1500),easing:"cubic-bezier(.45,0,.8,.6)",fill:"forwards"});
+  p.animate([{strokeDashoffset:0},{strokeDashoffset:-tot}],{duration:T(1300),easing:"cubic-bezier(.45,0,.8,.6)",fill:"forwards"});
   if(holes){const h=p.cloneNode();h.classList.add("hole");h.setAttribute("d",holes);h.style.strokeDasharray="";p.after(h);
    h.animate([{opacity:1},{opacity:0}],{duration:T(250),fill:"forwards"})}
  });
@@ -409,14 +409,14 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
  /* đăng nhập: quả cầu bay ra giữa + vòng tải; chữ logo tan thành cụm Library of Realities & Eras */
  $("login").addEventListener("click",()=>{
   if(boot.classList.contains("go"))return;boot.classList.add("go");
-  const rm=matchMedia("(prefers-reduced-motion:reduce)").matches,T=v=>rm?0:v;
+  const rm=matchMedia("(prefers-reduced-motion:reduce)").matches,T=v=>rm?0:v,W0=T(1350);
   const logo=boot.querySelector(".logo"),wrap=$("logoGlobeWrap"),br=boot.getBoundingClientRect(),gr=wrap.getBoundingClientRect(),lr=logo.getBoundingClientRect();
   const s0=gr.width*140/118,D=Math.min(br.height*.46,br.width*.6),fcx=br.width/2,fcy=br.height*.43;
   const ov=document.createElement("div");ov.className="lglobe";ov.style.width=ov.style.height=D+"px";
   ov.innerHTML=`<svg viewBox="-70 -70 140 140" aria-hidden="true"><defs><pattern id="hF2" width="8" height="4" patternUnits="userSpaceOnUse"><rect width="8" height="1.6" fill="#5fe3cf"/></pattern><clipPath id="kF2"><circle r="50"/></clipPath></defs><circle r="59" fill="#0d0906"/><circle r="55" fill="none" stroke="#5fe3cf" stroke-opacity=".35" stroke-width="3"/><circle r="50" fill="#082622"/><g clip-path="url(#kF2)" class="lgG" data-h="hF2"></g><circle r="50" fill="none" stroke="#5fe3cf" stroke-width="3.5"/><circle class="trk" r="65" fill="none" stroke="#5fe3cf" stroke-opacity=".18" stroke-width="2.5" opacity="0"/><circle class="arc" r="65" fill="none" stroke="#5fe3cf" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90)"/></svg>`;
   boot.appendChild(ov);drawLogoGlobe();wrap.style.visibility="hidden";
   const cx=gr.left+gr.width/2-br.left,cy=gr.top+gr.height/2-br.top,k=s0/D;
-  ov.animate([{transform:`translate(${cx-D*k/2}px,${cy-D*k/2}px) scale(${k})`},{transform:`translate(${fcx-D/2}px,${fcy-D/2}px) scale(1)`}],{duration:T(900),easing:"cubic-bezier(.65,0,.35,1)",fill:"forwards"});
+  ov.animate([{transform:`translate(${cx-D*k/2}px,${cy-D*k/2}px) scale(${k})`},{transform:`translate(${fcx-D/2}px,${fcy-D/2}px) scale(1)`}],{duration:T(900),delay:W0,easing:"cubic-bezier(.65,0,.35,1)",fill:"both"});
   snake(logo,lr,br,T);
   boot.querySelectorAll(".sub2,#login").forEach(e=>e.animate([{opacity:1},{opacity:0}],{duration:T(250),fill:"forwards"}));
   const ph=document.createElement("div");ph.className="org phrase";ph.setAttribute("aria-label","Library of Realities & Eras");
@@ -424,11 +424,11 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
   ph.style.top=(fcy+D/2+br.height*.04)+"px";boot.appendChild(ph);
   const lx=[55,224,315,450],sp=[...ph.children];let j=0;
   sp.forEach((e,i)=>{const r=e.getBoundingClientRect(),sx=r.left+r.width/2-br.left,sy=r.top+r.height/2-br.top;
-   if(e.classList.contains("amp")){e.animate([{opacity:0},{opacity:1}],{duration:T(400),delay:T(650),fill:"both"});return}
+   if(e.classList.contains("amp")){e.animate([{opacity:0},{opacity:1}],{duration:T(400),delay:W0+T(650),fill:"both"});return}
    const px=lr.left+(lx[j]+14)/616*lr.width-br.left,py=lr.top+lr.height/2-br.top;
-   e.animate([{transform:`translate(${px-sx}px,${py-sy}px) scaleX(.12) scaleY(2.4)`,filter:"blur(.5rem)",opacity:0},{opacity:1,offset:.35},{transform:"none",filter:"blur(0)",opacity:1}],{duration:T(850),delay:T(120+j*70),easing:"cubic-bezier(.3,0,.2,1)",fill:"both"});j++});
-  ov.querySelector(".trk").animate([{opacity:0},{opacity:1}],{duration:T(300),delay:T(700),fill:"forwards"});
-  const arc=ov.querySelector(".arc").animate([{strokeDasharray:"0 100"},{strokeDasharray:"100 0"}],{duration:T(1500),delay:T(750),easing:"cubic-bezier(.45,0,.25,1)",fill:"forwards"});
+   e.animate([{transform:`translate(${px-sx}px,${py-sy}px) scaleX(.12) scaleY(2.4)`,filter:"blur(.5rem)",opacity:0},{opacity:1,offset:.35},{transform:"none",filter:"blur(0)",opacity:1}],{duration:T(850),delay:W0+T(120+j*70),easing:"cubic-bezier(.3,0,.2,1)",fill:"both"});j++});
+  ov.querySelector(".trk").animate([{opacity:0},{opacity:1}],{duration:T(300),delay:W0+T(700),fill:"forwards"});
+  const arc=ov.querySelector(".arc").animate([{strokeDasharray:"0 100"},{strokeDasharray:"100 0"}],{duration:T(1500),delay:W0+T(750),easing:"cubic-bezier(.45,0,.25,1)",fill:"forwards"});
   arc.finished.then(()=>setTimeout(()=>{home();boot.hidden=true;$("logout").hidden=false;try{sessionStorage.setItem("tempad-on","1")}catch{}},T(250)));
  });
 }
