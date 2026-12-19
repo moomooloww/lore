@@ -142,7 +142,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v39</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v40</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -308,7 +308,7 @@ const render={
  phim(){
   const list=films.filter(f=>(!phaseF||(phaseF<0?!f.phase:f.phase===phaseF))&&(typeF==="all"||(typeF==="other"?(f.type==="short"||f.type==="special"):f.type===typeF)));
   return `<h1>${T.phim.title}</h1><p class="sub">${T.phim.sub}</p>
-  <div class="filters">${[0,1,2,3,4,5,6,-1].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p>0?"Phase "+p:p<0?"Ngoài Phase":T.all}</button>`).join("")}</div>
+  <div class="filters">${[0,1,2,3,4,5,6].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p>0?"Phase "+p:p<0?"Ngoài Phase":T.all}</button>`).join("")}</div>
   <div class="filters">${[["all","Mọi loại"],["film","Phim"],["series","Series"],["other","Phim ngắn & đặc biệt"]].map(([k,n])=>`<button data-ty="${k}" aria-pressed="${k===typeF}">${n}</button>`).join("")}</div>
   <p class="count">${list.length} HỒ SƠ · XẾP THEO NGÀY RA MẮT</p>
   ${list.length?`<div class="files">${list.map(card).join("")}</div>`:`<p class="empty">Không có hồ sơ nào khớp bộ lọc này.</p>`}`;
