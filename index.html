@@ -55,6 +55,7 @@ h2{font-size:2.375rem}
 .blink{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.blink{animation:none}}
 /* lọc */
+.count{font:1.125rem var(--mono);color:var(--dim);margin:0 0 0.875rem;letter-spacing:.08em}.card h3 small{font-size:.6em;color:var(--orange)}
 .filters{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.125rem}
 .filters button{font:1.1875rem var(--mono);min-height:2.75rem;padding:0 0.875rem;background:transparent;color:var(--orange);border:0.0625rem solid #e8742c88;border-radius:0.25rem;cursor:pointer}
 .filters button[aria-pressed=true]{background:#e8742c2e;color:var(--amber);border:0.125rem solid var(--orange)}
@@ -141,7 +142,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v36</b></span><span id="clock"></span><span class="blink">▮</span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v37</b></span><span id="clock"></span><span class="blink">▮</span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -154,7 +155,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
 /* ===== NỘI DUNG (tách riêng để sau này dịch sang ngôn ngữ khác) ===== */
 const T={
   nav:{phim:"Phim",nhanvat:"Nhân vật",dongthoigian:"Dòng thời gian",davutru:"Đa vũ trụ"},
-  phim:{title:"Hồ sơ phim",sub:"Chọn một hồ sơ để mở. Dữ liệu mẫu: mới có Phase 1, sẽ bổ sung dần."},
+  phim:{title:"Hồ sơ phim",sub:"Toàn bộ phim, series, phim ngắn và tập đặc biệt MCU tới Avengers: Doomsday. Chọn một hồ sơ để mở."},
   nhanvat:{title:"Hồ sơ nhân vật",sub:"Mục này sẽ làm ở bước sau."},
   dongthoigian:{title:"Dòng thời gian",sub:"Xếp theo năm diễn ra trong truyện (Phase 1)."},
   davutru:{title:"Đa vũ trụ",pick:"Bấm mũi tên (hoặc phím ← →, hoặc vuốt) để chọn Earth muốn theo dõi.",films:"Phim xác nhận",check:"ĐANG KIỂM TRA"},
@@ -166,7 +167,7 @@ const look={E616:{c:"var(--amber)",rot:-20,tilt:18},E838:{c:"var(--olive)",rot:2
 function useDB(d){
  DB=d;
  const who=id=>d.characters.filter(c=>c.appears_in.includes(id)).map(c=>c.alias||c.name);
- films=d.films.map(f=>({id:f.id,phase:f.phase,t:f.title,y:f.release_year,s:f.story_year,tags:who(f.id),sum:f.summary,
+ films=d.films.map(f=>({id:f.id,phase:f.phase,type:f.type,season:f.season,rel:f.release,studio:f.studio,net:f.network,tl:f.timeline_note,t:f.title,y:f.release_year,s:f.story_year||"",tags:who(f.id),sum:f.summary,
   hooks:d.links.filter(m=>m.from===f.id).map(m=>m.kind+": "+m.text)}));
  verses=d.earths.map(e=>({id:e.number,desc:e.description,films:e.other_films,check:!!e.unverified,...(look[e.id]||{c:"var(--teal)",rot:0,tilt:12})}));
  ang=verses.map(v=>v.rot);
@@ -294,21 +295,28 @@ setInterval(()=>{
 addEventListener("keydown",e=>{if(!$("stage")||$("dlg").open)return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
 
 let phaseF=0;
-const card=f=>`<button class="card" data-id="${f.id}"><div class="no"><span>PHASE ${f.phase}</span><span>${esc(f.id)}</span></div>
- <h3>${esc(f.t)}</h3><div class="yrs"><span>${T.release}</span><b>${f.y}</b><span>${T.story}</span><b>${esc(f.s)}</b></div>
+const TY={film:"PHIM",series:"SERIES",short:"PHIM NGẮN",special:"ĐẶC BIỆT"};
+const phL=f=>f.phase?"PHASE "+f.phase:"NGOÀI PHASE";
+const relF=r=>r.split("/").map(x=>x.slice(5)+"/"+x.slice(0,4)).join(" – ");
+const ttl=f=>esc(f.t)+(f.season?` <small>· Mùa ${f.season}</small>`:"");
+let typeF="all";
+const card=f=>`<button class="card" data-id="${f.id}"><div class="no"><span>${phL(f)} · ${TY[f.type]}</span><span>${esc(f.id)}</span></div>
+ <h3>${ttl(f)}</h3><div class="yrs"><span>${T.release}</span><b>${relF(f.rel)}</b><span>${T.story}</span><b>${esc(f.s||"—")}</b></div>
  <div class="tags">${f.tags.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join("")}</div></button>`;
 
 const render={
  phim(){
-  const list=films.filter(f=>!phaseF||f.phase===phaseF);
+  const list=films.filter(f=>(!phaseF||(phaseF<0?!f.phase:f.phase===phaseF))&&(typeF==="all"||(typeF==="other"?(f.type==="short"||f.type==="special"):f.type===typeF)));
   return `<h1>${T.phim.title}</h1><p class="sub">${T.phim.sub}</p>
-  <div class="filters">${[0,1,2,3,4,5,6].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p?"Phase "+p:T.all}</button>`).join("")}</div>
-  ${list.length?`<div class="files">${list.map(card).join("")}</div>`:`<p class="empty">Chưa có hồ sơ cho Phase ${phaseF}. Mình sẽ thêm ở các bước sau.</p>`}`;
+  <div class="filters">${[0,1,2,3,4,5,6,-1].map(p=>`<button data-p="${p}" aria-pressed="${p===phaseF}">${p>0?"Phase "+p:p<0?"Ngoài Phase":T.all}</button>`).join("")}</div>
+  <div class="filters">${[["all","Mọi loại"],["film","Phim"],["series","Series"],["other","Phim ngắn & đặc biệt"]].map(([k,n])=>`<button data-ty="${k}" aria-pressed="${k===typeF}">${n}</button>`).join("")}</div>
+  <p class="count">${list.length} HỒ SƠ · XẾP THEO NGÀY RA MẮT</p>
+  ${list.length?`<div class="files">${list.map(card).join("")}</div>`:`<p class="empty">Không có hồ sơ nào khớp bộ lọc này.</p>`}`;
  },
  nhanvat(){return `<h1>${T.nhanvat.title}</h1><p class="sub">${T.nhanvat.sub}</p><p class="empty">ĐANG TẢI HỒ SƠ NHÂN SỰ… Mục này sẽ có lưới chân dung tự vẽ, trạng thái từng nhân vật và các phim họ xuất hiện.</p>`},
  dongthoigian(){
   const order=s=>parseInt(s);
-  const list=[...films].sort((a,b)=>order(a.s)-order(b.s));
+  const list=films.filter(f=>f.s).sort((a,b)=>order(a.s)-order(b.s));
   const min=1940,max=2025;
   return `<h1>${T.dongthoigian.title}</h1><p class="sub">${T.dongthoigian.sub}</p><div class="tl">${list.map(f=>{
    const p=((order(f.s)-min)/(max-min))*70;
@@ -339,8 +347,9 @@ function show(){
 addEventListener("hashchange",show);
 $("view").addEventListener("click",e=>{
  const b=e.target.closest("[data-p]");if(b){phaseF=+b.dataset.p;show();return}
+ const ty=e.target.closest("[data-ty]");if(ty){typeF=ty.dataset.ty;show();return}
  const c=e.target.closest(".card");if(c){const f=films.find(x=>x.id===c.dataset.id);
-  $("dlgBody").innerHTML=`<p class="no" style="font:1.125rem var(--mono);color:#7a5a3a">PHASE ${f.phase} · ${esc(f.id)} · ${f.y}</p><h2>${esc(f.t)}</h2><p>${esc(f.sum)}</p>${f.hooks.map(h=>`<p class="hook">${esc(h)}</p>`).join("")}<div class="tags">${f.tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`;
+  $("dlgBody").innerHTML=`<p class="no" style="font:1.125rem var(--mono);color:#7a5a3a">${phL(f)} · ${TY[f.type]} · ${esc(f.id)} · ${relF(f.rel)}${f.net?" · "+esc(f.net):""}</p><h2>${ttl(f)}</h2><p>${esc(f.sum||"Tóm tắt đang được biên soạn.")}</p>${f.tl?`<p class="hook">${esc(f.tl)}</p>`:""}${f.hooks.map(h=>`<p class="hook">${esc(h)}</p>`).join("")}<div class="tags">${f.tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`;
   $("dlg").showModal();}
 });
 $("dlgClose").addEventListener("click",()=>$("dlg").close());
@@ -395,7 +404,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
  else setTimeout(()=>$("login").focus(),50);
  $("cells").innerHTML="<i></i>".repeat(20);
  const msgs=["KẾT NỐI DÒNG THỜI GIAN…","XÁC MINH NHÂN VIÊN…","MỞ TỦ HỒ SƠ…","SẴN SÀNG"];
- const home=()=>{phaseF=0;cur=0;$("view").scrollTop=0;if(location.hash&&location.hash!=="#phim")location.hash="phim";else show()};
+ const home=()=>{phaseF=0;typeF="all";cur=0;$("view").scrollTop=0;if(location.hash&&location.hash!=="#phim")location.hash="phim";else show()};
  $("logout").addEventListener("click",()=>{
   home();
   try{sessionStorage.removeItem("tempad-on")}catch{}

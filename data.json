@@ -1,87 +1,2099 @@
 {
- "version":"2026-12-19",
- "note":"MCU database. ID prefixes: F film, S series, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese.",
- "films":[
-  {"id": "F001", "type": "film", "phase": 1, "title": "Iron Man", "release_year": 2008, "story_year": "2008", "earth": "E616", "summary": "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân, rồi quyết định dùng nó để sửa sai. Cuối phim anh công khai: “Tôi là Iron Man.”"},
-  {"id": "F002", "type": "film", "phase": 1, "title": "The Incredible Hulk", "release_year": 2008, "story_year": "2010", "earth": "E616", "summary": "Bruce Banner trốn chạy quân đội và tìm cách chữa khỏi thứ biến anh thành Hulk, trong khi một lính đặc nhiệm tự biến mình thành quái vật Abomination."},
-  {"id": "F003", "type": "film", "phase": 1, "title": "Iron Man 2", "release_year": 2010, "story_year": "2010", "earth": "E616", "summary": "Lò phản ứng trong ngực đang đầu độc Tony. Anh phải đối đầu Ivan Vanko và đối thủ Justin Hammer, đồng thời tìm ra nguyên tố mới từ bản vẽ của cha."},
-  {"id": "F004", "type": "film", "phase": 1, "title": "Thor", "release_year": 2011, "story_year": "2010", "earth": "E616", "summary": "Thor kiêu ngạo bị Odin tước sức mạnh, đày xuống Trái Đất. Ở Asgard, Loki biết mình là con nuôi và âm mưu cướp ngôi."},
-  {"id": "F005", "type": "film", "phase": 1, "title": "Captain America: The First Avenger", "release_year": 2011, "story_year": "1942–1945", "earth": "E616", "summary": "Chàng trai gầy yếu Steve Rogers được tiêm huyết thanh siêu chiến binh, chiến đấu với HYDRA của Red Skull, rồi đóng băng dưới băng Bắc Cực gần 70 năm."},
-  {"id": "F006", "type": "film", "phase": 1, "title": "The Avengers", "release_year": 2012, "story_year": "2012", "earth": "E616", "summary": "Loki dẫn đội quân Chitauri tấn công New York. Nick Fury tập hợp Iron Man, Captain America, Thor, Hulk, Black Widow và Hawkeye lần đầu chiến đấu cùng nhau."}
+ "version": "2026-12-20",
+ "note": "MCU database. ID prefixes: F film, S series (one record per season), N short (One-Shot / mockumentary), P special presentation, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese. Key 'films' holds all screen titles (F/S/N/P). release = YYYY-MM or start/end; release_order and chrono_order follow Digital Spy (updated 2026-12-16). phase null = Marvel Television shows (not part of Marvel Studios phases). Sources: Digital Spy list; phases cross-checked with Nerdist.",
+ "films": [
+  {
+   "id": "F001",
+   "type": "film",
+   "title": "Iron Man",
+   "phase": 1,
+   "release": "2008-05",
+   "release_year": 2008,
+   "release_order": 1,
+   "chrono_order": 7,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "2008",
+   "summary": "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân, rồi quyết định dùng nó để sửa sai. Cuối phim anh công khai: “Tôi là Iron Man.”"
+  },
+  {
+   "id": "F002",
+   "type": "film",
+   "title": "The Incredible Hulk",
+   "phase": 1,
+   "release": "2008-06",
+   "release_year": 2008,
+   "release_order": 2,
+   "chrono_order": 9,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "2010",
+   "summary": "Bruce Banner trốn chạy quân đội và tìm cách chữa khỏi thứ biến anh thành Hulk, trong khi một lính đặc nhiệm tự biến mình thành quái vật Abomination."
+  },
+  {
+   "id": "F003",
+   "type": "film",
+   "title": "Iron Man 2",
+   "phase": 1,
+   "release": "2010-04",
+   "release_year": 2010,
+   "release_order": 3,
+   "chrono_order": 8,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "2010",
+   "summary": "Lò phản ứng trong ngực đang đầu độc Tony. Anh phải đối đầu Ivan Vanko và đối thủ Justin Hammer, đồng thời tìm ra nguyên tố mới từ bản vẽ của cha."
+  },
+  {
+   "id": "F004",
+   "type": "film",
+   "title": "Thor",
+   "phase": 1,
+   "release": "2011-04",
+   "release_year": 2011,
+   "release_order": 4,
+   "chrono_order": 12,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "2010",
+   "summary": "Thor kiêu ngạo bị Odin tước sức mạnh, đày xuống Trái Đất. Ở Asgard, Loki biết mình là con nuôi và âm mưu cướp ngôi."
+  },
+  {
+   "id": "F005",
+   "type": "film",
+   "title": "Captain America: The First Avenger",
+   "phase": 1,
+   "release": "2011-07",
+   "release_year": 2011,
+   "release_order": 5,
+   "chrono_order": 2,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "1942–1945",
+   "summary": "Chàng trai gầy yếu Steve Rogers được tiêm huyết thanh siêu chiến binh, chiến đấu với HYDRA của Red Skull, rồi đóng băng dưới băng Bắc Cực gần 70 năm."
+  },
+  {
+   "id": "N001",
+   "type": "short",
+   "title": "The Consultant",
+   "phase": 1,
+   "release": "2011-09",
+   "release_year": 2011,
+   "release_order": 6,
+   "chrono_order": 10,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N002",
+   "type": "short",
+   "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+   "phase": 1,
+   "release": "2011-10",
+   "release_year": 2011,
+   "release_order": 7,
+   "chrono_order": 11,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F006",
+   "type": "film",
+   "title": "The Avengers",
+   "phase": 1,
+   "release": "2012-04",
+   "release_year": 2012,
+   "release_order": 8,
+   "chrono_order": 13,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "2012",
+   "summary": "Loki dẫn đội quân Chitauri tấn công New York. Nick Fury tập hợp Iron Man, Captain America, Thor, Hulk, Black Widow và Hawkeye lần đầu chiến đấu cùng nhau."
+  },
+  {
+   "id": "N003",
+   "type": "short",
+   "title": "Item 47",
+   "phase": 1,
+   "release": "2012-09",
+   "release_year": 2012,
+   "release_order": 9,
+   "chrono_order": 14,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F007",
+   "type": "film",
+   "title": "Iron Man 3",
+   "phase": 2,
+   "release": "2013-04",
+   "release_year": 2013,
+   "release_order": 10,
+   "chrono_order": 18,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N004",
+   "type": "short",
+   "title": "Agent Carter",
+   "phase": 2,
+   "release": "2013-09",
+   "release_year": 2013,
+   "release_order": 11,
+   "chrono_order": 3,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S001",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 1,
+   "phase": null,
+   "release": "2013-09/2014-05",
+   "release_year": 2013,
+   "release_order": 12,
+   "chrono_order": 15,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F008",
+   "type": "film",
+   "title": "Thor: The Dark World",
+   "phase": 2,
+   "release": "2013-11",
+   "release_year": 2013,
+   "release_order": 13,
+   "chrono_order": 16,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N005",
+   "type": "short",
+   "title": "All Hail the King",
+   "phase": 2,
+   "release": "2014-02",
+   "release_year": 2014,
+   "release_order": 14,
+   "chrono_order": 19,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F009",
+   "type": "film",
+   "title": "Captain America: The Winter Soldier",
+   "phase": 2,
+   "release": "2014-03",
+   "release_year": 2014,
+   "release_order": 15,
+   "chrono_order": 20,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F010",
+   "type": "film",
+   "title": "Guardians of the Galaxy",
+   "phase": 2,
+   "release": "2014-07",
+   "release_year": 2014,
+   "release_order": 16,
+   "chrono_order": 22,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S002",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 2,
+   "phase": null,
+   "release": "2014-09/2015-05",
+   "release_year": 2014,
+   "release_order": 17,
+   "chrono_order": 27,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S003",
+   "type": "series",
+   "title": "Agent Carter",
+   "season": 1,
+   "phase": null,
+   "release": "2015-01/2015-02",
+   "release_year": 2015,
+   "release_order": 18,
+   "chrono_order": 4,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S004",
+   "type": "series",
+   "title": "Daredevil",
+   "season": 1,
+   "phase": null,
+   "release": "2015-04",
+   "release_year": 2015,
+   "release_order": 19,
+   "chrono_order": 26,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F011",
+   "type": "film",
+   "title": "Avengers: Age of Ultron",
+   "phase": 2,
+   "release": "2015-04",
+   "release_year": 2015,
+   "release_order": 20,
+   "chrono_order": 30,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F012",
+   "type": "film",
+   "title": "Ant-Man",
+   "phase": 2,
+   "release": "2015-07",
+   "release_year": 2015,
+   "release_order": 21,
+   "chrono_order": 38,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S005",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 3,
+   "phase": null,
+   "release": "2015-09/2016-05",
+   "release_year": 2015,
+   "release_order": 22,
+   "chrono_order": 39,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S006",
+   "type": "series",
+   "title": "Jessica Jones",
+   "season": 1,
+   "phase": null,
+   "release": "2015-11",
+   "release_year": 2015,
+   "release_order": 23,
+   "chrono_order": 28,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S007",
+   "type": "series",
+   "title": "Agent Carter",
+   "season": 2,
+   "phase": null,
+   "release": "2016-01/2016-02",
+   "release_year": 2016,
+   "release_order": 24,
+   "chrono_order": 5,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S008",
+   "type": "series",
+   "title": "Daredevil",
+   "season": 2,
+   "phase": null,
+   "release": "2016-03",
+   "release_year": 2016,
+   "release_order": 25,
+   "chrono_order": 32,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F013",
+   "type": "film",
+   "title": "Captain America: Civil War",
+   "phase": 3,
+   "release": "2016-04",
+   "release_year": 2016,
+   "release_order": 26,
+   "chrono_order": 42,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N006",
+   "type": "short",
+   "title": "Team Thor",
+   "phase": 3,
+   "release": "2016-08",
+   "release_year": 2016,
+   "release_order": 27,
+   "chrono_order": 43,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S009",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 4,
+   "phase": null,
+   "release": "2016-09/2017-05",
+   "release_year": 2016,
+   "release_order": 28,
+   "chrono_order": 48,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S010",
+   "type": "series",
+   "title": "Luke Cage",
+   "season": 1,
+   "phase": null,
+   "release": "2016-09",
+   "release_year": 2016,
+   "release_order": 29,
+   "chrono_order": 33,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F014",
+   "type": "film",
+   "title": "Doctor Strange",
+   "phase": 3,
+   "release": "2016-10",
+   "release_year": 2016,
+   "release_order": 30,
+   "chrono_order": 49,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N007",
+   "type": "short",
+   "title": "Team Thor: Part 2",
+   "phase": 3,
+   "release": "2017-02",
+   "release_year": 2017,
+   "release_order": 31,
+   "chrono_order": 44,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S011",
+   "type": "series",
+   "title": "Iron Fist",
+   "season": 1,
+   "phase": null,
+   "release": "2017-03",
+   "release_year": 2017,
+   "release_order": 32,
+   "chrono_order": 41,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F015",
+   "type": "film",
+   "title": "Guardians of the Galaxy Vol. 2",
+   "phase": 3,
+   "release": "2017-04",
+   "release_year": 2017,
+   "release_order": 33,
+   "chrono_order": 23,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F016",
+   "type": "film",
+   "title": "Spider-Man: Homecoming",
+   "phase": 3,
+   "release": "2017-07",
+   "release_year": 2017,
+   "release_order": 34,
+   "chrono_order": 54,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S012",
+   "type": "series",
+   "title": "The Defenders",
+   "season": 1,
+   "phase": null,
+   "release": "2017-08",
+   "release_year": 2017,
+   "release_order": 35,
+   "chrono_order": 47,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S013",
+   "type": "series",
+   "title": "Inhumans",
+   "season": 1,
+   "phase": null,
+   "release": "2017-09/2017-11",
+   "release_year": 2017,
+   "release_order": 36,
+   "chrono_order": 57,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F017",
+   "type": "film",
+   "title": "Thor: Ragnarok",
+   "phase": 3,
+   "release": "2017-10",
+   "release_year": 2017,
+   "release_order": 37,
+   "chrono_order": 55,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S014",
+   "type": "series",
+   "title": "The Punisher",
+   "season": 1,
+   "phase": null,
+   "release": "2017-11",
+   "release_year": 2017,
+   "release_order": 38,
+   "chrono_order": 58,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S015",
+   "type": "series",
+   "title": "Runaways",
+   "season": 1,
+   "phase": null,
+   "release": "2017-11/2018-01",
+   "release_year": 2017,
+   "release_order": 39,
+   "chrono_order": 59,
+   "studio": "Marvel Television",
+   "network": "Hulu",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S016",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 5,
+   "phase": null,
+   "release": "2017-12/2018-05",
+   "release_year": 2017,
+   "release_order": 40,
+   "chrono_order": 60,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F018",
+   "type": "film",
+   "title": "Black Panther",
+   "phase": 3,
+   "release": "2018-02",
+   "release_year": 2018,
+   "release_order": 41,
+   "chrono_order": 50,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "N008",
+   "type": "short",
+   "title": "Team Darryl",
+   "phase": 3,
+   "release": "2018-02",
+   "release_year": 2018,
+   "release_order": 42,
+   "chrono_order": 56,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S017",
+   "type": "series",
+   "title": "Jessica Jones",
+   "season": 2,
+   "phase": null,
+   "release": "2018-03",
+   "release_year": 2018,
+   "release_order": 43,
+   "chrono_order": 61,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F019",
+   "type": "film",
+   "title": "Avengers: Infinity War",
+   "phase": 3,
+   "release": "2018-04",
+   "release_year": 2018,
+   "release_order": 44,
+   "chrono_order": 72,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S018",
+   "type": "series",
+   "title": "Cloak & Dagger",
+   "season": 1,
+   "phase": null,
+   "release": "2018-06/2018-08",
+   "release_year": 2018,
+   "release_order": 45,
+   "chrono_order": 63,
+   "studio": "Marvel Television",
+   "network": "Freeform",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S019",
+   "type": "series",
+   "title": "Luke Cage",
+   "season": 2,
+   "phase": null,
+   "release": "2018-06",
+   "release_year": 2018,
+   "release_order": 46,
+   "chrono_order": 65,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F020",
+   "type": "film",
+   "title": "Ant-Man and the Wasp",
+   "phase": 3,
+   "release": "2018-07",
+   "release_year": 2018,
+   "release_order": 47,
+   "chrono_order": 71,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S020",
+   "type": "series",
+   "title": "Iron Fist",
+   "season": 2,
+   "phase": null,
+   "release": "2018-09",
+   "release_year": 2018,
+   "release_order": 48,
+   "chrono_order": 66,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S021",
+   "type": "series",
+   "title": "Daredevil",
+   "season": 3,
+   "phase": null,
+   "release": "2018-10",
+   "release_year": 2018,
+   "release_order": 49,
+   "chrono_order": 67,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S022",
+   "type": "series",
+   "title": "Runaways",
+   "season": 2,
+   "phase": null,
+   "release": "2018-12",
+   "release_year": 2018,
+   "release_order": 50,
+   "chrono_order": 68,
+   "studio": "Marvel Television",
+   "network": "Hulu",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S023",
+   "type": "series",
+   "title": "The Punisher",
+   "season": 2,
+   "phase": null,
+   "release": "2019-01",
+   "release_year": 2019,
+   "release_order": 51,
+   "chrono_order": 69,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F021",
+   "type": "film",
+   "title": "Captain Marvel",
+   "phase": 3,
+   "release": "2019-03",
+   "release_year": 2019,
+   "release_order": 52,
+   "chrono_order": 6,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S024",
+   "type": "series",
+   "title": "Cloak & Dagger",
+   "season": 2,
+   "phase": null,
+   "release": "2019-04/2019-05",
+   "release_year": 2019,
+   "release_order": 53,
+   "chrono_order": 64,
+   "studio": "Marvel Television",
+   "network": "Freeform",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F022",
+   "type": "film",
+   "title": "Avengers: Endgame",
+   "phase": 3,
+   "release": "2019-04",
+   "release_year": 2019,
+   "release_order": 54,
+   "chrono_order": 77,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S025",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 6,
+   "phase": null,
+   "release": "2019-05/2019-08",
+   "release_year": 2019,
+   "release_order": 55,
+   "chrono_order": 74,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S026",
+   "type": "series",
+   "title": "Jessica Jones",
+   "season": 3,
+   "phase": null,
+   "release": "2019-06",
+   "release_year": 2019,
+   "release_order": 56,
+   "chrono_order": 70,
+   "studio": "Marvel Television",
+   "network": "Netflix",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F023",
+   "type": "film",
+   "title": "Spider-Man: Far From Home",
+   "phase": 3,
+   "release": "2019-07",
+   "release_year": 2019,
+   "release_order": 57,
+   "chrono_order": 89,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S027",
+   "type": "series",
+   "title": "Runaways",
+   "season": 3,
+   "phase": null,
+   "release": "2019-12",
+   "release_year": 2019,
+   "release_order": 58,
+   "chrono_order": 76,
+   "studio": "Marvel Television",
+   "network": "Hulu",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S028",
+   "type": "series",
+   "title": "Agents of S.H.I.E.L.D.",
+   "season": 7,
+   "phase": null,
+   "release": "2020-05/2020-08",
+   "release_year": 2020,
+   "release_order": 59,
+   "chrono_order": 75,
+   "studio": "Marvel Television",
+   "network": "ABC",
+   "timeline_note": "Thuộc MCU nhưng Marvel coi là dòng thời gian khác, không nằm trong Dòng thời gian Thiêng.",
+   "earth": null,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S029",
+   "type": "series",
+   "title": "WandaVision",
+   "phase": 4,
+   "release": "2021-01/2021-03",
+   "release_year": 2021,
+   "release_order": 60,
+   "chrono_order": 84,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S030",
+   "type": "series",
+   "title": "The Falcon and the Winter Soldier",
+   "phase": 4,
+   "release": "2021-03/2021-04",
+   "release_year": 2021,
+   "release_order": 61,
+   "chrono_order": 87,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S031",
+   "type": "series",
+   "title": "Loki",
+   "season": 1,
+   "phase": 4,
+   "release": "2021-06/2021-07",
+   "release_year": 2021,
+   "release_order": 62,
+   "chrono_order": 78,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F024",
+   "type": "film",
+   "title": "Black Widow",
+   "phase": 4,
+   "release": "2021-07",
+   "release_year": 2021,
+   "release_order": 63,
+   "chrono_order": 45,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S032",
+   "type": "series",
+   "title": "What If...?",
+   "season": 1,
+   "phase": 4,
+   "release": "2021-08/2021-10",
+   "release_year": 2021,
+   "release_order": 64,
+   "chrono_order": 80,
+   "studio": "Marvel Studios",
+   "earth": null,
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F025",
+   "type": "film",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "phase": 4,
+   "release": "2021-09",
+   "release_year": 2021,
+   "release_order": 65,
+   "chrono_order": 86,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F026",
+   "type": "film",
+   "title": "Eternals",
+   "phase": 4,
+   "release": "2021-11",
+   "release_year": 2021,
+   "release_order": 66,
+   "chrono_order": 88,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S033",
+   "type": "series",
+   "title": "Hawkeye",
+   "phase": 4,
+   "release": "2021-11/2021-12",
+   "release_year": 2021,
+   "release_order": 67,
+   "chrono_order": 92,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F027",
+   "type": "film",
+   "title": "Spider-Man: No Way Home",
+   "phase": 4,
+   "release": "2021-12",
+   "release_year": 2021,
+   "release_order": 68,
+   "chrono_order": 90,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S034",
+   "type": "series",
+   "title": "Moon Knight",
+   "phase": 4,
+   "release": "2022-03/2022-05",
+   "release_year": 2022,
+   "release_order": 69,
+   "chrono_order": 93,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F028",
+   "type": "film",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "phase": 4,
+   "release": "2022-05",
+   "release_year": 2022,
+   "release_order": 70,
+   "chrono_order": 91,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S035",
+   "type": "series",
+   "title": "Ms. Marvel",
+   "phase": 4,
+   "release": "2022-06/2022-07",
+   "release_year": 2022,
+   "release_order": 71,
+   "chrono_order": 97,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F029",
+   "type": "film",
+   "title": "Thor: Love and Thunder",
+   "phase": 4,
+   "release": "2022-07",
+   "release_year": 2022,
+   "release_order": 72,
+   "chrono_order": 98,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S036",
+   "type": "series",
+   "title": "I Am Groot",
+   "season": 1,
+   "phase": 4,
+   "release": "2022-08",
+   "release_year": 2022,
+   "release_order": 73,
+   "chrono_order": 24,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S037",
+   "type": "series",
+   "title": "She-Hulk: Attorney at Law",
+   "phase": 4,
+   "release": "2022-08/2022-10",
+   "release_year": 2022,
+   "release_order": 74,
+   "chrono_order": 96,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "P001",
+   "type": "special",
+   "title": "Werewolf by Night",
+   "phase": 4,
+   "release": "2022-10",
+   "release_year": 2022,
+   "release_order": 75,
+   "chrono_order": 100,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F030",
+   "type": "film",
+   "title": "Black Panther: Wakanda Forever",
+   "phase": 4,
+   "release": "2022-11",
+   "release_year": 2022,
+   "release_order": 76,
+   "chrono_order": 94,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "P002",
+   "type": "special",
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "phase": 4,
+   "release": "2022-11",
+   "release_year": 2022,
+   "release_order": 77,
+   "chrono_order": 101,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F031",
+   "type": "film",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "phase": 5,
+   "release": "2023-02",
+   "release_year": 2023,
+   "release_order": 78,
+   "chrono_order": 102,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F032",
+   "type": "film",
+   "title": "Guardians of the Galaxy Vol. 3",
+   "phase": 5,
+   "release": "2023-05",
+   "release_year": 2023,
+   "release_order": 79,
+   "chrono_order": 103,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S038",
+   "type": "series",
+   "title": "Secret Invasion",
+   "phase": 5,
+   "release": "2023-06/2023-07",
+   "release_year": 2023,
+   "release_order": 80,
+   "chrono_order": 104,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S039",
+   "type": "series",
+   "title": "I Am Groot",
+   "season": 2,
+   "phase": 5,
+   "release": "2023-09",
+   "release_year": 2023,
+   "release_order": 81,
+   "chrono_order": 25,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S040",
+   "type": "series",
+   "title": "Loki",
+   "season": 2,
+   "phase": 5,
+   "release": "2023-10/2023-11",
+   "release_year": 2023,
+   "release_order": 82,
+   "chrono_order": 79,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F033",
+   "type": "film",
+   "title": "The Marvels",
+   "phase": 5,
+   "release": "2023-11",
+   "release_year": 2023,
+   "release_order": 83,
+   "chrono_order": 105,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S041",
+   "type": "series",
+   "title": "What If...?",
+   "season": 2,
+   "phase": 5,
+   "release": "2023-12",
+   "release_year": 2023,
+   "release_order": 84,
+   "chrono_order": 81,
+   "studio": "Marvel Studios",
+   "earth": null,
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S042",
+   "type": "series",
+   "title": "Echo",
+   "phase": 5,
+   "release": "2024-01",
+   "release_year": 2024,
+   "release_order": 85,
+   "chrono_order": 95,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F034",
+   "type": "film",
+   "title": "Deadpool & Wolverine",
+   "phase": 5,
+   "release": "2024-07",
+   "release_year": 2024,
+   "release_order": 86,
+   "chrono_order": 85,
+   "studio": "Marvel Studios",
+   "earth": "E10005",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S043",
+   "type": "series",
+   "title": "Agatha All Along",
+   "phase": 5,
+   "release": "2024-09/2024-10",
+   "release_year": 2024,
+   "release_order": 87,
+   "chrono_order": 106,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S044",
+   "type": "series",
+   "title": "What If...?",
+   "season": 3,
+   "phase": 5,
+   "release": "2024-12",
+   "release_year": 2024,
+   "release_order": 88,
+   "chrono_order": 82,
+   "studio": "Marvel Studios",
+   "earth": null,
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F035",
+   "type": "film",
+   "title": "Captain America: Brave New World",
+   "phase": 5,
+   "release": "2025-02",
+   "release_year": 2025,
+   "release_order": 89,
+   "chrono_order": 108,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S045",
+   "type": "series",
+   "title": "Daredevil: Born Again",
+   "season": 1,
+   "phase": 5,
+   "release": "2025-03/2025-04",
+   "release_year": 2025,
+   "release_order": 90,
+   "chrono_order": 107,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F036",
+   "type": "film",
+   "title": "Thunderbolts*",
+   "phase": 5,
+   "release": "2025-05",
+   "release_year": 2025,
+   "release_order": 91,
+   "chrono_order": 109,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S046",
+   "type": "series",
+   "title": "Ironheart",
+   "phase": 5,
+   "release": "2025-06/2025-07",
+   "release_year": 2025,
+   "release_order": 92,
+   "chrono_order": 99,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F037",
+   "type": "film",
+   "title": "The Fantastic Four: First Steps",
+   "phase": 6,
+   "release": "2025-07",
+   "release_year": 2025,
+   "release_order": 93,
+   "chrono_order": 110,
+   "studio": "Marvel Studios",
+   "earth": "E828",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S047",
+   "type": "series",
+   "title": "Eyes of Wakanda",
+   "phase": 6,
+   "release": "2025-08",
+   "release_year": 2025,
+   "release_order": 94,
+   "chrono_order": 1,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S048",
+   "type": "series",
+   "title": "Marvel Zombies",
+   "phase": 6,
+   "release": "2025-09",
+   "release_year": 2025,
+   "release_order": 95,
+   "chrono_order": 83,
+   "studio": "Marvel Studios",
+   "earth": null,
+   "animated": true,
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S049",
+   "type": "series",
+   "title": "Wonder Man",
+   "phase": 6,
+   "release": "2026-01",
+   "release_year": 2026,
+   "release_order": 96,
+   "chrono_order": 111,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S050",
+   "type": "series",
+   "title": "Daredevil: Born Again",
+   "season": 2,
+   "phase": 6,
+   "release": "2026-03/2026-05",
+   "release_year": 2026,
+   "release_order": 97,
+   "chrono_order": 112,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "P003",
+   "type": "special",
+   "title": "The Punisher: One Last Kill",
+   "phase": 6,
+   "release": "2026-05",
+   "release_year": 2026,
+   "release_order": 98,
+   "chrono_order": 113,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F038",
+   "type": "film",
+   "title": "Spider-Man: Brand New Day",
+   "phase": 6,
+   "release": "2026-07",
+   "release_year": 2026,
+   "release_order": 99,
+   "chrono_order": 114,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "S051",
+   "type": "series",
+   "title": "VisionQuest",
+   "phase": 6,
+   "release": "2026-10/2026-11",
+   "release_year": 2026,
+   "release_order": 100,
+   "chrono_order": 115,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  },
+  {
+   "id": "F039",
+   "type": "film",
+   "title": "Avengers: Doomsday",
+   "phase": 6,
+   "release": "2026-12",
+   "release_year": 2026,
+   "release_order": 101,
+   "chrono_order": 116,
+   "studio": "Marvel Studios",
+   "earth": "E616",
+   "story_year": "",
+   "summary": ""
+  }
  ],
- "characters":[
-  {"id": "C001", "name": "Tony Stark", "alias": "Iron Man", "earth": "E616", "appears_in": ["F001", "F002", "F003", "F006"]},
-  {"id": "C002", "name": "Pepper Potts", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F006"]},
-  {"id": "C003", "name": "James Rhodes", "alias": "War Machine", "earth": "E616", "appears_in": ["F001", "F003"]},
-  {"id": "C004", "name": "Obadiah Stane", "alias": "Iron Monger", "earth": "E616", "appears_in": ["F001"]},
-  {"id": "C005", "name": "Phil Coulson", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F004", "F006"]},
-  {"id": "C006", "name": "Nick Fury", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F005", "F006"]},
-  {"id": "C007", "name": "Happy Hogan", "alias": "", "earth": "E616", "appears_in": ["F001", "F003"]},
-  {"id": "C008", "name": "Ho Yinsen", "alias": "", "earth": "E616", "appears_in": ["F001"]},
-  {"id": "C009", "name": "Bruce Banner", "alias": "Hulk", "earth": "E616", "appears_in": ["F002", "F006"]},
-  {"id": "C010", "name": "Betty Ross", "alias": "", "earth": "E616", "appears_in": ["F002"]},
-  {"id": "C011", "name": "Thaddeus Ross", "alias": "Tướng Ross", "earth": "E616", "appears_in": ["F002"]},
-  {"id": "C012", "name": "Emil Blonsky", "alias": "Abomination", "earth": "E616", "appears_in": ["F002"]},
-  {"id": "C013", "name": "Natasha Romanoff", "alias": "Black Widow", "earth": "E616", "appears_in": ["F003", "F006"]},
-  {"id": "C014", "name": "Ivan Vanko", "alias": "Whiplash", "earth": "E616", "appears_in": ["F003"]},
-  {"id": "C015", "name": "Justin Hammer", "alias": "", "earth": "E616", "appears_in": ["F003"]},
-  {"id": "C016", "name": "Howard Stark", "alias": "", "earth": "E616", "appears_in": ["F003", "F005"]},
-  {"id": "C017", "name": "Thor", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
-  {"id": "C018", "name": "Loki", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
-  {"id": "C019", "name": "Odin", "alias": "", "earth": "E616", "appears_in": ["F004"]},
-  {"id": "C020", "name": "Frigga", "alias": "", "earth": "E616", "appears_in": ["F004"]},
-  {"id": "C021", "name": "Jane Foster", "alias": "", "earth": "E616", "appears_in": ["F004"]},
-  {"id": "C022", "name": "Erik Selvig", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
-  {"id": "C023", "name": "Heimdall", "alias": "", "earth": "E616", "appears_in": ["F004"]},
-  {"id": "C024", "name": "Clint Barton", "alias": "Hawkeye", "earth": "E616", "appears_in": ["F004", "F006"]},
-  {"id": "C025", "name": "Steve Rogers", "alias": "Captain America", "earth": "E616", "appears_in": ["F005", "F006"]},
-  {"id": "C026", "name": "Peggy Carter", "alias": "", "earth": "E616", "appears_in": ["F005"]},
-  {"id": "C027", "name": "Bucky Barnes", "alias": "", "earth": "E616", "appears_in": ["F005"]},
-  {"id": "C028", "name": "Johann Schmidt", "alias": "Red Skull", "earth": "E616", "appears_in": ["F005"]},
-  {"id": "C029", "name": "Abraham Erskine", "alias": "", "earth": "E616", "appears_in": ["F005"]},
-  {"id": "C030", "name": "Arnim Zola", "alias": "", "earth": "E616", "appears_in": ["F005"]},
-  {"id": "C031", "name": "Maria Hill", "alias": "", "earth": "E616", "appears_in": ["F006"]},
-  {"id": "C032", "name": "Thanos", "alias": "", "earth": "E616", "appears_in": ["F006"]},
-  {"id": "C033", "name": "Darcy Lewis", "alias": "", "earth": "E616", "appears_in": ["F004"]},
-  {"id": "C034", "name": "Sif", "alias": "", "earth": "E616", "appears_in": ["F004"]}
+ "characters": [
+  {
+   "id": "C001",
+   "name": "Tony Stark",
+   "alias": "Iron Man",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F002",
+    "F003",
+    "F006"
+   ]
+  },
+  {
+   "id": "C002",
+   "name": "Pepper Potts",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F003",
+    "F006"
+   ]
+  },
+  {
+   "id": "C003",
+   "name": "James Rhodes",
+   "alias": "War Machine",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F003"
+   ]
+  },
+  {
+   "id": "C004",
+   "name": "Obadiah Stane",
+   "alias": "Iron Monger",
+   "earth": "E616",
+   "appears_in": [
+    "F001"
+   ]
+  },
+  {
+   "id": "C005",
+   "name": "Phil Coulson",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F003",
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "C006",
+   "name": "Nick Fury",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F003",
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "C007",
+   "name": "Happy Hogan",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F001",
+    "F003"
+   ]
+  },
+  {
+   "id": "C008",
+   "name": "Ho Yinsen",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F001"
+   ]
+  },
+  {
+   "id": "C009",
+   "name": "Bruce Banner",
+   "alias": "Hulk",
+   "earth": "E616",
+   "appears_in": [
+    "F002",
+    "F006"
+   ]
+  },
+  {
+   "id": "C010",
+   "name": "Betty Ross",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F002"
+   ]
+  },
+  {
+   "id": "C011",
+   "name": "Thaddeus Ross",
+   "alias": "Tướng Ross",
+   "earth": "E616",
+   "appears_in": [
+    "F002"
+   ]
+  },
+  {
+   "id": "C012",
+   "name": "Emil Blonsky",
+   "alias": "Abomination",
+   "earth": "E616",
+   "appears_in": [
+    "F002"
+   ]
+  },
+  {
+   "id": "C013",
+   "name": "Natasha Romanoff",
+   "alias": "Black Widow",
+   "earth": "E616",
+   "appears_in": [
+    "F003",
+    "F006"
+   ]
+  },
+  {
+   "id": "C014",
+   "name": "Ivan Vanko",
+   "alias": "Whiplash",
+   "earth": "E616",
+   "appears_in": [
+    "F003"
+   ]
+  },
+  {
+   "id": "C015",
+   "name": "Justin Hammer",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F003"
+   ]
+  },
+  {
+   "id": "C016",
+   "name": "Howard Stark",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F003",
+    "F005"
+   ]
+  },
+  {
+   "id": "C017",
+   "name": "Thor",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "C018",
+   "name": "Loki",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "C019",
+   "name": "Odin",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "C020",
+   "name": "Frigga",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "C021",
+   "name": "Jane Foster",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "C022",
+   "name": "Erik Selvig",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "C023",
+   "name": "Heimdall",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "C024",
+   "name": "Clint Barton",
+   "alias": "Hawkeye",
+   "earth": "E616",
+   "appears_in": [
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "C025",
+   "name": "Steve Rogers",
+   "alias": "Captain America",
+   "earth": "E616",
+   "appears_in": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "C026",
+   "name": "Peggy Carter",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "C027",
+   "name": "Bucky Barnes",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "C028",
+   "name": "Johann Schmidt",
+   "alias": "Red Skull",
+   "earth": "E616",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "C029",
+   "name": "Abraham Erskine",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "C030",
+   "name": "Arnim Zola",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "C031",
+   "name": "Maria Hill",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F006"
+   ]
+  },
+  {
+   "id": "C032",
+   "name": "Thanos",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F006"
+   ]
+  },
+  {
+   "id": "C033",
+   "name": "Darcy Lewis",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "C034",
+   "name": "Sif",
+   "alias": "",
+   "earth": "E616",
+   "appears_in": [
+    "F004"
+   ]
+  }
  ],
- "items":[
-  {"id": "I001", "name": "Khối Lập Phương (Tesseract)", "description": "Khối năng lượng vũ trụ. Về sau được tiết lộ là vỏ bọc của Viên Đá Không Gian.", "appears_in": ["F004", "F005", "F006"]},
-  {"id": "I002", "name": "Búa Mjolnir", "description": "Cây búa của Thor, chỉ người xứng đáng mới nhấc lên được.", "appears_in": ["F003", "F004", "F006"]},
-  {"id": "I003", "name": "Khiên của Captain America", "description": "Chiếc khiên tròn bằng vibranium do Howard Stark chế tạo. Một nguyên mẫu xuất hiện trong xưởng của Tony.", "appears_in": ["F003", "F005", "F006"]},
-  {"id": "I004", "name": "Lò phản ứng Arc", "description": "Nguồn năng lượng trong ngực Tony, giữ mảnh đạn không đâm vào tim và cấp điện cho bộ giáp.", "appears_in": ["F001", "F003", "F006"]},
-  {"id": "I005", "name": "Huyết thanh siêu chiến binh", "description": "Huyết thanh của tiến sĩ Erskine biến Steve Rogers thành siêu chiến binh.", "appears_in": ["F002", "F005"]},
-  {"id": "I006", "name": "Quyền trượng của Loki", "description": "Cây trượng Loki dùng để điều khiển tâm trí. Về sau được tiết lộ chứa Viên Đá Tâm Trí.", "appears_in": ["F006"]}
+ "items": [
+  {
+   "id": "I001",
+   "name": "Khối Lập Phương (Tesseract)",
+   "description": "Khối năng lượng vũ trụ. Về sau được tiết lộ là vỏ bọc của Viên Đá Không Gian.",
+   "appears_in": [
+    "F004",
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "I002",
+   "name": "Búa Mjolnir",
+   "description": "Cây búa của Thor, chỉ người xứng đáng mới nhấc lên được.",
+   "appears_in": [
+    "F003",
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "I003",
+   "name": "Khiên của Captain America",
+   "description": "Chiếc khiên tròn bằng vibranium do Howard Stark chế tạo. Một nguyên mẫu xuất hiện trong xưởng của Tony.",
+   "appears_in": [
+    "F003",
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "I004",
+   "name": "Lò phản ứng Arc",
+   "description": "Nguồn năng lượng trong ngực Tony, giữ mảnh đạn không đâm vào tim và cấp điện cho bộ giáp.",
+   "appears_in": [
+    "F001",
+    "F003",
+    "F006"
+   ]
+  },
+  {
+   "id": "I005",
+   "name": "Huyết thanh siêu chiến binh",
+   "description": "Huyết thanh của tiến sĩ Erskine biến Steve Rogers thành siêu chiến binh.",
+   "appears_in": [
+    "F002",
+    "F005"
+   ]
+  },
+  {
+   "id": "I006",
+   "name": "Quyền trượng của Loki",
+   "description": "Cây trượng Loki dùng để điều khiển tâm trí. Về sau được tiết lộ chứa Viên Đá Tâm Trí.",
+   "appears_in": [
+    "F006"
+   ]
+  }
  ],
- "organizations":[
-  {"id": "O001", "name": "S.H.I.E.L.D.", "description": "Cơ quan tình báo do Nick Fury đứng đầu, đứng sau Sáng kiến Avengers.", "appears_in": ["F001", "F003", "F004", "F006"]},
-  {"id": "O002", "name": "HYDRA", "description": "Tổ chức khoa học của Red Skull, tách khỏi Đức Quốc xã.", "appears_in": ["F005"]},
-  {"id": "O003", "name": "Avengers", "description": "Đội siêu anh hùng được Nick Fury tập hợp.", "appears_in": ["F006"]},
-  {"id": "O004", "name": "Ten Rings (Thập Nhẫn)", "description": "Nhóm khủng bố bắt cóc Tony ở Afghanistan.", "appears_in": ["F001"]},
-  {"id": "O005", "name": "SSR", "description": "Đơn vị khoa học chiến lược thời Thế chiến II, tiền thân của S.H.I.E.L.D.", "appears_in": ["F005"]},
-  {"id": "O006", "name": "Chitauri", "description": "Đội quân ngoài hành tinh Loki dẫn vào New York.", "appears_in": ["F006"]}
+ "organizations": [
+  {
+   "id": "O001",
+   "name": "S.H.I.E.L.D.",
+   "description": "Cơ quan tình báo do Nick Fury đứng đầu, đứng sau Sáng kiến Avengers.",
+   "appears_in": [
+    "F001",
+    "F003",
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "id": "O002",
+   "name": "HYDRA",
+   "description": "Tổ chức khoa học của Red Skull, tách khỏi Đức Quốc xã.",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "O003",
+   "name": "Avengers",
+   "description": "Đội siêu anh hùng được Nick Fury tập hợp.",
+   "appears_in": [
+    "F006"
+   ]
+  },
+  {
+   "id": "O004",
+   "name": "Ten Rings (Thập Nhẫn)",
+   "description": "Nhóm khủng bố bắt cóc Tony ở Afghanistan.",
+   "appears_in": [
+    "F001"
+   ]
+  },
+  {
+   "id": "O005",
+   "name": "SSR",
+   "description": "Đơn vị khoa học chiến lược thời Thế chiến II, tiền thân của S.H.I.E.L.D.",
+   "appears_in": [
+    "F005"
+   ]
+  },
+  {
+   "id": "O006",
+   "name": "Chitauri",
+   "description": "Đội quân ngoài hành tinh Loki dẫn vào New York.",
+   "appears_in": [
+    "F006"
+   ]
+  }
  ],
- "locations":[
-  {"id": "L001", "name": "Asgard", "description": "Quê hương của Thor và Loki.", "appears_in": ["F004"]},
-  {"id": "L002", "name": "New York", "description": "Nơi diễn ra trận chiến Chitauri năm 2012.", "appears_in": ["F002", "F006"]},
-  {"id": "L003", "name": "New Mexico", "description": "Nơi Thor rơi xuống Trái Đất và búa Mjolnir cắm xuống.", "appears_in": ["F003", "F004"]},
-  {"id": "L004", "name": "Afghanistan", "description": "Nơi Tony bị bắt cóc và chế bộ giáp đầu tiên.", "appears_in": ["F001"]},
-  {"id": "L005", "name": "Jotunheim", "description": "Vương quốc của Người Khổng Lồ Băng, quê gốc của Loki.", "appears_in": ["F004"]}
+ "locations": [
+  {
+   "id": "L001",
+   "name": "Asgard",
+   "description": "Quê hương của Thor và Loki.",
+   "appears_in": [
+    "F004"
+   ]
+  },
+  {
+   "id": "L002",
+   "name": "New York",
+   "description": "Nơi diễn ra trận chiến Chitauri năm 2012.",
+   "appears_in": [
+    "F002",
+    "F006"
+   ]
+  },
+  {
+   "id": "L003",
+   "name": "New Mexico",
+   "description": "Nơi Thor rơi xuống Trái Đất và búa Mjolnir cắm xuống.",
+   "appears_in": [
+    "F003",
+    "F004"
+   ]
+  },
+  {
+   "id": "L004",
+   "name": "Afghanistan",
+   "description": "Nơi Tony bị bắt cóc và chế bộ giáp đầu tiên.",
+   "appears_in": [
+    "F001"
+   ]
+  },
+  {
+   "id": "L005",
+   "name": "Jotunheim",
+   "description": "Vương quốc của Người Khổng Lồ Băng, quê gốc của Loki.",
+   "appears_in": [
+    "F004"
+   ]
+  }
  ],
- "earths":[
-  {"id": "E616", "number": "616", "description": "Vũ trụ chính, nơi diễn ra gần như mọi phim MCU.", "other_films": ["Iron Man (2008) tới nay"]},
-  {"id": "E838", "number": "838", "description": "Vũ trụ của nhóm Illuminati, nơi Doctor Strange lạc tới.", "other_films": ["Doctor Strange in the Multiverse of Madness (2022)"]},
-  {"id": "E10005", "number": "10005", "description": "Vũ trụ của Deadpool, sắp bị xoá sổ khi Logan chết.", "other_films": ["Deadpool & Wolverine (2024)"]},
-  {"id": "E828", "number": "828", "description": "Vũ trụ của Fantastic Four, mang vẻ tương lai thập niên 60.", "other_films": ["The Fantastic Four: First Steps (2025)"]},
-  {"id": "E1127", "number": "1127", "description": "Đang va chạm (incursion) với 10005 trên màn hình TVA.", "other_films": ["Avengers: Doomsday (2026)"], "unverified": true}
+ "earths": [
+  {
+   "id": "E616",
+   "number": "616",
+   "description": "Vũ trụ chính, nơi diễn ra gần như mọi phim MCU.",
+   "other_films": [
+    "Iron Man (2008) tới nay"
+   ]
+  },
+  {
+   "id": "E838",
+   "number": "838",
+   "description": "Vũ trụ của nhóm Illuminati, nơi Doctor Strange lạc tới.",
+   "other_films": [
+    "Doctor Strange in the Multiverse of Madness (2022)"
+   ]
+  },
+  {
+   "id": "E10005",
+   "number": "10005",
+   "description": "Vũ trụ của Deadpool, sắp bị xoá sổ khi Logan chết.",
+   "other_films": [
+    "Deadpool & Wolverine (2024)"
+   ]
+  },
+  {
+   "id": "E828",
+   "number": "828",
+   "description": "Vũ trụ của Fantastic Four, mang vẻ tương lai thập niên 60.",
+   "other_films": [
+    "The Fantastic Four: First Steps (2025)"
+   ]
+  },
+  {
+   "id": "E1127",
+   "number": "1127",
+   "description": "Đang va chạm (incursion) với 10005 trên màn hình TVA.",
+   "other_films": [
+    "Avengers: Doomsday (2026)"
+   ],
+   "unverified": true
+  }
  ],
- "links":[
-  {"id": "X001", "from": "F001", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Nick Fury tìm gặp Tony và nhắc tới “Sáng kiến Avengers”."},
-  {"id": "X002", "from": "F002", "to": "F006", "kind": "Cảnh cuối phim", "text": "Tony Stark gặp Tướng Ross trong quán bar, nói rằng “bọn tôi đang lập một đội”."},
-  {"id": "X003", "from": "F003", "to": "F004", "kind": "Cảnh sau danh đề", "text": "Coulson tìm thấy chiếc búa Mjolnir ở New Mexico."},
-  {"id": "X004", "from": "F003", "to": "F005", "kind": "Chi tiết ẩn", "text": "Trong xưởng của Tony có một nguyên mẫu chiếc khiên của Captain America."},
-  {"id": "X005", "from": "F004", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Fury cho Selvig xem Khối Lập Phương; Loki đang âm thầm điều khiển Selvig."},
-  {"id": "X006", "from": "F005", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Steve tỉnh dậy ở thời hiện đại; Fury giao nhiệm vụ mới, kèm đoạn giới thiệu The Avengers."},
-  {"id": "X007", "from": "F006", "to": null, "kind": "Cảnh sau danh đề", "text": "Lộ diện Thanos, kẻ đứng sau cuộc tấn công của Chitauri."}
+ "links": [
+  {
+   "id": "X001",
+   "from": "F001",
+   "to": "F006",
+   "kind": "Cảnh sau danh đề",
+   "text": "Nick Fury tìm gặp Tony và nhắc tới “Sáng kiến Avengers”."
+  },
+  {
+   "id": "X002",
+   "from": "F002",
+   "to": "F006",
+   "kind": "Cảnh cuối phim",
+   "text": "Tony Stark gặp Tướng Ross trong quán bar, nói rằng “bọn tôi đang lập một đội”."
+  },
+  {
+   "id": "X003",
+   "from": "F003",
+   "to": "F004",
+   "kind": "Cảnh sau danh đề",
+   "text": "Coulson tìm thấy chiếc búa Mjolnir ở New Mexico."
+  },
+  {
+   "id": "X004",
+   "from": "F003",
+   "to": "F005",
+   "kind": "Chi tiết ẩn",
+   "text": "Trong xưởng của Tony có một nguyên mẫu chiếc khiên của Captain America."
+  },
+  {
+   "id": "X005",
+   "from": "F004",
+   "to": "F006",
+   "kind": "Cảnh sau danh đề",
+   "text": "Fury cho Selvig xem Khối Lập Phương; Loki đang âm thầm điều khiển Selvig."
+  },
+  {
+   "id": "X006",
+   "from": "F005",
+   "to": "F006",
+   "kind": "Cảnh sau danh đề",
+   "text": "Steve tỉnh dậy ở thời hiện đại; Fury giao nhiệm vụ mới, kèm đoạn giới thiệu The Avengers."
+  },
+  {
+   "id": "X007",
+   "from": "F006",
+   "to": null,
+   "kind": "Cảnh sau danh đề",
+   "text": "Lộ diện Thanos, kẻ đứng sau cuộc tấn công của Chitauri."
+  }
  ]
 }
