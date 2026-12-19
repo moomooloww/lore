@@ -1,0 +1,87 @@
+{
+ "version":"2026-12-19",
+ "note":"MCU database. ID prefixes: F film, S series, C character, I item, O organization, L location, E earth (universe), X link (connection). Content is in Vietnamese.",
+ "films":[
+  {"id": "F001", "type": "film", "phase": 1, "title": "Iron Man", "release_year": 2008, "story_year": "2008", "earth": "E616", "summary": "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân, rồi quyết định dùng nó để sửa sai. Cuối phim anh công khai: “Tôi là Iron Man.”"},
+  {"id": "F002", "type": "film", "phase": 1, "title": "The Incredible Hulk", "release_year": 2008, "story_year": "2010", "earth": "E616", "summary": "Bruce Banner trốn chạy quân đội và tìm cách chữa khỏi thứ biến anh thành Hulk, trong khi một lính đặc nhiệm tự biến mình thành quái vật Abomination."},
+  {"id": "F003", "type": "film", "phase": 1, "title": "Iron Man 2", "release_year": 2010, "story_year": "2010", "earth": "E616", "summary": "Lò phản ứng trong ngực đang đầu độc Tony. Anh phải đối đầu Ivan Vanko và đối thủ Justin Hammer, đồng thời tìm ra nguyên tố mới từ bản vẽ của cha."},
+  {"id": "F004", "type": "film", "phase": 1, "title": "Thor", "release_year": 2011, "story_year": "2010", "earth": "E616", "summary": "Thor kiêu ngạo bị Odin tước sức mạnh, đày xuống Trái Đất. Ở Asgard, Loki biết mình là con nuôi và âm mưu cướp ngôi."},
+  {"id": "F005", "type": "film", "phase": 1, "title": "Captain America: The First Avenger", "release_year": 2011, "story_year": "1942–1945", "earth": "E616", "summary": "Chàng trai gầy yếu Steve Rogers được tiêm huyết thanh siêu chiến binh, chiến đấu với HYDRA của Red Skull, rồi đóng băng dưới băng Bắc Cực gần 70 năm."},
+  {"id": "F006", "type": "film", "phase": 1, "title": "The Avengers", "release_year": 2012, "story_year": "2012", "earth": "E616", "summary": "Loki dẫn đội quân Chitauri tấn công New York. Nick Fury tập hợp Iron Man, Captain America, Thor, Hulk, Black Widow và Hawkeye lần đầu chiến đấu cùng nhau."}
+ ],
+ "characters":[
+  {"id": "C001", "name": "Tony Stark", "alias": "Iron Man", "earth": "E616", "appears_in": ["F001", "F002", "F003", "F006"]},
+  {"id": "C002", "name": "Pepper Potts", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F006"]},
+  {"id": "C003", "name": "James Rhodes", "alias": "War Machine", "earth": "E616", "appears_in": ["F001", "F003"]},
+  {"id": "C004", "name": "Obadiah Stane", "alias": "Iron Monger", "earth": "E616", "appears_in": ["F001"]},
+  {"id": "C005", "name": "Phil Coulson", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F004", "F006"]},
+  {"id": "C006", "name": "Nick Fury", "alias": "", "earth": "E616", "appears_in": ["F001", "F003", "F005", "F006"]},
+  {"id": "C007", "name": "Happy Hogan", "alias": "", "earth": "E616", "appears_in": ["F001", "F003"]},
+  {"id": "C008", "name": "Ho Yinsen", "alias": "", "earth": "E616", "appears_in": ["F001"]},
+  {"id": "C009", "name": "Bruce Banner", "alias": "Hulk", "earth": "E616", "appears_in": ["F002", "F006"]},
+  {"id": "C010", "name": "Betty Ross", "alias": "", "earth": "E616", "appears_in": ["F002"]},
+  {"id": "C011", "name": "Thaddeus Ross", "alias": "Tướng Ross", "earth": "E616", "appears_in": ["F002"]},
+  {"id": "C012", "name": "Emil Blonsky", "alias": "Abomination", "earth": "E616", "appears_in": ["F002"]},
+  {"id": "C013", "name": "Natasha Romanoff", "alias": "Black Widow", "earth": "E616", "appears_in": ["F003", "F006"]},
+  {"id": "C014", "name": "Ivan Vanko", "alias": "Whiplash", "earth": "E616", "appears_in": ["F003"]},
+  {"id": "C015", "name": "Justin Hammer", "alias": "", "earth": "E616", "appears_in": ["F003"]},
+  {"id": "C016", "name": "Howard Stark", "alias": "", "earth": "E616", "appears_in": ["F003", "F005"]},
+  {"id": "C017", "name": "Thor", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
+  {"id": "C018", "name": "Loki", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
+  {"id": "C019", "name": "Odin", "alias": "", "earth": "E616", "appears_in": ["F004"]},
+  {"id": "C020", "name": "Frigga", "alias": "", "earth": "E616", "appears_in": ["F004"]},
+  {"id": "C021", "name": "Jane Foster", "alias": "", "earth": "E616", "appears_in": ["F004"]},
+  {"id": "C022", "name": "Erik Selvig", "alias": "", "earth": "E616", "appears_in": ["F004", "F006"]},
+  {"id": "C023", "name": "Heimdall", "alias": "", "earth": "E616", "appears_in": ["F004"]},
+  {"id": "C024", "name": "Clint Barton", "alias": "Hawkeye", "earth": "E616", "appears_in": ["F004", "F006"]},
+  {"id": "C025", "name": "Steve Rogers", "alias": "Captain America", "earth": "E616", "appears_in": ["F005", "F006"]},
+  {"id": "C026", "name": "Peggy Carter", "alias": "", "earth": "E616", "appears_in": ["F005"]},
+  {"id": "C027", "name": "Bucky Barnes", "alias": "", "earth": "E616", "appears_in": ["F005"]},
+  {"id": "C028", "name": "Johann Schmidt", "alias": "Red Skull", "earth": "E616", "appears_in": ["F005"]},
+  {"id": "C029", "name": "Abraham Erskine", "alias": "", "earth": "E616", "appears_in": ["F005"]},
+  {"id": "C030", "name": "Arnim Zola", "alias": "", "earth": "E616", "appears_in": ["F005"]},
+  {"id": "C031", "name": "Maria Hill", "alias": "", "earth": "E616", "appears_in": ["F006"]},
+  {"id": "C032", "name": "Thanos", "alias": "", "earth": "E616", "appears_in": ["F006"]},
+  {"id": "C033", "name": "Darcy Lewis", "alias": "", "earth": "E616", "appears_in": ["F004"]},
+  {"id": "C034", "name": "Sif", "alias": "", "earth": "E616", "appears_in": ["F004"]}
+ ],
+ "items":[
+  {"id": "I001", "name": "Khối Lập Phương (Tesseract)", "description": "Khối năng lượng vũ trụ. Về sau được tiết lộ là vỏ bọc của Viên Đá Không Gian.", "appears_in": ["F004", "F005", "F006"]},
+  {"id": "I002", "name": "Búa Mjolnir", "description": "Cây búa của Thor, chỉ người xứng đáng mới nhấc lên được.", "appears_in": ["F003", "F004", "F006"]},
+  {"id": "I003", "name": "Khiên của Captain America", "description": "Chiếc khiên tròn bằng vibranium do Howard Stark chế tạo. Một nguyên mẫu xuất hiện trong xưởng của Tony.", "appears_in": ["F003", "F005", "F006"]},
+  {"id": "I004", "name": "Lò phản ứng Arc", "description": "Nguồn năng lượng trong ngực Tony, giữ mảnh đạn không đâm vào tim và cấp điện cho bộ giáp.", "appears_in": ["F001", "F003", "F006"]},
+  {"id": "I005", "name": "Huyết thanh siêu chiến binh", "description": "Huyết thanh của tiến sĩ Erskine biến Steve Rogers thành siêu chiến binh.", "appears_in": ["F002", "F005"]},
+  {"id": "I006", "name": "Quyền trượng của Loki", "description": "Cây trượng Loki dùng để điều khiển tâm trí. Về sau được tiết lộ chứa Viên Đá Tâm Trí.", "appears_in": ["F006"]}
+ ],
+ "organizations":[
+  {"id": "O001", "name": "S.H.I.E.L.D.", "description": "Cơ quan tình báo do Nick Fury đứng đầu, đứng sau Sáng kiến Avengers.", "appears_in": ["F001", "F003", "F004", "F006"]},
+  {"id": "O002", "name": "HYDRA", "description": "Tổ chức khoa học của Red Skull, tách khỏi Đức Quốc xã.", "appears_in": ["F005"]},
+  {"id": "O003", "name": "Avengers", "description": "Đội siêu anh hùng được Nick Fury tập hợp.", "appears_in": ["F006"]},
+  {"id": "O004", "name": "Ten Rings (Thập Nhẫn)", "description": "Nhóm khủng bố bắt cóc Tony ở Afghanistan.", "appears_in": ["F001"]},
+  {"id": "O005", "name": "SSR", "description": "Đơn vị khoa học chiến lược thời Thế chiến II, tiền thân của S.H.I.E.L.D.", "appears_in": ["F005"]},
+  {"id": "O006", "name": "Chitauri", "description": "Đội quân ngoài hành tinh Loki dẫn vào New York.", "appears_in": ["F006"]}
+ ],
+ "locations":[
+  {"id": "L001", "name": "Asgard", "description": "Quê hương của Thor và Loki.", "appears_in": ["F004"]},
+  {"id": "L002", "name": "New York", "description": "Nơi diễn ra trận chiến Chitauri năm 2012.", "appears_in": ["F002", "F006"]},
+  {"id": "L003", "name": "New Mexico", "description": "Nơi Thor rơi xuống Trái Đất và búa Mjolnir cắm xuống.", "appears_in": ["F003", "F004"]},
+  {"id": "L004", "name": "Afghanistan", "description": "Nơi Tony bị bắt cóc và chế bộ giáp đầu tiên.", "appears_in": ["F001"]},
+  {"id": "L005", "name": "Jotunheim", "description": "Vương quốc của Người Khổng Lồ Băng, quê gốc của Loki.", "appears_in": ["F004"]}
+ ],
+ "earths":[
+  {"id": "E616", "number": "616", "description": "Vũ trụ chính, nơi diễn ra gần như mọi phim MCU.", "other_films": ["Iron Man (2008) tới nay"]},
+  {"id": "E838", "number": "838", "description": "Vũ trụ của nhóm Illuminati, nơi Doctor Strange lạc tới.", "other_films": ["Doctor Strange in the Multiverse of Madness (2022)"]},
+  {"id": "E10005", "number": "10005", "description": "Vũ trụ của Deadpool, sắp bị xoá sổ khi Logan chết.", "other_films": ["Deadpool & Wolverine (2024)"]},
+  {"id": "E828", "number": "828", "description": "Vũ trụ của Fantastic Four, mang vẻ tương lai thập niên 60.", "other_films": ["The Fantastic Four: First Steps (2025)"]},
+  {"id": "E1127", "number": "1127", "description": "Đang va chạm (incursion) với 10005 trên màn hình TVA.", "other_films": ["Avengers: Doomsday (2026)"], "unverified": true}
+ ],
+ "links":[
+  {"id": "X001", "from": "F001", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Nick Fury tìm gặp Tony và nhắc tới “Sáng kiến Avengers”."},
+  {"id": "X002", "from": "F002", "to": "F006", "kind": "Cảnh cuối phim", "text": "Tony Stark gặp Tướng Ross trong quán bar, nói rằng “bọn tôi đang lập một đội”."},
+  {"id": "X003", "from": "F003", "to": "F004", "kind": "Cảnh sau danh đề", "text": "Coulson tìm thấy chiếc búa Mjolnir ở New Mexico."},
+  {"id": "X004", "from": "F003", "to": "F005", "kind": "Chi tiết ẩn", "text": "Trong xưởng của Tony có một nguyên mẫu chiếc khiên của Captain America."},
+  {"id": "X005", "from": "F004", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Fury cho Selvig xem Khối Lập Phương; Loki đang âm thầm điều khiển Selvig."},
+  {"id": "X006", "from": "F005", "to": "F006", "kind": "Cảnh sau danh đề", "text": "Steve tỉnh dậy ở thời hiện đại; Fury giao nhiệm vụ mới, kèm đoạn giới thiệu The Avengers."},
+  {"id": "X007", "from": "F006", "to": null, "kind": "Cảnh sau danh đề", "text": "Lộ diện Thanos, kẻ đứng sau cuộc tấn công của Chitauri."}
+ ]
+}
