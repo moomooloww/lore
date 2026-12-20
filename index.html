@@ -171,7 +171,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v53</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v54</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -421,7 +421,7 @@ function crtDraw(){
  const m=$("view");m.getAnimations().forEach(a=>a.cancel());
  m.animate([{transform:"translateX(0)",opacity:1},{transform:"translateX(-0.6%)",opacity:.55},{transform:"translateX(0.4%) skewX(-2deg)",opacity:.9},{transform:"translateX(0)",opacity:1}],{duration:140,easing:"steps(3)"});
  m.animate([{clipPath:"inset(0 0 100% 0)"},{clipPath:"inset(0 0 0% 0)"}],{duration:380,delay:120,easing:"steps(14)",fill:"backwards"});
- beep(220,.06,.05);setTimeout(()=>beep(660,.03,.04),140);
+ sfx("page");
 }
 /* 6. rung nhẹ đều đặn như ống CRT lệch đồng bộ: mọi lớp trên nền lưới cùng lệch đúng một khoảng NGUYÊN pixel (để chỗ nào cũng rung như nhau), 12 hình/giây */
 (function(){
@@ -463,14 +463,16 @@ function crtDraw(){
  function later(){setTimeout(run,R(4000,15000))}
  later();
 })();
-/* 5. âm thanh bíp tổng hợp (Web Audio), mặc định tắt */
-let SND=false,AC=null;
+/* 5. âm thanh giao diện: 3 tiếng thật (Pixabay, giấy phép Pixabay Content License) đã hậu kỳ cùng độ to (-26 LUFS, đỉnh tối đa -3 dB), mặc định tắt.
+   click = nút máy cassette (bấm nút) · page = chuỗi bíp máy tính sci-fi cổ (đổi mục) · boot = tiếng khởi động máy tính cổ (đăng nhập) */
+let SND=false,AC=null;const SFX={},VOL=1;
 try{SND=localStorage.getItem("lore-snd")==="1"}catch{}
-function beep(f,d,g){if(!SND)return;try{AC=AC||new AudioContext();const o=AC.createOscillator(),v=AC.createGain();o.type="square";o.frequency.value=f;v.gain.setValueAtTime(g,AC.currentTime);v.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(v).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch{}}
+function sfxLoad(){AC=AC||new AudioContext();["click","page","boot"].forEach(n=>{if(SFX[n])return;SFX[n]=fetch("sfx/"+n+".mp3").then(r=>r.arrayBuffer()).then(b=>AC.decodeAudioData(b)).catch(()=>null)})}
+function sfx(n){if(!SND)return;try{sfxLoad();if(AC.state==="suspended")AC.resume();SFX[n].then(b=>{if(!b)return;const s=AC.createBufferSource(),v=AC.createGain();v.gain.value=VOL;s.buffer=b;s.connect(v).connect(AC.destination);s.start()})}catch{}}
 const sndUI=()=>{$("snd").setAttribute("aria-pressed",SND);$("snd").textContent="ÂM THANH: "+(SND?"BẬT":"TẮT")};sndUI();
-$("snd").addEventListener("click",()=>{SND=!SND;try{localStorage.setItem("lore-snd",SND?"1":"0")}catch{};sndUI();beep(880,.08,.05)});
-document.addEventListener("click",e=>{if(e.target.closest("button,a")&&!e.target.closest("#snd"))beep(1046,.035,.035)},true);
-let lastHov=null;document.addEventListener("pointerover",e=>{const t=e.target.closest("nav a,.filters button,.card,.route,.reroll");if(t&&t!==lastHov){lastHov=t;beep(2093,.012,.012)}});
+$("snd").addEventListener("click",()=>{SND=!SND;try{localStorage.setItem("lore-snd",SND?"1":"0")}catch{};sndUI();sfx("click")});
+/* tiếng bấm cho nút/liên kết; mục điều hướng (đổi trang) và nút đăng nhập đã có tiếng riêng nên bỏ qua */
+document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t&&!t.closest("#snd,#login")&&!(t.matches('a[href^="#"]')&&t.getAttribute("href")!==location.hash))sfx("click")},true);
 addEventListener("hashchange",show);
 $("view").addEventListener("click",e=>{
  const rr=e.target.closest("[data-reroll]");if(rr){$("rnd").innerHTML=rnd();return}
@@ -548,7 +550,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
   const w=$("logoGlobeWrap");if(w)w.style.visibility=""};
  /* đăng nhập: quả cầu bay ra giữa + vòng tải; chữ logo tan thành cụm Library of Realities & Eras */
  $("login").addEventListener("click",()=>{
-  if(boot.classList.contains("go"))return;boot.classList.add("go");
+  if(boot.classList.contains("go"))return;boot.classList.add("go");sfx("boot");
   const rm=matchMedia("(prefers-reduced-motion:reduce)").matches,T=v=>rm?0:v,W0=T(1650);
   const logo=boot.querySelector(".logo"),wrap=$("logoGlobeWrap"),br=boot.getBoundingClientRect(),gr=wrap.getBoundingClientRect(),lr=logo.getBoundingClientRect();
   const s0=gr.width*140/118,D=Math.min(br.height*.46,br.width*.6),fcx=br.width/2,fcy=br.height*.43;
