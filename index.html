@@ -63,6 +63,7 @@ nav a:hover,nav a[aria-current],.filters button:hover,.filters button[aria-press
 nav a::before{content:">";visibility:hidden;margin-right:-0.25rem;order:-1}
 nav a[aria-current]::before,nav a:hover::before{visibility:visible}
 /* 5. nút âm thanh */
+.hum{position:absolute;left:0;right:0;top:0;z-index:3;pointer-events:none;background:linear-gradient(transparent,#ffb00012 45%,#ffb00012 55%,transparent)}
 .snd{margin-left:auto;font:1.125rem var(--mono);color:var(--orange);background:none;border:0.0625rem solid #e8742c88;border-radius:0.1875rem;padding:0.125rem 0.625rem;cursor:pointer}
 .status b{color:var(--amber);font-weight:600}
 .blink{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:0}}
@@ -171,11 +172,11 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v51</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v52</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crt" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDisp" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMapB" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDispB" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G" result="w"/><feFlood flood-color="#808080" result="n"/><feImage id="bandImg" result="bi" preserveAspectRatio="none"/><feMerge result="bm"><feMergeNode in="n"/><feMergeNode in="bi"/></feMerge><feDisplacementMap in="w" in2="bm" scale="18" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtLite" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap2" result="m" preserveAspectRatio="none"/><feDisplacementMap id="crtDisp2" in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crt" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDisp" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMapB" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDispB" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G" result="w"/><feFlood flood-color="#808080" result="n"/><feImage id="bandImg" result="bi" preserveAspectRatio="none"/><feMerge result="bm"><feMergeNode in="n"/><feMergeNode in="bi"/></feMerge><feDisplacementMap in="w" in2="bm" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtLite" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap2" result="m" preserveAspectRatio="none"/><feDisplacementMap id="crtDisp2" in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 
 <dialog id="dlg"><button class="close" id="dlgClose">Đóng</button><div id="dlgBody"></div></dialog>
 
@@ -437,25 +438,27 @@ function crtDraw(){
  },110);
 })();
 
-/* 7. vạch nhiễu tín hiệu (kiểu băng VHS lệch tracking): thỉnh thoảng một dải ngang chạy dọc màn hình,
-   chỗ dải đi qua ảnh bị kéo lệch sang phải. Chỉ bật bộ lọc có dải này trong lúc dải đang chạy. */
+/* 7. HUM BAR — vạch nhiễu điện của màn hình CRT thật: dòng điện xoay chiều 50/60 Hz rò vào nguồn tạo một dải
+   hơi sáng, chỗ đó hình bị UỐN LƯỢN nhẹ qua lại, và dải TRÔI CHẬM TỪ DƯỚI LÊN (ngoài đời ~8 giây; ở đây ~4,5 giây cho nhẹ máy).
+   Bộ lọc có dải (#crtB) chỉ bật trong lúc dải đang trôi. */
 (function(){
  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
- const c=document.createElement("canvas");c.width=4;c.height=96;const x=c.getContext("2d"),img=x.createImageData(4,96),d=img.data;
- for(let j=0;j<96;j++){const t=j/95,hump=Math.sin(Math.PI*t)**2,noise=(Math.random()-.5)*.35*hump,r=Math.round(128+127*Math.min(1,Math.max(-1,hump*.85+noise)));
+ const N=128,c=document.createElement("canvas");c.width=4;c.height=N;const x=c.getContext("2d"),img=x.createImageData(4,N),d=img.data;
+ for(let j=0;j<N;j++){const t=j/(N-1),env=Math.sin(Math.PI*t)**2,r=Math.round(128+120*env*Math.sin(2*Math.PI*2.5*t));
   for(let i=0;i<4;i++){const p=(j*4+i)*4;d[p]=r;d[p+1]=128;d[p+2]=0;d[p+3]=255}}
  x.putImageData(img,0,0);const bi=$("bandImg");bi.setAttribute("href",c.toDataURL());
+ const glow=document.createElement("div");glow.className="hum";glow.hidden=true;$("tube").appendChild(glow);
  function run(){
-  if(document.hidden||!tube.classList.contains("warp")){return later()}
-  const W=tube.offsetWidth,H=tube.offsetHeight,bh=Math.round(H*(.05+Math.random()*.05)),down=Math.random()<.6,dur=900+Math.random()*900;
-  bi.setAttribute("x",0);bi.setAttribute("width",W);bi.setAttribute("height",bh);
+  if(document.hidden||!tube.classList.contains("warp"))return later();
+  const W=tube.offsetWidth,H=tube.offsetHeight,bh=Math.round(H*.16),dur=4500;
+  bi.setAttribute("x",0);bi.setAttribute("width",W);bi.setAttribute("height",bh);glow.style.height=bh+"px";glow.hidden=false;
   tube.style.filter="url(#crtB)";const t0=performance.now();
   const step=()=>{const k=(performance.now()-t0)/dur;
-   if(k>=1){tube.style.filter="";return later()}
-   const y=down?-bh+k*(H+bh):H-k*(H+bh);bi.setAttribute("y",Math.round(y));setTimeout(step,40)};
+   if(k>=1){tube.style.filter="";glow.hidden=true;return later()}
+   const y=Math.round(H-k*(H+bh));bi.setAttribute("y",y);glow.style.transform=`translateY(${y}px)`;setTimeout(step,40)};
   step();
  }
- function later(){setTimeout(run,5000+Math.random()*9000)}
+ function later(){setTimeout(run,8000+Math.random()*8000)}
  later();
 })();
 /* 5. âm thanh bíp tổng hợp (Web Audio), mặc định tắt */
