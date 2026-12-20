@@ -55,15 +55,14 @@ h2{font-size:2.375rem}
 
 /* ===== v45: hiệu ứng terminal kiểu "lo-fi sci-fi" ===== */
 /* 1. đảo màu tức thì (inverse video), không chuyển mượt, bỏ bloom trên mảng sáng */
-nav a,.filters button,.route,.reroll,.logout,.snd,.arrow{transition:none!important}
-nav a:hover,nav a[aria-current],.filters button:hover,.filters button[aria-pressed=true],.route:hover,.reroll:hover,.logout:hover,.snd:hover,.snd[aria-pressed=true]{background:var(--amber)!important;color:#120a04!important;text-shadow:none!important;box-shadow:0 0 0.5rem #ffb00055!important;border-color:var(--amber)!important}
+nav a,.filters button,.route,.reroll,.logout,.arrow{transition:none!important}
+nav a:hover,nav a[aria-current],.filters button:hover,.filters button[aria-pressed=true],.route:hover,.reroll:hover,.logout:hover{background:var(--amber)!important;color:#120a04!important;text-shadow:none!important;box-shadow:0 0 0.5rem #ffb00055!important;border-color:var(--amber)!important}
 .route:hover span{color:#3a2410}
 .card:hover .no,.card:focus-visible .no{background:var(--amber);color:#120a04;text-shadow:none;margin:-0.25rem -0.375rem 0;padding:0.25rem 0.375rem}
 /* 3. dấu nhắc ">" + con trỏ khối */
 nav a::before{content:">";visibility:hidden;margin-right:-0.25rem;order:-1}
 nav a[aria-current]::before,nav a:hover::before{visibility:visible}
 /* 5. nút âm thanh */
-.snd{margin-left:auto;font:1.125rem var(--mono);color:var(--orange);background:none;border:0.0625rem solid #e8742c88;border-radius:0.1875rem;padding:0.125rem 0.625rem;cursor:pointer}
 .status b{color:var(--amber);font-weight:600}
 .blink{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.blink{animation:none}}
@@ -171,7 +170,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v54</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v55</b></span><span id="clock"></span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -421,7 +420,6 @@ function crtDraw(){
  const m=$("view");m.getAnimations().forEach(a=>a.cancel());
  m.animate([{transform:"translateX(0)",opacity:1},{transform:"translateX(-0.6%)",opacity:.55},{transform:"translateX(0.4%) skewX(-2deg)",opacity:.9},{transform:"translateX(0)",opacity:1}],{duration:140,easing:"steps(3)"});
  m.animate([{clipPath:"inset(0 0 100% 0)"},{clipPath:"inset(0 0 0% 0)"}],{duration:380,delay:120,easing:"steps(14)",fill:"backwards"});
- sfx("page");
 }
 /* 6. rung nhẹ đều đặn như ống CRT lệch đồng bộ: mọi lớp trên nền lưới cùng lệch đúng một khoảng NGUYÊN pixel (để chỗ nào cũng rung như nhau), 12 hình/giây */
 (function(){
@@ -463,16 +461,6 @@ function crtDraw(){
  function later(){setTimeout(run,R(4000,15000))}
  later();
 })();
-/* 5. âm thanh giao diện: 3 tiếng thật (Pixabay, giấy phép Pixabay Content License) đã hậu kỳ cùng độ to (-26 LUFS, đỉnh tối đa -3 dB), mặc định tắt.
-   click = nút máy cassette (bấm nút) · page = chuỗi bíp máy tính sci-fi cổ (đổi mục) · boot = tiếng khởi động máy tính cổ (đăng nhập) */
-let SND=false,AC=null;const SFX={},VOL=1;
-try{SND=localStorage.getItem("lore-snd")==="1"}catch{}
-function sfxLoad(){AC=AC||new AudioContext();["click","page","boot"].forEach(n=>{if(SFX[n])return;SFX[n]=fetch("sfx/"+n+".mp3").then(r=>r.arrayBuffer()).then(b=>AC.decodeAudioData(b)).catch(()=>null)})}
-function sfx(n){if(!SND)return;try{sfxLoad();if(AC.state==="suspended")AC.resume();SFX[n].then(b=>{if(!b)return;const s=AC.createBufferSource(),v=AC.createGain();v.gain.value=VOL;s.buffer=b;s.connect(v).connect(AC.destination);s.start()})}catch{}}
-const sndUI=()=>{$("snd").setAttribute("aria-pressed",SND);$("snd").textContent="ÂM THANH: "+(SND?"BẬT":"TẮT")};sndUI();
-$("snd").addEventListener("click",()=>{SND=!SND;try{localStorage.setItem("lore-snd",SND?"1":"0")}catch{};sndUI();sfx("click")});
-/* tiếng bấm cho nút/liên kết; mục điều hướng (đổi trang) và nút đăng nhập đã có tiếng riêng nên bỏ qua */
-document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(t&&!t.closest("#snd,#login")&&!(t.matches('a[href^="#"]')&&t.getAttribute("href")!==location.hash))sfx("click")},true);
 addEventListener("hashchange",show);
 $("view").addEventListener("click",e=>{
  const rr=e.target.closest("[data-reroll]");if(rr){$("rnd").innerHTML=rnd();return}
@@ -550,7 +538,7 @@ const tick=()=>{const t=new Date().toLocaleTimeString("vi-VN",{hour:"2-digit",mi
   const w=$("logoGlobeWrap");if(w)w.style.visibility=""};
  /* đăng nhập: quả cầu bay ra giữa + vòng tải; chữ logo tan thành cụm Library of Realities & Eras */
  $("login").addEventListener("click",()=>{
-  if(boot.classList.contains("go"))return;boot.classList.add("go");sfx("boot");
+  if(boot.classList.contains("go"))return;boot.classList.add("go");
   const rm=matchMedia("(prefers-reduced-motion:reduce)").matches,T=v=>rm?0:v,W0=T(1650);
   const logo=boot.querySelector(".logo"),wrap=$("logoGlobeWrap"),br=boot.getBoundingClientRect(),gr=wrap.getBoundingClientRect(),lr=logo.getBoundingClientRect();
   const s0=gr.width*140/118,D=Math.min(br.height*.46,br.width*.6),fcx=br.width/2,fcy=br.height*.43;
