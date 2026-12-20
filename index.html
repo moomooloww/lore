@@ -171,11 +171,11 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v50</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v51</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crt" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDisp" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtLite" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap2" result="m" preserveAspectRatio="none"/><feDisplacementMap id="crtDisp2" in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crt" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDisp" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMapB" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="pre"/><feDisplacementMap id="crtDispB" in="pre" in2="m" xChannelSelector="R" yChannelSelector="G" result="w"/><feFlood flood-color="#808080" result="n"/><feImage id="bandImg" result="bi" preserveAspectRatio="none"/><feMerge result="bm"><feMergeNode in="n"/><feMergeNode in="bi"/></feMerge><feDisplacementMap in="w" in2="bm" scale="18" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="crtLite" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage id="crtMap2" result="m" preserveAspectRatio="none"/><feDisplacementMap id="crtDisp2" in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 
 <dialog id="dlg"><button class="close" id="dlgClose">Đóng</button><div id="dlgBody"></div></dialog>
 
@@ -436,6 +436,28 @@ function crtDraw(){
   if(v===last)return;last=v;els.forEach(e=>{if(e)e.style.translate=v});
  },110);
 })();
+
+/* 7. vạch nhiễu tín hiệu (kiểu băng VHS lệch tracking): thỉnh thoảng một dải ngang chạy dọc màn hình,
+   chỗ dải đi qua ảnh bị kéo lệch sang phải. Chỉ bật bộ lọc có dải này trong lúc dải đang chạy. */
+(function(){
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ const c=document.createElement("canvas");c.width=4;c.height=96;const x=c.getContext("2d"),img=x.createImageData(4,96),d=img.data;
+ for(let j=0;j<96;j++){const t=j/95,hump=Math.sin(Math.PI*t)**2,noise=(Math.random()-.5)*.35*hump,r=Math.round(128+127*Math.min(1,Math.max(-1,hump*.85+noise)));
+  for(let i=0;i<4;i++){const p=(j*4+i)*4;d[p]=r;d[p+1]=128;d[p+2]=0;d[p+3]=255}}
+ x.putImageData(img,0,0);const bi=$("bandImg");bi.setAttribute("href",c.toDataURL());
+ function run(){
+  if(document.hidden||!tube.classList.contains("warp")){return later()}
+  const W=tube.offsetWidth,H=tube.offsetHeight,bh=Math.round(H*(.05+Math.random()*.05)),down=Math.random()<.6,dur=900+Math.random()*900;
+  bi.setAttribute("x",0);bi.setAttribute("width",W);bi.setAttribute("height",bh);
+  tube.style.filter="url(#crtB)";const t0=performance.now();
+  const step=()=>{const k=(performance.now()-t0)/dur;
+   if(k>=1){tube.style.filter="";return later()}
+   const y=down?-bh+k*(H+bh):H-k*(H+bh);bi.setAttribute("y",Math.round(y));setTimeout(step,40)};
+  step();
+ }
+ function later(){setTimeout(run,5000+Math.random()*9000)}
+ later();
+})();
 /* 5. âm thanh bíp tổng hợp (Web Audio), mặc định tắt */
 let SND=false,AC=null;
 try{SND=localStorage.getItem("lore-snd")==="1"}catch{}
@@ -482,7 +504,7 @@ function drawWarp(){
   d[p]=Math.round(128+dx/sc*255);d[p+1]=Math.round(128+dy/sc*255);d[p+2]=0;d[p+3]=255}
  x.putImageData(img,0,0);
  const url=c.toDataURL();
- for(const[mi,fi,di]of[["crtMap","crt","crtDisp"],["crtMap2","crtLite","crtDisp2"]]){const m=$(mi);m.setAttribute("href",url);
+ for(const[mi,fi,di]of[["crtMap","crt","crtDisp"],["crtMap2","crtLite","crtDisp2"],["crtMapB","crtB","crtDispB"]]){const m=$(mi);m.setAttribute("href",url);
   for(const[a,b]of[["x",0],["y",0],["width",W],["height",H]]){m.setAttribute(a,b);$(fi).setAttribute(a,b)}
   $(di).setAttribute("scale",sc)}
  tube.classList.add("warp");
