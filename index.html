@@ -171,7 +171,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
      <div class="load" id="load" hidden><div class="cells" id="cells"></div><p id="loadMsg"></p></div>
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v49</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v50</b></span><span id="clock"></span><button class="snd" id="snd" type="button" aria-pressed="false">ÂM THANH: TẮT</button></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -428,10 +428,11 @@ function crtDraw(){
  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
  const els=[$("nav"),$("view"),$("logout"),document.querySelector(".status")];
  /* chỉ lệch NGANG 1px, phần lớn thời gian đứng yên: rung lăn tăn chứ không giật */
- const X=[0,0,0,0,0,0,0,1,-1,1];let last="0px";
+ /* biên độ = đúng 1 điểm ảnh vật lý của màn hình (1/devicePixelRatio), chỉ qua lại giữa 0 và 1 điểm → mỗi lần lệch nhỏ nhất có thể */
+ let last="0px";
  setInterval(()=>{
   if(document.hidden)return;
-  const v=X[Math.random()*X.length|0]+"px";
+  const v=(Math.random()<.3?1/(devicePixelRatio||1):0)+"px";
   if(v===last)return;last=v;els.forEach(e=>{if(e)e.style.translate=v});
  },110);
 })();
