@@ -107,6 +107,31 @@ nav a[aria-current]::before,nav a:hover::before{visibility:visible}
 .wbody .tags span b{color:var(--paper);font-weight:normal}
 .wbody .hook b{color:var(--orange);font-weight:normal}
 @media(max-width:720px){.win{padding:0.5rem 0.5rem 3.25rem}.wbox{width:100%;height:100%}}
+.sec{font:1.25rem var(--mono);color:var(--orange);letter-spacing:.06em;margin:1.5rem 0 0.75rem;text-shadow:none}
+.pc{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;align-items:start;margin-top:0.5rem}.pc h3{margin-top:0}
+.portrait{position:relative;aspect-ratio:3/4;border:0.125rem solid var(--orange);background:#0a0604;overflow:hidden;box-shadow:inset 0 0 0 0.25rem #0a0604,inset 0 0 0 0.3125rem #f4a24a66}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.nosig{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:0.375rem;text-align:center;padding:0.75rem;background:repeating-linear-gradient(0deg,#e8742c14 0 0.125rem,transparent 0.125rem 0.375rem)}
+.nosig i{width:3rem;height:3rem;border:0.125rem solid #e8742c88;border-radius:50%;position:relative}.nosig i::before,.nosig i::after{content:"";position:absolute;background:#e8742c88}.nosig i::before{left:50%;top:-0.75rem;bottom:-0.75rem;width:0.125rem;margin-left:-0.0625rem}.nosig i::after{top:50%;left:-0.75rem;right:-0.75rem;height:0.125rem;margin-top:-0.0625rem}
+.nosig b{font:1.125rem var(--mono);color:var(--orange);font-weight:normal;letter-spacing:.05em}.nosig small{font:0.9375rem var(--mono);color:#e8742c99}
+.portrait.sm .nosig b,.portrait.sm .nosig small{display:none}.portrait.sm .nosig i{width:2rem;height:2rem}
+.chead{display:grid;grid-template-columns:minmax(9rem,13rem) 1fr;gap:1.5rem;align-items:start}
+.chead .facts{grid-template-columns:1fr}.chead .facts dd{white-space:normal}
+.pfull{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,27rem),1fr));gap:1.75rem 1.25rem;padding-top:0.75rem}
+.pstat{font:1.1875rem var(--mono);color:var(--paper);border:0.0625rem solid var(--red);padding:0.375rem 0.625rem;margin:0}.pstat b{color:var(--red);font-weight:normal;margin-right:0.5rem}
+.wbody .tags button{font:1.125rem var(--mono);border:0.0625rem solid #e8742c99;color:var(--orange);background:none;padding:0.0625rem 0.5rem;border-radius:0.125rem;cursor:pointer;transition:none}
+.wbody .tags button b{color:var(--paper);font-weight:normal}
+.wbody .tags button:hover,.wbody .tags button:focus-visible,.ptl button:hover,.ptl button:focus-visible,.pmini:hover,.pmini:focus-visible{background:var(--amber);color:#1a120c;text-shadow:none;outline:0}
+.wbody .tags button:hover b,.wbody .tags button:focus-visible b{color:#1a120c}
+.ptl{list-style:none;margin:0;padding:0 0 0 1rem;border-left:0.0625rem dashed #e8742c88}
+.ptl li{margin:0 0 0.75rem;position:relative}.ptl li::before{content:"";position:absolute;left:-1.3125rem;top:0.625rem;width:0.5rem;height:0.5rem;background:var(--orange)}
+.ptl button{font:1.25rem var(--mono);color:var(--amber);background:none;border:0;padding:0 0.25rem;cursor:pointer;text-align:left;transition:none}.ptl button small{color:var(--orange)}
+.ptl p{margin:0.125rem 0 0 0.25rem}
+.psrc{font:1.0625rem var(--mono);margin:0;padding-left:1.25rem}.psrc a{color:var(--orange)}
+.pfiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:0.5rem}
+.pmini{display:flex;flex-direction:column;align-items:flex-start;text-align:left;background:#120b06;border:0.0625rem solid #e8742c88;color:var(--amber);font:1.25rem var(--mono);padding:0.375rem 0.625rem;cursor:pointer;border-radius:0.125rem;transition:none}
+.pmini small{color:var(--orange);font-size:1rem}.pmini:hover small,.pmini:focus-visible small{color:#1a120c}
+@media(max-width:720px){.chead{grid-template-columns:1fr}.chead .portrait{max-width:12rem}}
 .hook{border-left:0.1875rem solid var(--red);padding-left:0.625rem;font-size:1.25rem}
 /* đa vũ trụ */
 .note{font:1.125rem/1.5 var(--mono);color:var(--dim);margin-top:0.875rem;max-width:70ch}
@@ -186,7 +211,7 @@ main.fit{height:100%;overflow:hidden;display:flex;flex-direction:column;padding-
     </div>
     <button class="logout" id="logout" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>ĐĂNG XUẤT</button>
     <div class="win" id="dlg" hidden><div class="wbox" role="dialog" aria-modal="true" aria-labelledby="dlgT" tabindex="-1"><div class="wbar"><span id="dlgT"></span><button class="close" id="dlgClose" type="button">[ ĐÓNG ]</button></div><div class="wbody" id="dlgBody"></div></div></div>
-    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v56</b></span><span id="clock"></span></div>
+    <div class="status"><span>DÒNG: <b id="line">616</b></span><span>BẢN NHÁP <b>v57</b></span><span id="clock"></span></div>
    </div>
    <div class="glass" aria-hidden="true"></div>
   </div>
@@ -200,7 +225,7 @@ const T={
   nav:{trangchu:"Trang chủ",phim:"Phim",nhanvat:"Nhân vật",dongthoigian:"Dòng thời gian",davutru:"Đa vũ trụ"},
   trangchu:{title:"Thư viện L.O.R.E.",sub:"Thư viện của người hâm mộ về Vũ trụ Điện ảnh Marvel: mọi phim, series, nhân vật và những sợi chỉ nối chúng với nhau."},
   phim:{title:"Hồ sơ phim",sub:"Toàn bộ phim, series, phim ngắn và tập đặc biệt MCU tới Avengers: Doomsday, cùng các phim Marvel ngoài MCU có liên quan. Chọn một hồ sơ để mở."},
-  nhanvat:{title:"Hồ sơ nhân vật",sub:"Mục này sẽ làm ở bước sau."},
+  nhanvat:{title:"Hồ sơ nhân vật",sub:"Nhân sự xuất hiện trong kho phim. Đang làm mẫu hồ sơ đầy đủ với Wanda Maximoff; các nhân vật khác mới có danh sách phim."},
   dongthoigian:{title:"Dòng thời gian",sub:"Xếp theo năm diễn ra trong truyện (chỉ những hồ sơ đã có năm)."},
   davutru:{title:"Đa vũ trụ",pick:"Bấm mũi tên (hoặc phím ← →, hoặc vuốt) để chọn Earth muốn theo dõi.",films:"Phim xác nhận",check:"ĐANG KIỂM TRA"},
   all:"Tất cả", release:"Năm chiếu", story:"Trong truyện", hook:"Móc nối"
@@ -345,6 +370,27 @@ const phL=f=>!f.mcu?"NGOÀI MCU":f.phase?"PHASE "+f.phase:"NGOÀI PHASE";
 const relF=r=>r.split("/").map(x=>x.slice(5)+"/"+x.slice(0,4)).join(" – ");
 const ttl=f=>esc(f.t)+(f.season?` <small>· Mùa ${f.season}</small>`:"");
 let typeF="all";
+/* ===== NHÂN VẬT ===== */
+const FT=id=>{const f=DB.films.find(x=>x.id===id);return f?f.title+(f.season?" · Mùa "+f.season:""):id};
+const portrait=c=>c.image&&c.image.src?`<img src="${esc(c.image.src)}" alt="${esc(c.image.alt||c.name)}">`:`<div class="nosig" role="img" aria-label="Chưa có ảnh"><i></i><b>KHÔNG CÓ TÍN HIỆU ẢNH</b><small>${esc(c.id)} · CHỜ CHỐT PHONG CÁCH ẢNH</small></div>`;
+const pcard=c=>`<button class="card pcard" data-char="${c.id}"><div class="no"><span>NHÂN SỰ · ${c.earth?esc(EARTHN(c.earth)):"?"}</span><span>${esc(c.id)}</span></div>
+ <div class="pc"><div class="portrait sm">${portrait(c)}</div><div><h3>${esc(c.name)}</h3><div class="yrs"><span>BÍ DANH</span><b>${esc(c.alias||"—")}</b><span>DIỄN VIÊN</span><b>${esc(c.actor||"—")}</b><span>XUẤT HIỆN</span><b>${c.appears_in.length} hồ sơ</b></div></div></div></button>`;
+function charDossier(c){
+ const fact=(k,v)=>v?`<div><dt>${k}</dt><dd title="${esc(String(v))}">${esc(String(v))}</dd></div>`:"";
+ const sec=(t,n)=>`<h3 class="wsec">&gt; ${t}${n!=null?` [${n}]`:""}</h3>`;
+ const byC=id=>DB.characters.find(x=>x.id===id);
+ const tl=c.timeline||c.appears_in.map(f=>({film:f}));
+ const yr=id=>{const f=DB.films.find(x=>x.id===id);return f?f.release.slice(0,4):""};
+ return `<div class="chead"><div class="portrait">${portrait(c)}</div><div class="pinfo"><p class="kick">${c.alias?esc(c.alias.toUpperCase())+" · ":""}${c.earth?esc(EARTHN(c.earth)):"VŨ TRỤ CHƯA RÕ"}</p><h2>${esc(c.name)}</h2>
+<dl class="facts">${fact("DIỄN VIÊN",c.actor)}${fact("NGUỒN GỐC",c.origin)}${fact("CHỦNG LOẠI",c.species)}${fact("XUẤT HIỆN",c.appears_in.length+" hồ sơ")}</dl>
+${c.status?`<p class="pstat"><b>TRẠNG THÁI</b> ${esc(c.status)}</p>`:""}</div></div>
+${c.bio?sec("TIỂU SỬ")+`<p>${esc(c.bio)}</p>`:""}
+${c.powers?sec("NĂNG LỰC",c.powers.length)+`<div class="tags">${c.powers.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}
+${c.affiliations?sec("PHE PHÁI",c.affiliations.length)+`<div class="tags">${c.affiliations.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}
+${c.relatives?sec("QUAN HỆ",c.relatives.length)+`<div class="tags">${c.relatives.map(r=>{const o=byC(r.id);return o?`<button type="button" data-char="${o.id}">${esc(o.alias||o.name)} <b>· ${esc(r.rel)}</b></button>`:""}).join("")}</div>`:""}
+${sec("HÀNH TRÌNH",tl.length)}<ol class="ptl">${tl.map(t=>`<li><button type="button" data-film="${t.film}"><small>${yr(t.film)}</small> ${esc(FT(t.film))}</button>${t.note?`<p>${esc(t.note)}</p>`:""}</li>`).join("")}</ol>
+${c.sources?sec("NGUỒN")+`<ul class="psrc">${c.sources.map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0])}</a></li>`).join("")}</ul>`:""}`;
+}
 const card=f=>`<button class="card" data-id="${f.id}"><div class="no"><span>${f.mcu?phL(f)+" · "+TY[f.type]:esc(f.fr.toUpperCase())}</span><span>${esc(f.id)}</span></div>
  <h3>${ttl(f)}</h3><div class="yrs"><span>${T.release}</span><b>${relF(f.rel)}</b><span>${T.story}</span><b>${esc(f.s||"—")}</b></div>
  <div class="tags">${f.tags.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join("")}</div></button>`;
@@ -395,7 +441,11 @@ const render={
   <p class="count">${list.length} HỒ SƠ · XẾP THEO NGÀY RA MẮT</p>
   ${list.length?`<div class="files">${list.map(card).join("")}</div>`:`<p class="empty">Không có hồ sơ nào khớp bộ lọc này.</p>`}`;
  },
- nhanvat(){return `<h1>${T.nhanvat.title}</h1><p class="sub">${T.nhanvat.sub}</p><p class="empty">ĐANG TẢI HỒ SƠ NHÂN SỰ… Mục này sẽ có lưới chân dung tự vẽ, trạng thái từng nhân vật và các phim họ xuất hiện.</p>`},
+ nhanvat(){const all=DB.characters.filter(c=>!c.variant_of).sort((a,b)=>!!b.bio-!!a.bio||b.appears_in.length-a.appears_in.length||a.name.localeCompare(b.name));
+  const full=all.filter(c=>c.bio),rest=all.filter(c=>!c.bio);
+  return `<h1>${T.nhanvat.title}</h1><p class="sub">${T.nhanvat.sub}</p>
+<h2 class="sec">HỒ SƠ ĐẦY ĐỦ [${full.length}]</h2><div class="pfull">${full.map(pcard).join("")}</div>
+<h2 class="sec">TẤT CẢ NHÂN SỰ [${rest.length}]</h2><div class="pfiles">${rest.map(c=>`<button class="pmini" data-char="${c.id}"><span>${esc(c.alias||c.name)}</span><small>${c.alias&&c.alias!==c.name?esc(c.name)+" · ":""}${c.appears_in.length} hồ sơ</small></button>`).join("")}</div>`},
  dongthoigian(){
   const order=s=>parseInt(s);
   const list=films.filter(f=>f.s&&f.mcu).sort((a,b)=>order(a.s)-order(b.s));
@@ -500,7 +550,7 @@ function dossier(f){
 <dl class="facts">${fact("RA MẮT",relF(f.rel))}${fact("TRONG TRUYỆN",f.s)}${fact("VŨ TRỤ",raw.earth&&EARTHN(raw.earth))}${fact("HÃNG",f.studio)}${fact("KÊNH",f.net)}${fact("THỨ TỰ RA MẮT",raw.release_order&&"#"+raw.release_order)}${fact("THỨ TỰ TRUYỆN",raw.chrono_order&&"#"+raw.chrono_order)}</dl>
 <h3 class="wsec">&gt; TÓM TẮT</h3><p>${esc(f.sum||"Tóm tắt đang được biên soạn.")}</p>${f.tl?`<p class="hook">${esc(f.tl)}</p>`:""}
 ${out.length||inn.length?`<h3 class="wsec">&gt; MÓC NỐI [${out.length+inn.length}]</h3>${out.map(m=>lk(m,1)).join("")}${inn.map(m=>lk(m,0)).join("")}`:""}
-${grp("NHÂN VẬT",inF("characters"),c=>`<span>${esc(c.alias||c.name)}${c.alias&&c.alias!==c.name?` <b>· ${esc(c.name)}</b>`:""}</span>`)}
+${grp("NHÂN VẬT",inF("characters"),c=>`<button type="button" data-char="${c.id}">${esc(c.alias||c.name)}${c.alias&&c.alias!==c.name?` <b>· ${esc(c.name)}</b>`:""}</button>`)}
 ${grp("VẬT PHẨM",inF("items"),x=>`<span>${esc(x.name)}</span>`)}
 ${grp("TỔ CHỨC",inF("organizations"),x=>`<span>${esc(x.name)}</span>`)}
 ${grp("ĐỊA DANH",inF("locations"),x=>`<span>${esc(x.name)}</span>`)}`;
@@ -513,10 +563,14 @@ $("view").addEventListener("click",e=>{
  const fr=e.target.closest("[data-fr]");if(fr){frF=fr.dataset.fr;show();return}
  const b=e.target.closest("[data-p]");if(b){phaseF=+b.dataset.p;show();return}
  const ty=e.target.closest("[data-ty]");if(ty){typeF=ty.dataset.ty;show();return}
+ const pc=e.target.closest("[data-char]");if(pc){openChar(pc.dataset.char,pc);return}
  const c=e.target.closest(".card");if(c){const f=films.find(x=>x.id===c.dataset.id);
   openWin("HỒ SƠ · "+f.id,dossier(f),c);}
 });
 $("dlgClose").addEventListener("click",()=>closeWin());
+function openChar(id,from){const c=DB.characters.find(x=>x.id===id);if(c)openWin("HỒ SƠ NHÂN SỰ · "+c.id,charDossier(c),$("dlg").hidden?from:winFrom)}
+function openFilm(id,from){const f=films.find(x=>x.id===id);if(f)openWin("HỒ SƠ · "+f.id,dossier(f),$("dlg").hidden?from:winFrom)}
+$("dlgBody").addEventListener("click",e=>{const a=e.target.closest("[data-char]");if(a){openChar(a.dataset.char);return}const b=e.target.closest("[data-film]");if(b)openFilm(b.dataset.film)});
 $("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))closeWin()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("dlg").hidden){e.preventDefault();closeWin()}});
 /* lưới cong như mặt kính CRT lồi */

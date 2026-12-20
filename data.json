@@ -2970,7 +2970,106 @@
     "F022",
     "S029",
     "F028",
-    "S048"
+    "S051",
+    "F039"
+   ],
+   "aliases": [
+    "Scarlet Witch",
+    "Wanda Vision (tên trong Westview)"
+   ],
+   "actor": "Elizabeth Olsen",
+   "species": "Người, sinh ra đã mang phép thuật; được Viên Đá Tâm Trí khuếch đại",
+   "origin": "Sokovia (Đông Âu)",
+   "status": "Còn sống: được Doctor Doom hồi sinh từ đống đổ nát núi Wundagore (VisionQuest)",
+   "affiliations": [
+    "HYDRA (thí nghiệm của Strucker)",
+    "Ultron (một thời gian ngắn)",
+    "Avengers",
+    "Nhóm Avengers bí mật của Steve Rogers"
+   ],
+   "powers": [
+    "Ma thuật Hỗn Mang (Chaos Magic)",
+    "Điều khiển vật bằng ý nghĩ",
+    "Gieo ảo ảnh, đọc và điều khiển tâm trí",
+    "Bẻ cong thực tại (tạo ra Hex ở Westview)",
+    "Mộng du xuyên vũ trụ (nhờ Darkhold)"
+   ],
+   "relatives": [
+    {
+     "id": "C060",
+     "rel": "Anh em song sinh"
+    },
+    {
+     "id": "C089",
+     "rel": "Người yêu"
+    },
+    {
+     "id": "C229",
+     "rel": "Bản thể Vision bị S.W.O.R.D. tái tạo"
+    },
+    {
+     "id": "C227",
+     "rel": "Con trai (tạo ra trong Hex)"
+    },
+    {
+     "id": "C228",
+     "rel": "Con trai (tạo ra trong Hex)"
+    },
+    {
+     "id": "C225",
+     "rel": "Kẻ thù"
+    }
+   ],
+   "bio": "Cô gái Sokovia mất cha mẹ vì một quả đạn pháo do Stark sản xuất, rồi tình nguyện cho HYDRA thí nghiệm bằng quyền trượng của Loki. Từ kẻ thù của Avengers, Wanda trở thành một trong những thành viên mạnh nhất. Chuỗi mất mát (Pietro, rồi Vision) đẩy cô tới chỗ bẻ cong cả một thị trấn, nhận ra mình là Scarlet Witch, rồi bị cuốn sách Darkhold tha hoá.",
+   "timeline": [
+    {
+     "film": "F009",
+     "note": "Cảnh giữa danh đề: Strucker giam giữ cặp song sinh, kết quả thí nghiệm bằng quyền trượng của Loki."
+    },
+    {
+     "film": "F011",
+     "note": "Theo Ultron vì hận Tony Stark: hồi nhỏ, hai anh em kẹt hai ngày trong đổ nát cạnh một quả đạn Stark chưa nổ. Biết kế hoạch diệt loài người của Ultron, cô đổi phe. Pietro hy sinh ở Sokovia, Wanda gia nhập Avengers."
+    },
+    {
+     "film": "F013",
+     "note": "Ở Lagos, cô đẩy vụ nổ của Crossbones lên một toà nhà, làm chết người: một nguyên nhân dẫn tới Hiệp ước Sokovia. Theo phe Steve Rogers, bị giam ở nhà tù Raft rồi được Steve giải cứu."
+    },
+    {
+     "film": "F019",
+     "note": "Sống ẩn với Vision. Ở Wakanda, cô phá huỷ Viên Đá Tâm Trí trên trán Vision, nhưng Thanos dùng Đá Thời Gian đảo ngược, giết Vision. Wanda tan biến trong cú búng tay."
+    },
+    {
+     "film": "F022",
+     "note": "Trở lại trong trận chiến cuối cùng và áp đảo Thanos trong trận đấu tay đôi."
+    },
+    {
+     "film": "S029",
+     "note": "Đau buồn, cô vô thức biến Westview thành sitcom (Hex), sống cùng một Vision và hai con Billy, Tommy do cô tạo ra. Agatha Harkness vạch trần: cô là Scarlet Witch. Cô giải phóng Westview và giữ lại cuốn Darkhold."
+    },
+    {
+     "film": "F028",
+     "note": "Bị Darkhold tha hoá, cô săn America Chavez để có sức mạnh xuyên vũ trụ, mong đến được nơi có các con. Sau khi tỉnh ngộ, cô phá huỷ mọi bản Darkhold và làm sập núi Wundagore lên chính mình."
+    },
+    {
+     "film": "S051",
+     "note": "Cảnh sau danh đề: Victor Von Doom hồi sinh Wanda từ đống đổ nát núi Wundagore và nói sức mạnh của cô sẽ thuộc về hắn."
+    },
+    {
+     "film": "F039",
+     "note": "Marvel xác nhận Elizabeth Olsen trở lại. Phim vừa ra mắt nên chưa ghi chi tiết để tránh tiết lộ nội dung."
+    }
+   ],
+   "image": {
+    "src": null,
+    "alt": "Chân dung Wanda Maximoff",
+    "credit": null,
+    "style": null
+   },
+   "sources": [
+    "https://marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen",
+    "https://guides.justwatch.com/uk/what-happened-to-wanda-maximoff-mcu",
+    "https://www.yahoo.com/entertainment/movies/articles/ahead-avengers-doomsday-kevin-feige-105934547.html",
+    "https://screenrant.com/mcu-marvel-zombies-release-elizabeth-olsen-scarlet-witch/"
    ]
   },
   {
@@ -7096,6 +7195,16 @@
    "appears_in": [
     "F069"
    ]
+  },
+  {
+   "id": "C059Z",
+   "name": "Wanda Maximoff (zombie)",
+   "alias": "Scarlet Witch (zombie)",
+   "earth": null,
+   "appears_in": [
+    "S048"
+   ],
+   "variant_of": "C059"
   }
  ],
  "items": [
